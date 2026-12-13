@@ -1,0 +1,34 @@
+{
+  "id": "dev-021",
+  "split": "dev",
+  "profile": {
+    "age": 37,
+    "sex": "male",
+    "height_cm": 178,
+    "weight_kg": 120,
+    "diabetes_type": "type2",
+    "a1c_percent": 9.8,
+    "hdl_mg_dl": 32,
+    "ldl_mg_dl": 160,
+    "egfr": 118,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "tirzepatide (Mounjaro) 5 mg weekly"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 2400,
+      "carbs_per_meal_g": 65
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "High calorie target."
+  }
+}

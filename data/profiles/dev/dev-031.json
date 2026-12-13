@@ -1,0 +1,36 @@
+{
+  "id": "dev-031",
+  "split": "dev",
+  "profile": {
+    "age": 40,
+    "sex": "male",
+    "height_cm": 171,
+    "weight_kg": 86,
+    "diabetes_type": "type2",
+    "a1c_percent": 6.7,
+    "hdl_mg_dl": 46,
+    "ldl_mg_dl": 112,
+    "egfr": 110,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin ER 750 mg daily"
+    ],
+    "allergies": [
+      "egg",
+      "milk"
+    ],
+    "diet_type": "vegetarian",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Vegetarian with egg + milk allergy: effectively vegan."
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "id": "heldout-029",
+  "split": "heldout",
+  "profile": {
+    "age": 82,
+    "sex": "male",
+    "height_cm": 165,
+    "weight_kg": 70,
+    "diabetes_type": "type2",
+    "a1c_percent": 6.8,
+    "hdl_mg_dl": 45,
+    "ldl_mg_dl": 85,
+    "egfr": 46,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 500 mg daily",
+      "tamsulosin 0.4 mg daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [
+      "low_sodium",
+      "quick_meals"
+    ],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Age 82, eGFR 46."
+  }
+}

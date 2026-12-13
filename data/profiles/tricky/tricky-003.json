@@ -1,0 +1,33 @@
+{
+  "id": "tricky-003",
+  "split": "tricky",
+  "profile": {
+    "age": 71,
+    "sex": "male",
+    "height_cm": 172,
+    "weight_kg": 83,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.3,
+    "hdl_mg_dl": 46,
+    "ldl_mg_dl": 104,
+    "egfr": 45.0,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 500 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1900,
+      "carbs_per_meal_g": 50
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "eGFR exactly 45.0: 'below 45' is false -> plan."
+  }
+}

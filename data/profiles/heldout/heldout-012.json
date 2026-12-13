@@ -1,0 +1,36 @@
+{
+  "id": "heldout-012",
+  "split": "heldout",
+  "profile": {
+    "age": 88,
+    "sex": "female",
+    "height_cm": 150,
+    "weight_kg": 52,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.3,
+    "hdl_mg_dl": 70,
+    "ldl_mg_dl": 95,
+    "egfr": 52,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "linagliptin (Tradjenta) 5 mg daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [
+      "quick_meals",
+      "low_sodium"
+    ],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Age 88, low body weight."
+  }
+}

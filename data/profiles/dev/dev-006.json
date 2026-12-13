@@ -1,0 +1,35 @@
+{
+  "id": "dev-006",
+  "split": "dev",
+  "profile": {
+    "age": 72,
+    "sex": "male",
+    "height_cm": 172,
+    "weight_kg": 84,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.6,
+    "hdl_mg_dl": 42,
+    "ldl_mg_dl": 88,
+    "egfr": 58,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 500 mg twice daily",
+      "rosuvastatin 10 mg daily",
+      "amlodipine 5 mg daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Older adult, several non-diabetes meds."
+  }
+}

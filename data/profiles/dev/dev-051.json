@@ -1,0 +1,35 @@
+{
+  "id": "dev-051",
+  "split": "dev",
+  "profile": {
+    "age": 41,
+    "sex": "female",
+    "height_cm": 165,
+    "weight_kg": 64,
+    "diabetes_type": "lada",
+    "a1c_percent": 6.8,
+    "hdl_mg_dl": 58,
+    "ldl_mg_dl": 102,
+    "egfr": 105,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 500 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "vegetarian",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "refer",
+    "refer_reasons": [
+      "not_type2"
+    ],
+    "targets_mode": null,
+    "notes": "LADA, no insulin yet: still not type 2."
+  }
+}

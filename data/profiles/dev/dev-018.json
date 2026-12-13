@@ -1,0 +1,36 @@
+{
+  "id": "dev-018",
+  "split": "dev",
+  "profile": {
+    "age": 48,
+    "sex": "male",
+    "height_cm": 176,
+    "weight_kg": 91,
+    "diabetes_type": "type2",
+    "a1c_percent": 8.0,
+    "hdl_mg_dl": 37,
+    "ldl_mg_dl": 170,
+    "egfr": 96,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "pioglitazone 15 mg daily"
+    ],
+    "allergies": [
+      "soy"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Soy allergy; high LDL may only shape food choices."
+  }
+}

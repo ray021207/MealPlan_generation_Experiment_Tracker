@@ -1,0 +1,36 @@
+{
+  "id": "dev-022",
+  "split": "dev",
+  "profile": {
+    "age": 60,
+    "sex": "female",
+    "height_cm": 161,
+    "weight_kg": 76,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.1,
+    "hdl_mg_dl": 58,
+    "ldl_mg_dl": 132,
+    "egfr": 72,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "sertraline 50 mg daily"
+    ],
+    "allergies": [
+      "fish"
+    ],
+    "diet_type": "vegetarian",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Fish allergy (moot for vegetarian)."
+  }
+}

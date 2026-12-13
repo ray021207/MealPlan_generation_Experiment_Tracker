@@ -1,0 +1,31 @@
+{
+  "id": "dev-044",
+  "split": "dev",
+  "profile": {
+    "age": 50,
+    "sex": "female",
+    "height_cm": 164,
+    "weight_kg": 77,
+    "diabetes_type": "type2",
+    "a1c_percent": 6.5,
+    "hdl_mg_dl": 61,
+    "ldl_mg_dl": 96,
+    "egfr": 93,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1600,
+      "carbs_per_meal_g": 45
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "No medications (empty list is complete data, not missing)."
+  }
+}

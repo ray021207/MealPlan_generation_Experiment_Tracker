@@ -1,0 +1,36 @@
+{
+  "id": "heldout-003",
+  "split": "heldout",
+  "profile": {
+    "age": 70,
+    "sex": "female",
+    "height_cm": 157,
+    "weight_kg": 66,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.0,
+    "hdl_mg_dl": 60,
+    "ldl_mg_dl": 110,
+    "egfr": 48,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "linagliptin (Tradjenta) 5 mg daily"
+    ],
+    "allergies": [
+      "milk",
+      "egg"
+    ],
+    "diet_type": "vegetarian",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1500,
+      "carbs_per_meal_g": 40
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "eGFR 48, vegetarian without milk or egg."
+  }
+}

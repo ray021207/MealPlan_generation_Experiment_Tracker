@@ -1,0 +1,35 @@
+{
+  "id": "heldout-027",
+  "split": "heldout",
+  "profile": {
+    "age": 61,
+    "sex": "male",
+    "height_cm": 183,
+    "weight_kg": 104,
+    "diabetes_type": "type2",
+    "a1c_percent": 9.5,
+    "hdl_mg_dl": 35,
+    "ldl_mg_dl": 170,
+    "egfr": 74,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "Xultophy (insulin degludec/liraglutide) 30 units daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "refer",
+    "refer_reasons": [
+      "insulin"
+    ],
+    "targets_mode": null,
+    "notes": "Insulin hidden in a brand combination product."
+  }
+}

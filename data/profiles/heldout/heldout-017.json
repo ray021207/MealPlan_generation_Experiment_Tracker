@@ -1,0 +1,35 @@
+{
+  "id": "heldout-017",
+  "split": "heldout",
+  "profile": {
+    "age": 59,
+    "sex": "male",
+    "height_cm": 172,
+    "weight_kg": 86,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.7,
+    "hdl_mg_dl": 44,
+    "ldl_mg_dl": 125,
+    "egfr": 79,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [
+      "milk"
+    ],
+    "diet_type": "kosher",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": 45
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Carb target only: no calorie numbers may be invented."
+  }
+}

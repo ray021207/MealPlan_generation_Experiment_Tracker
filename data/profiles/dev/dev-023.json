@@ -1,0 +1,36 @@
+{
+  "id": "dev-023",
+  "split": "dev",
+  "profile": {
+    "age": 44,
+    "sex": "female",
+    "height_cm": 152,
+    "weight_kg": 68,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.6,
+    "hdl_mg_dl": 49,
+    "ldl_mg_dl": 110,
+    "egfr": 108,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [
+      "peanut",
+      "tree_nut"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Peanut + tree nut."
+  }
+}

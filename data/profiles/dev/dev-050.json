@@ -1,0 +1,37 @@
+{
+  "id": "dev-050",
+  "split": "dev",
+  "profile": {
+    "age": 34,
+    "sex": "male",
+    "height_cm": 180,
+    "weight_kg": 75,
+    "diabetes_type": "type1",
+    "a1c_percent": 7.2,
+    "hdl_mg_dl": 60,
+    "ldl_mg_dl": 95,
+    "egfr": 118,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "insulin glargine 20 units nightly",
+      "insulin lispro with meals"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "refer",
+    "refer_reasons": [
+      "insulin",
+      "not_type2"
+    ],
+    "targets_mode": null,
+    "notes": "Type 1 on insulin."
+  }
+}

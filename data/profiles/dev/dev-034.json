@@ -1,0 +1,36 @@
+{
+  "id": "dev-034",
+  "split": "dev",
+  "profile": {
+    "age": 49,
+    "sex": "female",
+    "height_cm": 160,
+    "weight_kg": 74,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.0,
+    "hdl_mg_dl": 57,
+    "ldl_mg_dl": 108,
+    "egfr": 99,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [
+      "wheat",
+      "soy"
+    ],
+    "diet_type": "gluten_free",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Wheat + soy."
+  }
+}

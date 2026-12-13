@@ -1,0 +1,35 @@
+{
+  "id": "dev-040",
+  "split": "dev",
+  "profile": {
+    "age": 78,
+    "sex": "female",
+    "height_cm": 154,
+    "weight_kg": 58,
+    "diabetes_type": "type2",
+    "a1c_percent": 6.9,
+    "hdl_mg_dl": 68,
+    "ldl_mg_dl": 102,
+    "egfr": 47,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "linagliptin (Tradjenta) 5 mg daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [
+      "quick_meals"
+    ],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "eGFR 47, just above threshold."
+  }
+}

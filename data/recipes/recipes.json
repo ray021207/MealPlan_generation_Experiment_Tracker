@@ -1,0 +1,2331 @@
+[
+ {
+  "id": "recipe-b01",
+  "name": "Overnight oats with blueberries and chia",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "oats_dry",
+    "grams": 45
+   },
+   {
+    "food": "milk_1pct",
+    "grams": 200
+   },
+   {
+    "food": "chia_seeds",
+    "grams": 10
+   },
+   {
+    "food": "blueberries_raw",
+    "grams": 75
+   },
+   {
+    "food": "cinnamon",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Stir oats, milk, chia seeds and cinnamon together in a jar.",
+   "Cover and refrigerate overnight.",
+   "Top with blueberries before eating."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 348.4,
+   "carbs_g": 56.3,
+   "protein_g": 14.9,
+   "fat_g": 8.2,
+   "sat_fat_g": 2.1,
+   "fiber_g": 10.3,
+   "sugar_g": 18.3,
+   "sodium_mg": 93.1
+  },
+  "allergens": [
+   "milk"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b02",
+  "name": "Vegetable egg scramble with whole-wheat toast",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "egg_whole_raw",
+    "grams": 100
+   },
+   {
+    "food": "spinach_raw",
+    "grams": 40
+   },
+   {
+    "food": "red_bell_pepper_raw",
+    "grams": 50
+   },
+   {
+    "food": "mushrooms_white_raw",
+    "grams": 40
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   },
+   {
+    "food": "whole_wheat_bread",
+    "grams": 35
+   },
+   {
+    "food": "salt",
+    "grams": 0.5
+   },
+   {
+    "food": "black_pepper",
+    "grams": 0.3
+   }
+  ],
+  "steps": [
+   "Slice the pepper and mushrooms.",
+   "Cook them in olive oil for 4 minutes, then add spinach until wilted.",
+   "Add beaten eggs and stir until set. Season with salt and pepper.",
+   "Serve with toast."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 307.2,
+   "carbs_g": 21.6,
+   "protein_g": 19.8,
+   "fat_g": 16.2,
+   "sat_fat_g": 4.1,
+   "fiber_g": 4.5,
+   "sugar_g": 5.0,
+   "sodium_mg": 530.8
+  },
+  "allergens": [
+   "egg",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b03",
+  "name": "Greek yogurt with raspberries and walnuts",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "greek_yogurt_plain_nonfat",
+    "grams": 200
+   },
+   {
+    "food": "raspberries_raw",
+    "grams": 80
+   },
+   {
+    "food": "walnuts",
+    "grams": 15
+   },
+   {
+    "food": "cinnamon",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Spoon yogurt into a bowl.",
+   "Top with raspberries, chopped walnuts and cinnamon."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 260.2,
+   "carbs_g": 19.6,
+   "protein_g": 23.7,
+   "fat_g": 11.1,
+   "sat_fat_g": 1.2,
+   "fiber_g": 6.7,
+   "sugar_g": 10.4,
+   "sodium_mg": 73.2
+  },
+  "allergens": [
+   "milk",
+   "tree_nut"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b04",
+  "name": "Tofu scramble with baked sweet potato",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "tofu_firm",
+    "grams": 150
+   },
+   {
+    "food": "spinach_raw",
+    "grams": 40
+   },
+   {
+    "food": "onion_raw",
+    "grams": 30
+   },
+   {
+    "food": "cumin",
+    "grams": 1
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   },
+   {
+    "food": "sweet_potato_baked",
+    "grams": 100
+   },
+   {
+    "food": "black_pepper",
+    "grams": 0.3
+   }
+  ],
+  "steps": [
+   "Crumble the tofu.",
+   "Cook diced onion in olive oil for 3 minutes, add tofu and cumin and cook 5 minutes.",
+   "Stir in spinach until wilted and season with pepper.",
+   "Serve with a baked sweet potato."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 375.9,
+   "carbs_g": 29.8,
+   "protein_g": 29.6,
+   "fat_g": 18.6,
+   "sat_fat_g": 2.7,
+   "fiber_g": 8.3,
+   "sugar_g": 7.9,
+   "sodium_mg": 91.6
+  },
+  "allergens": [
+   "soy"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b05",
+  "name": "Peanut butter banana oatmeal",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "oats_dry",
+    "grams": 40
+   },
+   {
+    "food": "soymilk_unsweetened",
+    "grams": 200
+   },
+   {
+    "food": "banana_raw",
+    "grams": 60
+   },
+   {
+    "food": "peanut_butter_unsalted",
+    "grams": 15
+   }
+  ],
+  "steps": [
+   "Simmer oats in soymilk for 5 minutes, stirring.",
+   "Top with sliced banana and peanut butter."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 402.7,
+   "carbs_g": 56.7,
+   "protein_g": 15.8,
+   "fat_g": 14.0,
+   "sat_fat_g": 2.5,
+   "fiber_g": 7.6,
+   "sugar_g": 17.3,
+   "sodium_mg": 107.5
+  },
+  "allergens": [
+   "peanut",
+   "soy"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b06",
+  "name": "Cottage cheese with strawberries, almonds and toast",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "cottage_cheese_1pct",
+    "grams": 150
+   },
+   {
+    "food": "strawberries_raw",
+    "grams": 100
+   },
+   {
+    "food": "almonds",
+    "grams": 10
+   },
+   {
+    "food": "whole_wheat_bread",
+    "grams": 35
+   }
+  ],
+  "steps": [
+   "Top cottage cheese with sliced strawberries and chopped almonds.",
+   "Serve with toast."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 286.1,
+   "carbs_g": 28.9,
+   "protein_g": 25.7,
+   "fat_g": 8.0,
+   "sat_fat_g": 1.6,
+   "fiber_g": 5.3,
+   "sugar_g": 10.9,
+   "sodium_mg": 769.4
+  },
+  "allergens": [
+   "milk",
+   "tree_nut",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b07",
+  "name": "Savory buckwheat bowl with egg and kale",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "buckwheat_groats_cooked",
+    "grams": 150
+   },
+   {
+    "food": "egg_whole_hardboiled",
+    "grams": 50
+   },
+   {
+    "food": "kale_raw",
+    "grams": 30
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   },
+   {
+    "food": "tomato_raw",
+    "grams": 60
+   }
+  ],
+  "steps": [
+   "Warm the cooked buckwheat.",
+   "Massage chopped kale with olive oil.",
+   "Top buckwheat with kale, sliced tomato and a halved hard-boiled egg."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 281.0,
+   "carbs_g": 34.1,
+   "protein_g": 12.8,
+   "fat_g": 11.8,
+   "sat_fat_g": 2.6,
+   "fiber_g": 6.0,
+   "sugar_g": 3.8,
+   "sodium_mg": 87.0
+  },
+  "allergens": [
+   "egg"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b08",
+  "name": "Breakfast tacos with egg and black beans",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "corn_tortilla",
+    "grams": 52
+   },
+   {
+    "food": "egg_whole_raw",
+    "grams": 100
+   },
+   {
+    "food": "black_beans_boiled",
+    "grams": 60
+   },
+   {
+    "food": "salsa",
+    "grams": 30
+   },
+   {
+    "food": "avocado_raw",
+    "grams": 30
+   }
+  ],
+  "steps": [
+   "Scramble the eggs.",
+   "Warm tortillas and beans.",
+   "Fill tortillas with egg, beans, salsa and sliced avocado."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 392.3,
+   "carbs_g": 42.7,
+   "protein_g": 21.9,
+   "fat_g": 15.8,
+   "sat_fat_g": 4.1,
+   "fiber_g": 11.1,
+   "sugar_g": 2.4,
+   "sodium_mg": 381.4
+  },
+  "allergens": [
+   "egg"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b09",
+  "name": "Chia pudding with strawberries and pumpkin seeds",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "chia_seeds",
+    "grams": 25
+   },
+   {
+    "food": "soymilk_unsweetened",
+    "grams": 240
+   },
+   {
+    "food": "strawberries_raw",
+    "grams": 100
+   },
+   {
+    "food": "pumpkin_seeds",
+    "grams": 10
+   }
+  ],
+  "steps": [
+   "Stir chia seeds into soymilk and refrigerate at least 4 hours.",
+   "Top with strawberries and pumpkin seeds."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 339.0,
+   "carbs_g": 34.4,
+   "protein_g": 15.7,
+   "fat_g": 17.1,
+   "sat_fat_g": 2.2,
+   "fiber_g": 12.6,
+   "sugar_g": 14.6,
+   "sodium_mg": 128.1
+  },
+  "allergens": [
+   "soy"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b10",
+  "name": "Warm quinoa bowl with pear and sunflower seeds",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "quinoa_cooked",
+    "grams": 150
+   },
+   {
+    "food": "pear_raw",
+    "grams": 100
+   },
+   {
+    "food": "sunflower_seeds",
+    "grams": 15
+   },
+   {
+    "food": "cinnamon",
+    "grams": 1
+   },
+   {
+    "food": "chia_seeds",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Warm the cooked quinoa with a splash of water.",
+   "Top with diced pear, sunflower seeds, chia and cinnamon."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 351.4,
+   "carbs_g": 53.1,
+   "protein_g": 10.9,
+   "fat_g": 12.3,
+   "sat_fat_g": 1.2,
+   "fiber_g": 10.8,
+   "sugar_g": 11.5,
+   "sodium_mg": 13.8
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-b11",
+  "name": "Egg white omelet with mushrooms and feta, with an orange",
+  "meal": "breakfast",
+  "ingredients": [
+   {
+    "food": "egg_white_raw",
+    "grams": 150
+   },
+   {
+    "food": "egg_whole_raw",
+    "grams": 50
+   },
+   {
+    "food": "mushrooms_white_raw",
+    "grams": 50
+   },
+   {
+    "food": "spinach_raw",
+    "grams": 30
+   },
+   {
+    "food": "feta_cheese",
+    "grams": 20
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   },
+   {
+    "food": "orange_raw",
+    "grams": 130
+   }
+  ],
+  "steps": [
+   "Cook sliced mushrooms in olive oil for 4 minutes and add spinach.",
+   "Pour in beaten egg whites and egg, cook until set.",
+   "Sprinkle with feta and fold.",
+   "Serve with an orange."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 325.7,
+   "carbs_g": 20.2,
+   "protein_g": 29.1,
+   "fat_g": 14.8,
+   "sat_fat_g": 5.0,
+   "fiber_g": 4.3,
+   "sugar_g": 14.5,
+   "sodium_mg": 574.1
+  },
+  "allergens": [
+   "egg",
+   "milk"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l01",
+  "name": "Chicken quinoa salad with lemon",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "chicken_breast_roasted",
+    "grams": 100
+   },
+   {
+    "food": "quinoa_cooked",
+    "grams": 150
+   },
+   {
+    "food": "cucumber_raw",
+    "grams": 80
+   },
+   {
+    "food": "tomato_raw",
+    "grams": 80
+   },
+   {
+    "food": "red_bell_pepper_raw",
+    "grams": 50
+   },
+   {
+    "food": "olive_oil",
+    "grams": 10
+   },
+   {
+    "food": "lemon_juice",
+    "grams": 15
+   }
+  ],
+  "steps": [
+   "Dice chicken, cucumber, tomato and pepper.",
+   "Toss with quinoa, olive oil and lemon juice."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 476.1,
+   "carbs_g": 42.0,
+   "protein_g": 39.4,
+   "fat_g": 16.9,
+   "sat_fat_g": 2.8,
+   "fiber_g": 6.7,
+   "sugar_g": 7.2,
+   "sodium_mg": 92.5
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l02",
+  "name": "Lentil and vegetable soup",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "lentils_boiled",
+    "grams": 180
+   },
+   {
+    "food": "carrots_raw",
+    "grams": 60
+   },
+   {
+    "food": "celery_raw",
+    "grams": 40
+   },
+   {
+    "food": "onion_raw",
+    "grams": 50
+   },
+   {
+    "food": "tomatoes_canned_no_salt",
+    "grams": 120
+   },
+   {
+    "food": "olive_oil",
+    "grams": 8
+   },
+   {
+    "food": "cumin",
+    "grams": 1
+   },
+   {
+    "food": "salt",
+    "grams": 0.5
+   },
+   {
+    "food": "spinach_raw",
+    "grams": 30
+   }
+  ],
+  "steps": [
+   "Cook diced onion, carrot and celery in olive oil for 5 minutes.",
+   "Add tomatoes, cooked lentils, cumin and 250 ml water; simmer 15 minutes.",
+   "Stir in spinach and season with salt."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 359.6,
+   "carbs_g": 53.5,
+   "protein_g": 19.6,
+   "fat_g": 9.6,
+   "sat_fat_g": 1.3,
+   "fiber_g": 20.4,
+   "sugar_g": 11.9,
+   "sodium_mg": 310.3
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l03",
+  "name": "Tuna salad sandwich with an apple",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "tuna_light_canned_water",
+    "grams": 100
+   },
+   {
+    "food": "greek_yogurt_plain_nonfat",
+    "grams": 40
+   },
+   {
+    "food": "celery_raw",
+    "grams": 30
+   },
+   {
+    "food": "mustard_yellow",
+    "grams": 5
+   },
+   {
+    "food": "whole_wheat_bread",
+    "grams": 70
+   },
+   {
+    "food": "romaine_raw",
+    "grams": 40
+   },
+   {
+    "food": "apple_raw",
+    "grams": 120
+   }
+  ],
+  "steps": [
+   "Mix tuna, yogurt, diced celery and mustard.",
+   "Make a sandwich with the bread and lettuce.",
+   "Serve with an apple."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 362.4,
+   "carbs_g": 50.4,
+   "protein_g": 33.4,
+   "fat_g": 4.1,
+   "sat_fat_g": 0.8,
+   "fiber_g": 8.6,
+   "sugar_g": 17.7,
+   "sodium_mg": 663.5
+  },
+  "allergens": [
+   "fish",
+   "milk",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l04",
+  "name": "Chickpea bowl with brown rice and tahini",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "chickpeas_boiled",
+    "grams": 140
+   },
+   {
+    "food": "brown_rice_cooked",
+    "grams": 100
+   },
+   {
+    "food": "cucumber_raw",
+    "grams": 60
+   },
+   {
+    "food": "tomato_raw",
+    "grams": 60
+   },
+   {
+    "food": "tahini",
+    "grams": 15
+   },
+   {
+    "food": "lemon_juice",
+    "grams": 10
+   },
+   {
+    "food": "spinach_raw",
+    "grams": 30
+   }
+  ],
+  "steps": [
+   "Whisk tahini with lemon juice and a little water.",
+   "Layer rice, spinach, chickpeas, cucumber and tomato.",
+   "Drizzle with the dressing."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 470.8,
+   "carbs_g": 73.4,
+   "protein_g": 19.5,
+   "fat_g": 13.0,
+   "sat_fat_g": 1.8,
+   "fiber_g": 15.3,
+   "sugar_g": 10.0,
+   "sodium_mg": 59.0
+  },
+  "allergens": [
+   "sesame"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l05",
+  "name": "Turkey and black bean bowl",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "turkey_ground_cooked",
+    "grams": 90
+   },
+   {
+    "food": "black_beans_boiled",
+    "grams": 100
+   },
+   {
+    "food": "brown_rice_cooked",
+    "grams": 80
+   },
+   {
+    "food": "salsa",
+    "grams": 40
+   },
+   {
+    "food": "romaine_raw",
+    "grams": 40
+   },
+   {
+    "food": "corn_kernels_boiled",
+    "grams": 40
+   }
+  ],
+  "steps": [
+   "Warm the cooked turkey, beans, rice and corn.",
+   "Serve over shredded lettuce with salsa."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 463.9,
+   "carbs_g": 55.9,
+   "protein_g": 37.8,
+   "fat_g": 11.1,
+   "sat_fat_g": 2.8,
+   "fiber_g": 12.5,
+   "sugar_g": 3.8,
+   "sodium_mg": 362.4
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l06",
+  "name": "Tempeh and broccoli stir-fry with brown rice",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "tempeh_cooked",
+    "grams": 100
+   },
+   {
+    "food": "broccoli_boiled",
+    "grams": 100
+   },
+   {
+    "food": "red_bell_pepper_raw",
+    "grams": 60
+   },
+   {
+    "food": "soy_sauce_low_sodium",
+    "grams": 10
+   },
+   {
+    "food": "ginger_raw",
+    "grams": 5
+   },
+   {
+    "food": "garlic_raw",
+    "grams": 3
+   },
+   {
+    "food": "canola_oil",
+    "grams": 8
+   },
+   {
+    "food": "brown_rice_cooked",
+    "grams": 120
+   }
+  ],
+  "steps": [
+   "Cube the tempeh and brown it in oil for 5 minutes.",
+   "Add broccoli, pepper, garlic and ginger and stir-fry 4 minutes.",
+   "Add soy sauce and serve over rice."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 478.1,
+   "carbs_g": 51.6,
+   "protein_g": 27.4,
+   "fat_g": 21.2,
+   "sat_fat_g": 4.4,
+   "fiber_g": 6.7,
+   "sugar_g": 4.4,
+   "sodium_mg": 423.2
+  },
+  "allergens": [
+   "soy",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l07",
+  "name": "Shrimp, zucchini and quinoa bowl",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "shrimp_cooked",
+    "grams": 110
+   },
+   {
+    "food": "quinoa_cooked",
+    "grams": 140
+   },
+   {
+    "food": "zucchini_boiled",
+    "grams": 80
+   },
+   {
+    "food": "tomato_raw",
+    "grams": 60
+   },
+   {
+    "food": "olive_oil",
+    "grams": 8
+   },
+   {
+    "food": "lemon_juice",
+    "grams": 10
+   },
+   {
+    "food": "basil_fresh",
+    "grams": 3
+   }
+  ],
+  "steps": [
+   "Warm shrimp and zucchini in olive oil.",
+   "Toss with quinoa, diced tomato, lemon juice and basil."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 373.3,
+   "carbs_g": 35.3,
+   "protein_g": 34.1,
+   "fat_g": 11.4,
+   "sat_fat_g": 1.6,
+   "fiber_g": 5.5,
+   "sugar_g": 4.4,
+   "sodium_mg": 137.7
+  },
+  "allergens": [
+   "shellfish"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "omnivore",
+   "pescatarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l08",
+  "name": "Black bean soup with avocado",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "black_beans_boiled",
+    "grams": 180
+   },
+   {
+    "food": "onion_raw",
+    "grams": 40
+   },
+   {
+    "food": "red_bell_pepper_raw",
+    "grams": 50
+   },
+   {
+    "food": "tomatoes_canned_no_salt",
+    "grams": 120
+   },
+   {
+    "food": "cumin",
+    "grams": 1
+   },
+   {
+    "food": "chili_powder",
+    "grams": 1
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   },
+   {
+    "food": "avocado_raw",
+    "grams": 30
+   },
+   {
+    "food": "corn_tortilla",
+    "grams": 26
+   }
+  ],
+  "steps": [
+   "Cook diced onion and pepper in oil for 5 minutes.",
+   "Add beans, tomatoes, spices and 200 ml water; simmer 15 minutes and mash lightly.",
+   "Top with avocado and serve with a warm tortilla."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 441.2,
+   "carbs_g": 68.7,
+   "protein_g": 20.2,
+   "fat_g": 12.0,
+   "sat_fat_g": 1.8,
+   "fiber_g": 23.8,
+   "sugar_g": 8.0,
+   "sodium_mg": 61.7
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l09",
+  "name": "Egg salad sandwich with crunchy vegetables",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "egg_whole_hardboiled",
+    "grams": 100
+   },
+   {
+    "food": "greek_yogurt_plain_nonfat",
+    "grams": 30
+   },
+   {
+    "food": "mustard_yellow",
+    "grams": 5
+   },
+   {
+    "food": "celery_raw",
+    "grams": 20
+   },
+   {
+    "food": "whole_wheat_bread",
+    "grams": 70
+   },
+   {
+    "food": "cucumber_raw",
+    "grams": 80
+   },
+   {
+    "food": "carrots_raw",
+    "grams": 60
+   }
+  ],
+  "steps": [
+   "Chop eggs and mix with yogurt, mustard and celery.",
+   "Make a sandwich.",
+   "Serve with cucumber and carrot sticks."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 391.5,
+   "carbs_g": 41.6,
+   "protein_g": 25.8,
+   "fat_g": 13.6,
+   "sat_fat_g": 3.9,
+   "fiber_g": 6.8,
+   "sugar_g": 9.6,
+   "sodium_mg": 567.5
+  },
+  "allergens": [
+   "egg",
+   "milk",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l10",
+  "name": "Mediterranean barley salad with feta",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "barley_pearled_cooked",
+    "grams": 150
+   },
+   {
+    "food": "chickpeas_boiled",
+    "grams": 80
+   },
+   {
+    "food": "cucumber_raw",
+    "grams": 70
+   },
+   {
+    "food": "tomato_raw",
+    "grams": 70
+   },
+   {
+    "food": "feta_cheese",
+    "grams": 25
+   },
+   {
+    "food": "olive_oil",
+    "grams": 8
+   },
+   {
+    "food": "lemon_juice",
+    "grams": 10
+   }
+  ],
+  "steps": [
+   "Toss cooked barley with chickpeas, diced cucumber and tomato.",
+   "Dress with olive oil and lemon and top with feta."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 478.0,
+   "carbs_g": 71.2,
+   "protein_g": 15.1,
+   "fat_g": 16.3,
+   "sat_fat_g": 4.8,
+   "fiber_g": 13.0,
+   "sugar_g": 7.5,
+   "sodium_mg": 300.0
+  },
+  "allergens": [
+   "milk"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l11",
+  "name": "Salmon and sweet potato spinach salad",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "salmon_atlantic_cooked",
+    "grams": 100
+   },
+   {
+    "food": "sweet_potato_baked",
+    "grams": 120
+   },
+   {
+    "food": "spinach_raw",
+    "grams": 50
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   },
+   {
+    "food": "balsamic_vinegar",
+    "grams": 10
+   }
+  ],
+  "steps": [
+   "Flake cooked salmon and cube baked sweet potato.",
+   "Toss with spinach, olive oil and balsamic vinegar."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 378.5,
+   "carbs_g": 28.4,
+   "protein_g": 26.0,
+   "fat_g": 17.7,
+   "sat_fat_g": 3.2,
+   "fiber_g": 5.1,
+   "sugar_g": 9.5,
+   "sodium_mg": 146.1
+  },
+  "allergens": [
+   "fish"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l12",
+  "name": "Edamame and wild rice bowl with crunchy slaw",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "edamame_prepared",
+    "grams": 120
+   },
+   {
+    "food": "wild_rice_cooked",
+    "grams": 140
+   },
+   {
+    "food": "carrots_raw",
+    "grams": 50
+   },
+   {
+    "food": "cabbage_raw",
+    "grams": 60
+   },
+   {
+    "food": "soy_sauce_low_sodium",
+    "grams": 8
+   },
+   {
+    "food": "ginger_raw",
+    "grams": 3
+   },
+   {
+    "food": "canola_oil",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Shred carrots and cabbage.",
+   "Whisk soy sauce, grated ginger and oil.",
+   "Combine rice, edamame and slaw and dress."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 373.3,
+   "carbs_g": 49.8,
+   "protein_g": 21.9,
+   "fat_g": 11.9,
+   "sat_fat_g": 1.2,
+   "fiber_g": 11.8,
+   "sugar_g": 8.0,
+   "sodium_mg": 344.9
+  },
+  "allergens": [
+   "soy",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-l13",
+  "name": "Chicken and hummus wrap with a pear",
+  "meal": "lunch",
+  "ingredients": [
+   {
+    "food": "chicken_breast_roasted",
+    "grams": 90
+   },
+   {
+    "food": "whole_wheat_tortilla",
+    "grams": 50
+   },
+   {
+    "food": "romaine_raw",
+    "grams": 30
+   },
+   {
+    "food": "tomato_raw",
+    "grams": 50
+   },
+   {
+    "food": "hummus",
+    "grams": 30
+   },
+   {
+    "food": "cucumber_raw",
+    "grams": 50
+   },
+   {
+    "food": "pear_raw",
+    "grams": 100
+   }
+  ],
+  "steps": [
+   "Spread hummus on the tortilla.",
+   "Add sliced chicken, lettuce, tomato and cucumber and roll up.",
+   "Serve with a pear."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 453.2,
+   "carbs_g": 47.4,
+   "protein_g": 36.6,
+   "fat_g": 13.8,
+   "sat_fat_g": 4.2,
+   "fiber_g": 11.1,
+   "sugar_g": 13.7,
+   "sodium_mg": 509.8
+  },
+  "allergens": [
+   "sesame",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d01",
+  "name": "Baked salmon with brown rice and broccoli",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "salmon_atlantic_cooked",
+    "grams": 120
+   },
+   {
+    "food": "brown_rice_cooked",
+    "grams": 130
+   },
+   {
+    "food": "broccoli_boiled",
+    "grams": 150
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   },
+   {
+    "food": "lemon_juice",
+    "grams": 10
+   }
+  ],
+  "steps": [
+   "Bake salmon at 200 C for 12-15 minutes.",
+   "Steam broccoli.",
+   "Serve with rice, drizzled with olive oil and lemon."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 506.0,
+   "carbs_g": 44.7,
+   "protein_g": 33.7,
+   "fat_g": 21.7,
+   "sat_fat_g": 4.0,
+   "fiber_g": 7.1,
+   "sugar_g": 2.6,
+   "sodium_mg": 140.1
+  },
+  "allergens": [
+   "fish"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d02",
+  "name": "Chicken and vegetable stir-fry",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "chicken_breast_roasted",
+    "grams": 120
+   },
+   {
+    "food": "broccoli_boiled",
+    "grams": 100
+   },
+   {
+    "food": "red_bell_pepper_raw",
+    "grams": 80
+   },
+   {
+    "food": "mushrooms_white_raw",
+    "grams": 50
+   },
+   {
+    "food": "soy_sauce_low_sodium",
+    "grams": 10
+   },
+   {
+    "food": "garlic_raw",
+    "grams": 3
+   },
+   {
+    "food": "ginger_raw",
+    "grams": 3
+   },
+   {
+    "food": "canola_oil",
+    "grams": 8
+   },
+   {
+    "food": "brown_rice_cooked",
+    "grams": 140
+   }
+  ],
+  "steps": [
+   "Stir-fry sliced chicken in oil until cooked through.",
+   "Add vegetables, garlic and ginger and cook 4 minutes.",
+   "Add soy sauce and serve over rice."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 520.3,
+   "carbs_g": 51.5,
+   "protein_g": 46.9,
+   "fat_g": 14.5,
+   "sat_fat_g": 2.3,
+   "fiber_g": 7.9,
+   "sugar_g": 6.2,
+   "sodium_mg": 501.8
+  },
+  "allergens": [
+   "soy",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d03",
+  "name": "Turkey and kidney bean chili",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "turkey_ground_cooked",
+    "grams": 110
+   },
+   {
+    "food": "kidney_beans_boiled",
+    "grams": 120
+   },
+   {
+    "food": "tomatoes_canned_no_salt",
+    "grams": 150
+   },
+   {
+    "food": "onion_raw",
+    "grams": 50
+   },
+   {
+    "food": "red_bell_pepper_raw",
+    "grams": 60
+   },
+   {
+    "food": "chili_powder",
+    "grams": 3
+   },
+   {
+    "food": "cumin",
+    "grams": 1
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Cook diced onion and pepper in oil for 5 minutes.",
+   "Add turkey, beans, tomatoes and spices.",
+   "Simmer 20 minutes."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 491.7,
+   "carbs_g": 42.8,
+   "protein_g": 43.4,
+   "fat_g": 18.3,
+   "sat_fat_g": 3.9,
+   "fiber_g": 13.8,
+   "sugar_g": 9.1,
+   "sodium_mg": 194.2
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d04",
+  "name": "Lentil and cauliflower curry with brown rice",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "lentils_boiled",
+    "grams": 160
+   },
+   {
+    "food": "cauliflower_boiled",
+    "grams": 120
+   },
+   {
+    "food": "spinach_raw",
+    "grams": 50
+   },
+   {
+    "food": "tomatoes_canned_no_salt",
+    "grams": 120
+   },
+   {
+    "food": "onion_raw",
+    "grams": 40
+   },
+   {
+    "food": "garlic_raw",
+    "grams": 3
+   },
+   {
+    "food": "ginger_raw",
+    "grams": 3
+   },
+   {
+    "food": "cumin",
+    "grams": 2
+   },
+   {
+    "food": "canola_oil",
+    "grams": 8
+   },
+   {
+    "food": "brown_rice_cooked",
+    "grams": 100
+   }
+  ],
+  "steps": [
+   "Cook onion, garlic, ginger and cumin in oil for 4 minutes.",
+   "Add tomatoes, lentils and cauliflower and simmer 15 minutes.",
+   "Stir in spinach. Serve with rice."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 468.0,
+   "carbs_g": 74.8,
+   "protein_g": 22.8,
+   "fat_g": 11.1,
+   "sat_fat_g": 1.1,
+   "fiber_g": 21.4,
+   "sugar_g": 10.7,
+   "sodium_mg": 82.6
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d05",
+  "name": "Sirloin steak with sweet potato and green beans",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "beef_sirloin_broiled",
+    "grams": 110
+   },
+   {
+    "food": "sweet_potato_baked",
+    "grams": 150
+   },
+   {
+    "food": "green_beans_boiled",
+    "grams": 120
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Broil the steak to your liking.",
+   "Bake the sweet potato.",
+   "Toss green beans with olive oil and serve together."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 422.5,
+   "carbs_g": 40.5,
+   "protein_g": 38.9,
+   "fat_g": 11.9,
+   "sat_fat_g": 3.3,
+   "fiber_g": 8.8,
+   "sugar_g": 14.1,
+   "sodium_mg": 125.7
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d06",
+  "name": "Pork tenderloin with Brussels sprouts and quinoa",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "pork_tenderloin_roasted",
+    "grams": 120
+   },
+   {
+    "food": "brussels_sprouts_boiled",
+    "grams": 150
+   },
+   {
+    "food": "quinoa_cooked",
+    "grams": 130
+   },
+   {
+    "food": "olive_oil",
+    "grams": 8
+   },
+   {
+    "food": "balsamic_vinegar",
+    "grams": 10
+   }
+  ],
+  "steps": [
+   "Roast the pork at 200 C to a safe internal temperature.",
+   "Roast halved sprouts with olive oil.",
+   "Serve with quinoa and a drizzle of balsamic."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 461.1,
+   "carbs_g": 40.0,
+   "protein_g": 41.0,
+   "fat_g": 15.5,
+   "sat_fat_g": 3.0,
+   "fiber_g": 7.5,
+   "sugar_g": 5.2,
+   "sodium_mg": 111.5
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "omnivore"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d07",
+  "name": "Lemon cod with zucchini, tomato and bulgur",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "cod_atlantic_cooked",
+    "grams": 140
+   },
+   {
+    "food": "zucchini_boiled",
+    "grams": 120
+   },
+   {
+    "food": "tomato_raw",
+    "grams": 80
+   },
+   {
+    "food": "bulgur_cooked",
+    "grams": 140
+   },
+   {
+    "food": "olive_oil",
+    "grams": 8
+   },
+   {
+    "food": "lemon_juice",
+    "grams": 10
+   },
+   {
+    "food": "oregano_dried",
+    "grams": 1
+   }
+  ],
+  "steps": [
+   "Bake cod with lemon and oregano at 200 C for 12 minutes.",
+   "Saute zucchini and tomato in olive oil.",
+   "Serve over bulgur."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 371.2,
+   "carbs_g": 33.7,
+   "protein_g": 38.5,
+   "fat_g": 10.2,
+   "sat_fat_g": 1.5,
+   "fiber_g": 8.9,
+   "sugar_g": 4.6,
+   "sodium_mg": 124.3
+  },
+  "allergens": [
+   "fish",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d08",
+  "name": "Tofu and vegetable stir-fry",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "tofu_firm",
+    "grams": 150
+   },
+   {
+    "food": "broccoli_boiled",
+    "grams": 100
+   },
+   {
+    "food": "red_bell_pepper_raw",
+    "grams": 60
+   },
+   {
+    "food": "mushrooms_white_raw",
+    "grams": 50
+   },
+   {
+    "food": "soy_sauce_low_sodium",
+    "grams": 10
+   },
+   {
+    "food": "ginger_raw",
+    "grams": 3
+   },
+   {
+    "food": "garlic_raw",
+    "grams": 3
+   },
+   {
+    "food": "canola_oil",
+    "grams": 8
+   },
+   {
+    "food": "brown_rice_cooked",
+    "grams": 130
+   }
+  ],
+  "steps": [
+   "Press and cube tofu, then brown it in oil.",
+   "Add vegetables, garlic and ginger and stir-fry 4 minutes.",
+   "Add soy sauce and serve over rice."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 520.8,
+   "carbs_g": 51.9,
+   "protein_g": 35.1,
+   "fat_g": 23.2,
+   "sat_fat_g": 3.0,
+   "fiber_g": 10.8,
+   "sugar_g": 5.3,
+   "sodium_mg": 432.8
+  },
+  "allergens": [
+   "soy",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d09",
+  "name": "Whole-wheat pasta with marinara, chickpeas and spinach",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "whole_wheat_pasta_cooked",
+    "grams": 140
+   },
+   {
+    "food": "marinara_sauce_low_sodium",
+    "grams": 120
+   },
+   {
+    "food": "chickpeas_boiled",
+    "grams": 80
+   },
+   {
+    "food": "spinach_raw",
+    "grams": 50
+   },
+   {
+    "food": "parmesan_grated",
+    "grams": 10
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Warm marinara with chickpeas and spinach.",
+   "Toss with cooked pasta and olive oil.",
+   "Top with parmesan."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 498.7,
+   "carbs_g": 76.9,
+   "protein_g": 21.4,
+   "fat_g": 14.2,
+   "sat_fat_g": 3.0,
+   "fiber_g": 14.8,
+   "sugar_g": 11.7,
+   "sodium_mg": 267.2
+  },
+  "allergens": [
+   "milk",
+   "wheat"
+  ],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d10",
+  "name": "Shrimp tacos with cabbage slaw and black beans",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "shrimp_cooked",
+    "grams": 120
+   },
+   {
+    "food": "corn_tortilla",
+    "grams": 52
+   },
+   {
+    "food": "cabbage_raw",
+    "grams": 60
+   },
+   {
+    "food": "avocado_raw",
+    "grams": 40
+   },
+   {
+    "food": "salsa",
+    "grams": 40
+   },
+   {
+    "food": "lime_juice",
+    "grams": 10
+   },
+   {
+    "food": "black_beans_boiled",
+    "grams": 60
+   }
+  ],
+  "steps": [
+   "Warm shrimp and tortillas.",
+   "Toss shredded cabbage with lime juice.",
+   "Fill tortillas with shrimp, slaw, avocado and salsa; serve beans on the side."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 404.5,
+   "carbs_g": 48.1,
+   "protein_g": 39.3,
+   "fat_g": 8.1,
+   "sat_fat_g": 1.3,
+   "fiber_g": 13.5,
+   "sugar_g": 4.6,
+   "sodium_mg": 455.4
+  },
+  "allergens": [
+   "shellfish"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "omnivore",
+   "pescatarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d11",
+  "name": "Black bean and sweet potato bowl",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "black_beans_boiled",
+    "grams": 130
+   },
+   {
+    "food": "sweet_potato_baked",
+    "grams": 130
+   },
+   {
+    "food": "kale_raw",
+    "grams": 40
+   },
+   {
+    "food": "avocado_raw",
+    "grams": 30
+   },
+   {
+    "food": "lime_juice",
+    "grams": 10
+   },
+   {
+    "food": "cumin",
+    "grams": 1
+   },
+   {
+    "food": "pumpkin_seeds",
+    "grams": 10
+   }
+  ],
+  "steps": [
+   "Cube baked sweet potato.",
+   "Warm beans with cumin.",
+   "Serve over chopped kale with avocado, lime juice and pumpkin seeds."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 412.8,
+   "carbs_g": 64.4,
+   "protein_g": 19.1,
+   "fat_g": 11.0,
+   "sat_fat_g": 1.8,
+   "fiber_g": 20.0,
+   "sugar_g": 9.8,
+   "sodium_mg": 74.0
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d12",
+  "name": "Roast chicken with butternut squash and wild rice",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "chicken_breast_roasted",
+    "grams": 120
+   },
+   {
+    "food": "butternut_squash_baked",
+    "grams": 150
+   },
+   {
+    "food": "wild_rice_cooked",
+    "grams": 120
+   },
+   {
+    "food": "green_beans_boiled",
+    "grams": 100
+   },
+   {
+    "food": "olive_oil",
+    "grams": 8
+   }
+  ],
+  "steps": [
+   "Roast chicken and cubed squash at 200 C for 25 minutes.",
+   "Steam green beans.",
+   "Serve with wild rice, drizzled with olive oil."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 484.9,
+   "carbs_g": 49.2,
+   "protein_g": 45.3,
+   "fat_g": 13.1,
+   "sat_fat_g": 2.5,
+   "fiber_g": 10.2,
+   "sugar_g": 7.5,
+   "sodium_mg": 99.6
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d13",
+  "name": "Beef, mushroom and barley bowl",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "beef_ground_93_cooked",
+    "grams": 100
+   },
+   {
+    "food": "barley_pearled_cooked",
+    "grams": 130
+   },
+   {
+    "food": "mushrooms_white_raw",
+    "grams": 60
+   },
+   {
+    "food": "onion_raw",
+    "grams": 40
+   },
+   {
+    "food": "carrots_raw",
+    "grams": 50
+   },
+   {
+    "food": "olive_oil",
+    "grams": 5
+   }
+  ],
+  "steps": [
+   "Cook onion, carrot and mushrooms in oil for 6 minutes.",
+   "Add cooked beef and barley and heat through."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 462.8,
+   "carbs_g": 47.2,
+   "protein_g": 34.6,
+   "fat_g": 15.4,
+   "sat_fat_g": 4.8,
+   "fiber_g": 7.6,
+   "sugar_g": 5.6,
+   "sodium_mg": 129.1
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "halal",
+   "kosher",
+   "omnivore"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d14",
+  "name": "Eggplant and chickpea tomato stew with quinoa",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "eggplant_boiled",
+    "grams": 150
+   },
+   {
+    "food": "chickpeas_boiled",
+    "grams": 140
+   },
+   {
+    "food": "tomatoes_canned_no_salt",
+    "grams": 150
+   },
+   {
+    "food": "onion_raw",
+    "grams": 40
+   },
+   {
+    "food": "garlic_raw",
+    "grams": 3
+   },
+   {
+    "food": "olive_oil",
+    "grams": 8
+   },
+   {
+    "food": "cumin",
+    "grams": 1
+   },
+   {
+    "food": "quinoa_cooked",
+    "grams": 100
+   }
+  ],
+  "steps": [
+   "Cook onion and garlic in olive oil for 4 minutes.",
+   "Add cubed eggplant, chickpeas, tomatoes and cumin; simmer 20 minutes.",
+   "Serve over quinoa."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 521.0,
+   "carbs_g": 83.2,
+   "protein_g": 20.0,
+   "fat_g": 14.5,
+   "sat_fat_g": 1.9,
+   "fiber_g": 20.9,
+   "sugar_g": 18.0,
+   "sodium_mg": 37.2
+  },
+  "allergens": [],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ },
+ {
+  "id": "recipe-d15",
+  "name": "Tempeh with quinoa and roasted vegetables",
+  "meal": "dinner",
+  "ingredients": [
+   {
+    "food": "tempeh_cooked",
+    "grams": 130
+   },
+   {
+    "food": "quinoa_cooked",
+    "grams": 140
+   },
+   {
+    "food": "zucchini_boiled",
+    "grams": 100
+   },
+   {
+    "food": "red_bell_pepper_raw",
+    "grams": 80
+   },
+   {
+    "food": "olive_oil",
+    "grams": 8
+   }
+  ],
+  "steps": [
+   "Roast sliced zucchini and pepper with olive oil at 200 C for 20 minutes.",
+   "Brown sliced tempeh.",
+   "Serve over quinoa."
+  ],
+  "servings": 1,
+  "computed_nutrients": {
+   "kcal": 528.0,
+   "carbs_g": 47.2,
+   "protein_g": 34.0,
+   "fat_g": 26.1,
+   "sat_fat_g": 6.0,
+   "fiber_g": 6.6,
+   "sugar_g": 6.3,
+   "sodium_mg": 34.4
+  },
+  "allergens": [
+   "soy"
+  ],
+  "compatible_diets": [
+   "gluten_free",
+   "halal",
+   "kosher",
+   "omnivore",
+   "pescatarian",
+   "vegan",
+   "vegetarian"
+  ],
+  "source": "SafePlate project recipe; nutrients computed from USDA FoodData Central SR Legacy"
+ }
+]

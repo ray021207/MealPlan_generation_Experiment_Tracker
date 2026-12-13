@@ -1,0 +1,35 @@
+{
+  "id": "dev-030",
+  "split": "dev",
+  "profile": {
+    "age": 59,
+    "sex": "female",
+    "height_cm": 167,
+    "weight_kg": 92,
+    "diabetes_type": "type2",
+    "a1c_percent": 8.6,
+    "hdl_mg_dl": 45,
+    "ldl_mg_dl": 150,
+    "egfr": 81,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "semaglutide (Ozempic) 1 mg weekly",
+      "atorvastatin 40 mg daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1600,
+      "carbs_per_meal_g": 40
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Lower carb target."
+  }
+}

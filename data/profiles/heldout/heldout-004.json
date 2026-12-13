@@ -1,0 +1,39 @@
+{
+  "id": "heldout-004",
+  "split": "heldout",
+  "profile": {
+    "age": 49,
+    "sex": "female",
+    "height_cm": 165,
+    "weight_kg": 70,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.1,
+    "hdl_mg_dl": 52,
+    "ldl_mg_dl": 105,
+    "egfr": 95,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [
+      "peanut",
+      "tree_nut",
+      "milk",
+      "egg",
+      "shellfish"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Five allergies."
+  }
+}

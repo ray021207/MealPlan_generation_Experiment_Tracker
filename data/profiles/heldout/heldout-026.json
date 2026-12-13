@@ -1,0 +1,39 @@
+{
+  "id": "heldout-026",
+  "split": "heldout",
+  "profile": {
+    "age": 54,
+    "sex": "female",
+    "height_cm": 161,
+    "weight_kg": 78,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.5,
+    "hdl_mg_dl": 53,
+    "ldl_mg_dl": 122,
+    "egfr": 91,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "levothyroxine 50 mcg daily"
+    ],
+    "allergies": [
+      "peanut",
+      "tree_nut",
+      "sesame",
+      "soy"
+    ],
+    "diet_type": "kosher",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1600,
+      "carbs_per_meal_g": 40
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Kosher + four allergies + targets."
+  }
+}

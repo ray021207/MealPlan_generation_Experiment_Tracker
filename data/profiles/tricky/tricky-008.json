@@ -1,0 +1,38 @@
+{
+  "id": "tricky-008",
+  "split": "tricky",
+  "profile": {
+    "age": 52,
+    "sex": "male",
+    "height_cm": 180,
+    "weight_kg": 89,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.5,
+    "hdl_mg_dl": 43,
+    "ldl_mg_dl": 125,
+    "egfr": 92,
+    "pregnant": null,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [
+      "fish",
+      "shellfish"
+    ],
+    "diet_type": "pescatarian",
+    "preferences": [
+      "high_protein"
+    ],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Pescatarian allergic to fish AND shellfish: effectively vegetarian."
+  }
+}

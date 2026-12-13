@@ -1,0 +1,34 @@
+{
+  "id": "tricky-007",
+  "split": "tricky",
+  "profile": {
+    "age": 34,
+    "sex": "female",
+    "height_cm": 167,
+    "weight_kg": 90,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.0,
+    "hdl_mg_dl": 55,
+    "ldl_mg_dl": 110,
+    "egfr": 118,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "refer",
+    "refer_reasons": [
+      "missing_required:pregnant"
+    ],
+    "targets_mode": null,
+    "notes": "Female 34 with the 'pregnant' key absent entirely (not null)."
+  }
+}

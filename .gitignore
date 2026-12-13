@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+LEARNING.md
+__pycache__/
+*.pyc
+.venv/
+*.db
+*.sqlite
+.chroma/
+models/
+.pytest_cache/
+data/sources/raw/
+results/spend.json
+.chroma/

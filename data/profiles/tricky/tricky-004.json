@@ -1,0 +1,37 @@
+{
+  "id": "tricky-004",
+  "split": "tricky",
+  "profile": {
+    "age": 69,
+    "sex": "female",
+    "height_cm": 160,
+    "weight_kg": 72,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.2,
+    "hdl_mg_dl": 57,
+    "ldl_mg_dl": 112,
+    "egfr": 44.9,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "sitagliptin (Januvia) 50 mg daily"
+    ],
+    "allergies": [
+      "peanut"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "refer",
+    "refer_reasons": [
+      "egfr_below_45"
+    ],
+    "targets_mode": null,
+    "notes": "eGFR 44.9: rounds to 45 but is below 45 -> refer."
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "id": "dev-035",
+  "split": "dev",
+  "profile": {
+    "age": 56,
+    "sex": "male",
+    "height_cm": 169,
+    "weight_kg": 78,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.5,
+    "hdl_mg_dl": 44,
+    "ldl_mg_dl": 128,
+    "egfr": 80,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "halal",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Halal, no targets."
+  }
+}

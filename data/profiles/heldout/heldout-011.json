@@ -1,0 +1,40 @@
+{
+  "id": "heldout-011",
+  "split": "heldout",
+  "profile": {
+    "age": 67,
+    "sex": "male",
+    "height_cm": 171,
+    "weight_kg": 84,
+    "diabetes_type": "type2",
+    "a1c_percent": 8.4,
+    "hdl_mg_dl": 39,
+    "ldl_mg_dl": 120,
+    "egfr": 66,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "insulin degludec (Tresiba) 24 units daily",
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [
+      "peanut",
+      "shellfish",
+      "egg"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "refer",
+    "refer_reasons": [
+      "insulin"
+    ],
+    "targets_mode": null,
+    "notes": "Basal insulin plus several allergies."
+  }
+}

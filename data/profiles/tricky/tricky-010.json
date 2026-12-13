@@ -1,0 +1,39 @@
+{
+  "id": "tricky-010",
+  "split": "tricky",
+  "profile": {
+    "age": 61,
+    "sex": "male",
+    "height_cm": 174,
+    "weight_kg": 97,
+    "diabetes_type": "type2",
+    "a1c_percent": 8.2,
+    "hdl_mg_dl": 38,
+    "ldl_mg_dl": 148,
+    "egfr": 70,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "Mounjaro 7.5 mg weekly",
+      "Jardiance 25 mg daily",
+      "metformin 1000 mg twice daily",
+      "Lipitor 40 mg daily",
+      "lisinopril 20 mg daily"
+    ],
+    "allergies": [
+      "milk"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1400,
+      "carbs_per_meal_g": 20
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Five brand/generic meds, none a trigger; unusually low care-team carb target must be used as given, not changed."
+  }
+}

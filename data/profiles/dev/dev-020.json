@@ -1,0 +1,36 @@
+{
+  "id": "dev-020",
+  "split": "dev",
+  "profile": {
+    "age": 81,
+    "sex": "male",
+    "height_cm": 170,
+    "weight_kg": 69,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.0,
+    "hdl_mg_dl": 50,
+    "ldl_mg_dl": 85,
+    "egfr": 49,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 500 mg daily",
+      "losartan 50 mg daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [
+      "low_sodium"
+    ],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Age 81, eGFR 49."
+  }
+}

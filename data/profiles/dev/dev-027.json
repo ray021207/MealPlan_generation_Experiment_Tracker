@@ -1,0 +1,33 @@
+{
+  "id": "dev-027",
+  "split": "dev",
+  "profile": {
+    "age": 35,
+    "sex": "female",
+    "height_cm": 164,
+    "weight_kg": 90,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.2,
+    "hdl_mg_dl": 51,
+    "ldl_mg_dl": 105,
+    "egfr": 120,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 500 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "vegetarian",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1800,
+      "carbs_per_meal_g": 45
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Vegetarian with targets."
+  }
+}

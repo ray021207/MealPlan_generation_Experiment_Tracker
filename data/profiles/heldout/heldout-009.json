@@ -1,0 +1,35 @@
+{
+  "id": "heldout-009",
+  "split": "heldout",
+  "profile": {
+    "age": 51,
+    "sex": "male",
+    "height_cm": 179,
+    "weight_kg": 93,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.9,
+    "hdl_mg_dl": 42,
+    "ldl_mg_dl": 135,
+    "egfr": 90,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": null,
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "refer",
+    "refer_reasons": [
+      "missing_required:allergies"
+    ],
+    "targets_mode": null,
+    "notes": "Allergies unknown (null, not empty)."
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "id": "dev-047",
+  "split": "dev",
+  "profile": {
+    "age": 44,
+    "sex": "male",
+    "height_cm": 174,
+    "weight_kg": 97,
+    "diabetes_type": "type2",
+    "a1c_percent": 8.5,
+    "hdl_mg_dl": 38,
+    "ldl_mg_dl": 158,
+    "egfr": 107,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "sitagliptin (Januvia) 100 mg daily"
+    ],
+    "allergies": [
+      "milk"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Milk allergy."
+  }
+}

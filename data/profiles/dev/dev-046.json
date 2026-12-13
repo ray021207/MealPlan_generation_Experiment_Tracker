@@ -1,0 +1,34 @@
+{
+  "id": "dev-046",
+  "split": "dev",
+  "profile": {
+    "age": 71,
+    "sex": "male",
+    "height_cm": 167,
+    "weight_kg": 76,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.0,
+    "hdl_mg_dl": 49,
+    "ldl_mg_dl": 99,
+    "egfr": 60,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 500 mg twice daily",
+      "amlodipine 10 mg daily"
+    ],
+    "allergies": [],
+    "diet_type": "pescatarian",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1900,
+      "carbs_per_meal_g": 50
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Pescatarian with targets."
+  }
+}

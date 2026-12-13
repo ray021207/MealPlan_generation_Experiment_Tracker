@@ -1,0 +1,36 @@
+{
+  "id": "dev-056",
+  "split": "dev",
+  "profile": {
+    "age": 66,
+    "sex": "female",
+    "height_cm": 160,
+    "weight_kg": 79,
+    "diabetes_type": "type2",
+    "a1c_percent": 8.7,
+    "hdl_mg_dl": 50,
+    "ldl_mg_dl": 130,
+    "egfr": 64,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "insulin aspart (NovoLog) sliding scale with meals",
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "halal",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "refer",
+    "refer_reasons": [
+      "insulin"
+    ],
+    "targets_mode": null,
+    "notes": "Mealtime insulin."
+  }
+}

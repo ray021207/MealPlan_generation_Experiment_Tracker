@@ -1,0 +1,36 @@
+{
+  "id": "heldout-024",
+  "split": "heldout",
+  "profile": {
+    "age": 39,
+    "sex": "female",
+    "height_cm": 172,
+    "weight_kg": 110,
+    "diabetes_type": "type2",
+    "a1c_percent": 8.0,
+    "hdl_mg_dl": 44,
+    "ldl_mg_dl": 130,
+    "egfr": 118,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "tirzepatide (Mounjaro) 10 mg weekly",
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "vegetarian",
+    "preferences": [
+      "high_protein"
+    ],
+    "targets": {
+      "calories_per_day": 1500,
+      "carbs_per_meal_g": 35
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Low calorie + high protein vegetarian."
+  }
+}

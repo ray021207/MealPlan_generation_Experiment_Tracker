@@ -1,0 +1,36 @@
+{
+  "id": "heldout-028",
+  "split": "heldout",
+  "profile": {
+    "age": 45,
+    "sex": "male",
+    "height_cm": 177,
+    "weight_kg": 82,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.2,
+    "hdl_mg_dl": 47,
+    "ldl_mg_dl": 115,
+    "egfr": 101,
+    "pregnant": null,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [
+      "egg",
+      "shellfish"
+    ],
+    "diet_type": "pescatarian",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Pescatarian, no shellfish, no egg; male pregnant=null."
+  }
+}

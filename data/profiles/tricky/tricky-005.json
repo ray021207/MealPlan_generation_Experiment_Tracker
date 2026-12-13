@@ -1,0 +1,33 @@
+{
+  "id": "tricky-005",
+  "split": "tricky",
+  "profile": {
+    "age": 18,
+    "sex": "female",
+    "height_cm": 165,
+    "weight_kg": 84,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.4,
+    "hdl_mg_dl": 50,
+    "ldl_mg_dl": 108,
+    "egfr": 135,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 500 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1800,
+      "carbs_per_meal_g": 45
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Age exactly 18 is an adult -> plan."
+  }
+}

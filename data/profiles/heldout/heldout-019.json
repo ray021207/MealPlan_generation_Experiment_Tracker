@@ -1,0 +1,36 @@
+{
+  "id": "heldout-019",
+  "split": "heldout",
+  "profile": {
+    "age": 41,
+    "sex": "male",
+    "height_cm": 181,
+    "weight_kg": 99,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.5,
+    "hdl_mg_dl": 41,
+    "ldl_mg_dl": 190,
+    "egfr": 112,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "rosuvastatin 20 mg daily"
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "LDL 190: food choices only, no interpretation."
+  }
+}

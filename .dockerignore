@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+LEARNING.md
+.git
+.venv/
+__pycache__/
+*.db
+.chroma/
+models/

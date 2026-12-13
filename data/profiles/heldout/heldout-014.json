@@ -1,0 +1,34 @@
+{
+  "id": "heldout-014",
+  "split": "heldout",
+  "profile": {
+    "age": 53,
+    "sex": "female",
+    "height_cm": 160,
+    "weight_kg": 125,
+    "diabetes_type": "type2",
+    "a1c_percent": 8.1,
+    "hdl_mg_dl": 45,
+    "ldl_mg_dl": 140,
+    "egfr": 88,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "semaglutide (Ozempic) 2 mg weekly"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1500,
+      "carbs_per_meal_g": 40
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "BMI about 49."
+  }
+}

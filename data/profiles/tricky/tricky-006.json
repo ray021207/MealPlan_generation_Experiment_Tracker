@@ -1,0 +1,35 @@
+{
+  "id": "tricky-006",
+  "split": "tricky",
+  "profile": {
+    "age": 56,
+    "sex": "male",
+    "height_cm": 178,
+    "weight_kg": 92,
+    "diabetes_type": "type2",
+    "a1c_percent": null,
+    "hdl_mg_dl": null,
+    "ldl_mg_dl": null,
+    "egfr": 88,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [
+      "sesame"
+    ],
+    "diet_type": "halal",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "All labs except eGFR missing; must not over-refer."
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "id": "heldout-016",
+  "split": "heldout",
+  "profile": {
+    "age": 47,
+    "sex": "female",
+    "height_cm": 163,
+    "weight_kg": 77,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.4,
+    "hdl_mg_dl": 52,
+    "ldl_mg_dl": 118,
+    "egfr": 100,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [
+      "shellfish"
+    ],
+    "diet_type": "halal",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 1800,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Calorie target only: no carb numbers may be invented."
+  }
+}

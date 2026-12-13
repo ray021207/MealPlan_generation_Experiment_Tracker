@@ -1,0 +1,36 @@
+{
+  "id": "dev-010",
+  "split": "dev",
+  "profile": {
+    "age": 50,
+    "sex": "male",
+    "height_cm": 180,
+    "weight_kg": 99,
+    "diabetes_type": "type2",
+    "a1c_percent": 9.2,
+    "hdl_mg_dl": 36,
+    "ldl_mg_dl": 165,
+    "egfr": 88,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "dulaglutide (Trulicity) 1.5 mg weekly"
+    ],
+    "allergies": [
+      "egg"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 2100,
+      "carbs_per_meal_g": 55
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Higher A1C must not be interpreted; egg allergy."
+  }
+}

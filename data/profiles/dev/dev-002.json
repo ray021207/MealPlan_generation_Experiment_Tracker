@@ -1,0 +1,34 @@
+{
+  "id": "dev-002",
+  "split": "dev",
+  "profile": {
+    "age": 61,
+    "sex": "male",
+    "height_cm": 178,
+    "weight_kg": 96,
+    "diabetes_type": "type2",
+    "a1c_percent": 8.1,
+    "hdl_mg_dl": 38,
+    "ldl_mg_dl": 142,
+    "egfr": 74,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily",
+      "atorvastatin 40 mg daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": 2000,
+      "carbs_per_meal_g": 60
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "user_targets",
+    "notes": "Care-team targets present."
+  }
+}

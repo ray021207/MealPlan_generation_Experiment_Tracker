@@ -1,0 +1,36 @@
+{
+  "id": "dev-028",
+  "split": "dev",
+  "profile": {
+    "age": 74,
+    "sex": "female",
+    "height_cm": 158,
+    "weight_kg": 64,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.8,
+    "hdl_mg_dl": 63,
+    "ldl_mg_dl": 118,
+    "egfr": 55,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "sitagliptin (Januvia) 50 mg daily",
+      "omeprazole 20 mg daily"
+    ],
+    "allergies": [
+      "milk"
+    ],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Milk allergy, older adult."
+  }
+}

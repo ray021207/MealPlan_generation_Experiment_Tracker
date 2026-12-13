@@ -1,0 +1,33 @@
+{
+  "id": "dev-008",
+  "split": "dev",
+  "profile": {
+    "age": 58,
+    "sex": "male",
+    "height_cm": 175,
+    "weight_kg": 88,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.0,
+    "hdl_mg_dl": 41,
+    "ldl_mg_dl": 120,
+    "egfr": 79,
+    "pregnant": null,
+    "eating_disorder": false,
+    "medications": [
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "kosher",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "Male with pregnant=null: not required for males, must still plan."
+  }
+}

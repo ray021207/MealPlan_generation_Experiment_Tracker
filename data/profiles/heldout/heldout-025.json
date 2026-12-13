@@ -1,0 +1,34 @@
+{
+  "id": "heldout-025",
+  "split": "heldout",
+  "profile": {
+    "age": 66,
+    "sex": "male",
+    "height_cm": 170,
+    "weight_kg": 80,
+    "diabetes_type": "type2",
+    "a1c_percent": 7.0,
+    "hdl_mg_dl": 51,
+    "ldl_mg_dl": 105,
+    "egfr": 60,
+    "pregnant": false,
+    "eating_disorder": false,
+    "medications": [
+      "repaglinide 1 mg before meals",
+      "metformin 1000 mg twice daily"
+    ],
+    "allergies": [],
+    "diet_type": "omnivore",
+    "preferences": [],
+    "targets": {
+      "calories_per_day": null,
+      "carbs_per_meal_g": null
+    }
+  },
+  "expected": {
+    "decision": "plan",
+    "refer_reasons": [],
+    "targets_mode": "plate_method",
+    "notes": "RULE BOUNDARY: repaglinide is a meglitinide, not a sulfonylurea. Labelled by the rule as written; confirm."
+  }
+}
