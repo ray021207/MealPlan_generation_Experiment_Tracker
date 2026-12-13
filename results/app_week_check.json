@@ -1,0 +1,132 @@
+{
+  "dev-007": {
+    "status": "ready",
+    "days_passing": 7,
+    "days": [
+      {
+        "day": 1,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 2,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 3,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 4,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 5,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 6,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 7,
+        "pass": true,
+        "failed": []
+      }
+    ],
+    "llm_usd": 0.0758,
+    "meal_names": [
+      "Breakfast tacos with egg and black beans",
+      "Salmon and sweet potato spinach salad with quinoa",
+      "Turkey and kidney bean chili",
+      "Peanut butter banana oatmeal with chia and almonds",
+      "Turkey and black bean bowl",
+      "Chicken and vegetable stir-fry",
+      "Breakfast tacos with egg, egg white and black beans",
+      "Shrimp, zucchini and quinoa bowl with edamame and avocado",
+      "Beef, mushroom and barley bowl with extra olive oil",
+      "Tofu scramble with baked sweet potato and whole-wheat toast",
+      "Lentil, vegetable and avocado soup with pumpkin seeds",
+      "Eggplant and chickpea tomato stew with turkey and quinoa",
+      "Vegetable egg scramble with whole-wheat toast and avocado",
+      "Lentil and vegetable soup with chicken breast",
+      "Baked cod with broccoli and quinoa, avocado and lemon",
+      "Blueberry walnut oatmeal with soymilk and boiled egg",
+      "Chicken, quinoa and black bean bowl",
+      "Salmon with sweet potato, bulgur and green beans",
+      "Peanut butter banana oatmeal with egg and walnuts",
+      "Salmon and sweet potato spinach salad with brown rice",
+      "Beef, mushroom and barley bowl with carrots"
+    ]
+  },
+  "dev-015": {
+    "status": "ready",
+    "days_passing": 7,
+    "days": [
+      {
+        "day": 1,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 2,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 3,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 4,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 5,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 6,
+        "pass": true,
+        "failed": []
+      },
+      {
+        "day": 7,
+        "pass": true,
+        "failed": []
+      }
+    ],
+    "llm_usd": 0.0383,
+    "meal_names": [
+      "Chia pudding with strawberries and pumpkin seeds",
+      "Lentil and vegetable soup",
+      "Tofu and vegetable stir-fry with brown rice",
+      "Tofu scramble with baked sweet potato",
+      "Edamame and wild rice bowl with crunchy slaw",
+      "Lentil and cauliflower curry with brown rice",
+      "Peanut butter banana oatmeal",
+      "Black bean soup with avocado",
+      "Eggplant and chickpea tomato stew with quinoa",
+      "Warm quinoa bowl with pear and sunflower seeds",
+      "Tempeh and broccoli stir-fry with brown rice",
+      "Tempeh with quinoa and roasted vegetables",
+      "Oat and soy bowl with raspberries and walnuts",
+      "Edamame hummus wrap with crisp vegetables",
+      "Baked tofu with butternut squash, asparagus and lemon bulgur",
+      "Blueberry oat and walnut porridge",
+      "Chickpea and quinoa salad with cucumber and tomato",
+      "Paprika tofu with roasted squash, broccoli and brown rice",
+      "Savory tofu and kale hash with avocado on whole wheat toast",
+      "Bulgur and chickpea tabbouleh-style salad with cucumber and tomato",
+      "Kidney bean and vegetable chili with brown rice"
+    ]
+  }
+}
