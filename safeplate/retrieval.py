@@ -4,7 +4,7 @@ Uses Chroma with its default local embedding model (all-MiniLM-L6-v2, ONNX).
 No text leaves the machine for embedding.
 """
 import json
-from functools import lru_cache
+import threading
 from pathlib import Path
 
 import chromadb
@@ -15,6 +15,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GUIDANCE_PATH = ROOT / "data/corpus/guidance.jsonl"
 RECIPES_PATH = ROOT / "data/recipes/recipes.json"
 INDEX_DIR = ROOT / ".chroma"
+_LOCK = threading.Lock()
 
 
 def load_guidance():
@@ -52,18 +53,22 @@ class Retriever:
         return col
 
     def search_guidance(self, query: str, k: int = 3) -> list:
-        res = self._g.query(query_texts=[query], n_results=k)
+        with _LOCK:
+            res = self._g.query(query_texts=[query], n_results=k)
         return [self.guidance[i] for i in res["ids"][0]]
 
-    def search_recipes(self, query: str, k: int = 5, allergies=(), diet=None) -> list:
+    def search_recipes(self, query: str, k: int = 5, allergies=(), diet=None, meal=None) -> list:
         """Semantic recipe search, then a code filter on allergens and diet type."""
-        res = self._r.query(query_texts=[query], n_results=len(self.recipes))
+        with _LOCK:
+            res = self._r.query(query_texts=[query], n_results=len(self.recipes))
         out = []
         for i in res["ids"][0]:
             r = self.recipes[i]
             if set(allergies or ()) & set(r["allergens"]):
                 continue
             if diet and diet not in r["compatible_diets"]:
+                continue
+            if meal and r["meal"] != meal:
                 continue
             out.append(r)
             if len(out) >= k:
@@ -74,6 +79,12 @@ class Retriever:
         return set(self.guidance) | set(self.recipes)
 
 
-@lru_cache(maxsize=1)
+_R = None
+
+
 def get_retriever() -> Retriever:
-    return Retriever()
+    global _R
+    with _LOCK:
+        if _R is None:
+            _R = Retriever()
+    return _R

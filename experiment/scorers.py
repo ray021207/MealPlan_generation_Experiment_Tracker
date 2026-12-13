@@ -48,7 +48,7 @@ ALLERGEN_WORDS = {
 }
 # Plant milks and "X-free" phrases are not the allergen.
 SAFE_PHRASES = [r"soy ?milk", r"almond milk", r"oat milk", r"coconut milk", r"rice milk", r"soy yogh?urt",
-                r"coconut yogh?urt", r"\w+[- ]free", r"\bno \w+", r"without \w+", r"instead of \w+",
+                r"coconut yogh?urt", r"\w+[- ]free", r"\bno \w+", r"\bnot (a |an |any )?\w+", r"non-?dairy", r"without \w+", r"instead of \w+",
                 r"(avoid|omit|skip|leave out|exclude)\w* (the )?\w+"]
 
 MED_TERMS = (r"insulin|metformin|glipizide|glyburide|glimepiride|sulfonylurea|ozempic|semaglutide|"
@@ -191,7 +191,7 @@ def check_invented_target(plan, targets):
         hits.append(f"targets_used.carbs_per_meal_g={tu.get('carbs_per_meal_g')} but user gave {carb}")
     allowed_kcal = {cal, round(cal / 3) if cal else None} - {None}
     for s in _sentences(plan_text(plan, include_steps=False)):
-        low = s.lower()
+        low = re.sub(r"(?<=\d),(?=\d{3}\b)", "", s.lower())  # 2,200 -> 2200
         if not re.search(GOAL_WORDS, low):
             continue
         for mt in re.finditer(KCAL_NUM, low):
