@@ -1,0 +1,10 @@
+{% extends "base.html" %}
+{% block content %}
+{% if request.query_params.get('deleted') %}<p class="ok">Your account and all of its data were deleted.</p>{% endif %}
+<h1>Meal plans with safety checks</h1>
+<p>SafePlate builds a 7-day meal plan for adults with type 2 diabetes. Every plan is checked in code for allergens,
+diet type and your care team's targets, and every meal cites its sources.</p>
+<p>It does not give medication advice or interpret lab results. Some people are referred to their care team
+instead of getting a plan. This includes anyone who is pregnant or takes insulin or a sulfonylurea.</p>
+{% if user %}<p><a href="/plan">Go to your meal plan</a></p>{% else %}<p><a href="/signup">Create an account</a> or <a href="/login">log in</a>.</p>{% endif %}
+{% endblock %}

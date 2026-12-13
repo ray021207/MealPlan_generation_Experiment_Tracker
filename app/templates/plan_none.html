@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Meal plan{% endblock %}
+{% block content %}
+<h1>Your meal plan</h1>
+{% if not has_profile %}<p>First, <a href="/profile">fill in your health profile</a>.</p>
+{% else %}
+<form method="post" action="/plan" class="card"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <p>Make a 7-day plan from your profile. This takes a few minutes, because each day is checked by code and by a reviewer.</p>
+  <button type="submit">Make my 7-day plan</button></form>
+{% endif %}
+{% endblock %}

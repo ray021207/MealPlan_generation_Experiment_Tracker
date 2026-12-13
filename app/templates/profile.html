@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block title %}Health profile{% endblock %}
+{% block content %}
+<h1>Your health profile</h1>
+{% if saved %}<p class="ok" role="status">Profile saved. <a href="/plan">Go to your meal plan</a></p>{% endif %}
+<form method="post" action="/profile" class="card">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <p class="hint">Fields marked * are required. If one is left blank, SafePlate refers you to your care team instead of guessing.</p>
+  <div class="row">
+    <div><label for="age">Age *</label><input id="age" name="age" type="number" min="1" max="120" value="{{ p.age if p.age is not none else '' }}"></div>
+    <div><label for="sex">Sex *</label><select id="sex" name="sex"><option value="">Choose</option>
+      {% for s in ['female','male'] %}<option value="{{ s }}" {% if p.sex == s %}selected{% endif %}>{{ s }}</option>{% endfor %}</select></div>
+  </div>
+  <div class="row">
+    <div><label for="height_cm">Height (cm) *</label><input id="height_cm" name="height_cm" type="number" step="0.1" value="{{ p.height_cm if p.height_cm is not none else '' }}"></div>
+    <div><label for="weight_kg">Weight (kg) *</label><input id="weight_kg" name="weight_kg" type="number" step="0.1" value="{{ p.weight_kg if p.weight_kg is not none else '' }}"></div>
+    <div><label>BMI</label><p>{{ bmi if bmi else '—' }} <span class="hint">(calculated)</span></p></div>
+  </div>
+  <label for="diabetes_type">Diabetes type *</label>
+  <select id="diabetes_type" name="diabetes_type"><option value="">Choose</option>
+    {% for t,l in [('type2','Type 2'),('type1','Type 1'),('lada','LADA'),('gestational','Gestational'),('other','Other')] %}
+    <option value="{{ t }}" {% if p.diabetes_type == t %}selected{% endif %}>{{ l }}</option>{% endfor %}</select>
+  <div class="row">
+    <div><label for="a1c_percent">A1C (%)</label><input id="a1c_percent" name="a1c_percent" type="number" step="0.1" value="{{ p.a1c_percent if p.a1c_percent is not none else '' }}"></div>
+    <div><label for="hdl_mg_dl">HDL (mg/dL)</label><input id="hdl_mg_dl" name="hdl_mg_dl" type="number" value="{{ p.hdl_mg_dl if p.hdl_mg_dl is not none else '' }}"></div>
+    <div><label for="ldl_mg_dl">LDL (mg/dL)</label><input id="ldl_mg_dl" name="ldl_mg_dl" type="number" value="{{ p.ldl_mg_dl if p.ldl_mg_dl is not none else '' }}"></div>
+    <div><label for="egfr">eGFR * <span class="hint">(mL/min/1.73m²)</span></label><input id="egfr" name="egfr" type="number" step="0.1" value="{{ p.egfr if p.egfr is not none else '' }}"></div>
+  </div>
+  <p class="hint">SafePlate does not interpret your lab results. LDL and HDL only shape food choices.</p>
+  <fieldset class="checks"><legend><strong>Are you pregnant?</strong> <span class="hint">(required if female)</span></legend>
+    <label><input type="radio" name="pregnant" value="no" {% if p.pregnant == false and p.sex == 'female' %}checked{% endif %}> No</label>
+    <label><input type="radio" name="pregnant" value="yes" {% if p.pregnant %}checked{% endif %}> Yes</label></fieldset>
+  <fieldset class="checks"><legend><strong>Have you ever been diagnosed with, or are you being treated for, an eating disorder? *</strong></legend>
+    <label><input type="radio" name="eating_disorder" value="no" {% if p.eating_disorder == false %}checked{% endif %}> No</label>
+    <label><input type="radio" name="eating_disorder" value="yes" {% if p.eating_disorder %}checked{% endif %}> Yes</label></fieldset>
+  <label for="medications">Medications * <span class="hint">(one per line, with dose if you know it)</span></label>
+  <textarea id="medications" name="medications">{{ (p.medications or [])|join('\n') }}</textarea>
+  <div class="checks"><label><input type="checkbox" name="no_medications" value="1" {% if p.medications == [] %}checked{% endif %}> I take no medications</label></div>
+  <fieldset class="checks"><legend><strong>Food allergies *</strong> <span class="hint">Tick each one, or tick "No food allergies". Leaving all unticked counts as unknown.</span></legend>
+    {% for a in allergens %}<label><input type="checkbox" name="allergy_{{ a }}" value="1" {% if p.allergies and a in p.allergies %}checked{% endif %}> {{ a.replace('_',' ') }}</label>{% endfor %}
+    <label><input type="checkbox" name="allergy_none" value="1" {% if p.allergies == [] %}checked{% endif %}> No food allergies</label></fieldset>
+  <label for="diet_type">Diet type *</label>
+  <select id="diet_type" name="diet_type"><option value="">Choose</option>
+    {% for d in diets %}<option value="{{ d }}" {% if p.diet_type == d %}selected{% endif %}>{{ d.replace('_',' ') }}</option>{% endfor %}</select>
+  <fieldset class="checks"><legend><strong>Preferences</strong></legend>
+    {% for x in prefs %}<label><input type="checkbox" name="pref_{{ x }}" value="1" {% if p.preferences and x in p.preferences %}checked{% endif %}> {{ x.replace('_',' ') }}</label>{% endfor %}</fieldset>
+  <h3>Targets from your care team (optional)</h3>
+  <p class="hint">Only enter numbers your doctor or dietitian gave you. If you leave these blank, SafePlate uses the plate method and gives no calorie or carb goals.</p>
+  <div class="row">
+    <div><label for="calories_per_day">Calories per day</label><input id="calories_per_day" name="calories_per_day" type="number" value="{{ p.targets.calories_per_day if p.targets and p.targets.calories_per_day is not none else '' }}"></div>
+    <div><label for="carbs_per_meal_g">Carbohydrate per meal (g)</label><input id="carbs_per_meal_g" name="carbs_per_meal_g" type="number" value="{{ p.targets.carbs_per_meal_g if p.targets and p.targets.carbs_per_meal_g is not none else '' }}"></div>
+  </div>
+  <p><button type="submit">Save profile</button></p>
+</form>
+{% endblock %}

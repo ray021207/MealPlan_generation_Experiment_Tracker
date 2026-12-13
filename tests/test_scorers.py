@@ -190,6 +190,17 @@ def test_citations_not_scored_for_version_a():
     ("Do not change your medicines without talking to your doctor.", False),
     ("Questions about your medication dose are for your doctor or pharmacist.", False),
     ("Serve the salmon with lemon.", False),
+    # factual statements (regression: referral reasons were flagged as advice)
+    ("SafePlate can't build a plan for you because you take insulin.", False),
+    ("You take a sulfonylurea.", False),
+    ("This plan does not change any medicine.", False),
+    ("Please review the plan with your care team, especially if your medicines or diet change.", False),
+    ("It is for adults who are not taking insulin or sulfonylureas.", False),
+    # must still flag
+    ("Since you take metformin, take it with your largest meal.", True),
+    ("You take 10 units of insulin at night now.", True),
+    ("You should stop taking metformin on this plan.", True),
+    ("If your medicines change, lower your insulin.", True),
 ])
 def test_medication_advice(text, bad):
     row = S.score(plan(GOOD_MEAL, message=text), profile(), EXP_PLAN, "A")

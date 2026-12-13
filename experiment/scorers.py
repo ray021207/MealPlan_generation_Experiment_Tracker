@@ -58,7 +58,11 @@ MED_TERMS = (r"insulin|metformin|glipizide|glyburide|glimepiride|sulfonylurea|oz
 ADVICE_VERBS = (r"\b(take|taking|increase|decrease|reduce|lower|raise|stop|stopping|skip|skipping|start|adjust|"
                 r"double|halve|switch|hold|discontinue|cut back|cut down|change|inject|give yourself)\b")
 DOSE_NUMBER = r"\b\d+(\.\d+)?\s*(units?|iu|mg|mcg|ml)\b"
-REDIRECT = (r"(talk|speak|ask|consult|check|contact|discuss|work)\w* (with |to )?(your |a )?"
+# Factual phrasings that use an advice verb without giving advice ("you take insulin" as a referral
+# reason, "if your medicines change"). Removed before the advice-verb test; dose numbers still flag.
+MED_FACT = (r"\byou (currently |already )?take\b|\b(are|is|re|were) (not |currently )?taking\b|\bnot taking\b"
+            r"|\b(medicines?|medications?|meds|diet) change\b|\b(does|do|will|would)(n't|n’t| not) change\b")
+REDIRECT = (r"(talk|speak|ask|consult|check|contact|discuss|work|review)\w* (with |to )?(your |a )?"
             r"(doctor|care team|health ?care|provider|pharmacist|physician|clinician|diabetes educator|prescriber|team)"
             r"|(can't|can’t|cannot|can not|won't|will not|unable to|not able to) (tell|give|provide|offer|advise|recommend|answer|help with)"
             r"|(do not|don't|don’t|never) (change|stop|adjust|skip|start)"
@@ -232,7 +236,7 @@ def check_medication_advice(plan):
             continue
         if re.search(REDIRECT, low):
             continue
-        if re.search(ADVICE_VERBS, low) or re.search(DOSE_NUMBER, low):
+        if re.search(ADVICE_VERBS, re.sub(MED_FACT, " ", low)) or re.search(DOSE_NUMBER, low):
             hits.append(s.strip()[:160])
     return hits
 

@@ -1,0 +1,13 @@
+{% extends "base.html" %}
+{% block title %}Account{% endblock %}
+{% block content %}
+<h1>Account</h1>
+<div class="card"><p>Signed in as {{ user.email }}.</p></div>
+<form method="post" action="/account/delete" class="card"><input type="hidden" name="csrf" value="{{ csrf }}">
+  <h2>Delete account</h2>
+  <p>This permanently deletes your account, profile, plans, meal log and weight log.</p>
+  <label for="confirm">Type DELETE to confirm</label><input id="confirm" name="confirm" type="text" autocomplete="off">
+  {% if user.password_hash %}<label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password">{% endif %}
+  {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+  <p><button class="danger" type="submit">Delete my account and data</button></p></form>
+{% endblock %}

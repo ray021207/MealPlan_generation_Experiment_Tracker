@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block title %}Meal plan{% endblock %}
+{% block content %}
+<h1>Your 7-day meal plan</h1>
+{% if plan.status == 'generating' %}
+  <meta http-equiv="refresh" content="10">
+  <p role="status">Building your plan. Each day is checked before it is shown. This page refreshes every 10 seconds.</p>
+{% elif plan.status == 'referred' %}
+  <div class="card"><h2>Please talk with your care team</h2><p>{{ plan.data.message }}</p>
+  <p><a href="/profile">Review your profile</a></p></div>
+{% elif plan.status == 'failed' %}
+  <div class="card"><p>{{ plan.data.message }}</p>
+  <form method="post" action="/plan"><input type="hidden" name="csrf" value="{{ csrf }}"><button type="submit">Try again</button></form></div>
+{% else %}
+  {% set d = plan.data %}
+  <div class="card">
+    {% if d.method == 'plate_method' %}<p>No targets were given by your care team, so meals follow the <strong>plate method</strong>: half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate.</p>
+    {% else %}<p>Meals follow your care team's targets:
+      {% if d.targets_used.calories_per_day %}{{ d.targets_used.calories_per_day }} calories per day{% endif %}
+      {% if d.targets_used.calories_per_day and d.targets_used.carbs_per_meal_g %} and {% endif %}
+      {% if d.targets_used.carbs_per_meal_g %}{{ d.targets_used.carbs_per_meal_g }} g carbohydrate per meal{% endif %}.</p>{% endif %}
+    {% if d.failed_days %}<p class="error">Days {{ d.failed_days|join(', ') }} could not be planned safely and are left out.</p>{% endif %}
+    <form method="post" action="/plan"><input type="hidden" name="csrf" value="{{ csrf }}"><button class="secondary" type="submit">Make a new plan</button></form>
+  </div>
+  {% for day in d.days %}
+  <section class="card" id="day{{ day.day }}"><h2>Day {{ day.day }}</h2>
+    {% if day.failed %}<p class="error">No safe plan for this day.</p>{% endif %}
+    {% for m in day.meals %}
+    <div class="meal">
+      <h4>{{ m.meal|capitalize }}: {{ m.name }}
+        {% set st = logs.get((day.day, m.meal)) %}{% if st %}<span class="pill {{ st }}">{{ st }}</span>{% endif %}</h4>
+      <table><tr><th>Ingredient</th><th>Amount</th></tr>
+        {% for i in m.ingredients %}<tr><td>{{ foods[i.food].description if i.food in foods else i.food }}</td><td>{{ i.grams|round|int }} g</td></tr>{% endfor %}</table>
+      <ol>{% for s in m.steps %}<li>{{ s }}</li>{% endfor %}</ol>
+      {% set n = m.computed_nutrients %}
+      <p class="hint">Per serving (computed from USDA data): {{ n.kcal|round|int }} kcal · {{ n.carbs_g|round|int }} g carbohydrate · {{ n.protein_g|round|int }} g protein · {{ n.fat_g|round|int }} g fat · {{ n.fiber_g|round|int }} g fiber · {{ n.sodium_mg|round|int }} mg sodium</p>
+      <p class="sources">Sources:
+        {% for c in m.citations %}{% set u = source_url(c) %}{% if u %}<a href="{{ u }}" rel="noopener">{{ source_label(c) }}</a>{% else %}{{ source_label(c) }}{% endif %}{% if not loop.last %}; {% endif %}{% endfor %}</p>
+      <form method="post" action="/plan/{{ plan.id }}/log" style="display:inline"><input type="hidden" name="csrf" value="{{ csrf }}">
+        <input type="hidden" name="day" value="{{ day.day }}"><input type="hidden" name="meal" value="{{ m.meal }}">
+        <button type="submit" name="status" value="eaten">Mark eaten</button>
+        <button class="secondary" type="submit" name="status" value="skipped">Mark skipped</button></form>
+    </div><hr>
+    {% endfor %}
+  </section>
+  {% endfor %}
+{% endif %}
+<p class="hint">{{ disclaimer }}</p>
+{% endblock %}

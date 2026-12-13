@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block title %}Log in{% endblock %}
+{% block content %}
+<h1>Log in</h1>
+<div class="card">
+<form method="post" action="/login">
+  <input type="hidden" name="csrf" value="{{ csrf }}">
+  <label for="email">Email</label><input id="email" name="email" type="email" required autocomplete="email">
+  <label for="password">Password</label><input id="password" name="password" type="password" required autocomplete="current-password">
+  {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+  <p><button type="submit">Log in</button></p>
+</form>
+{% if google %}<p><a href="/auth/google">Log in with Google</a></p>{% endif %}
+</div>
+{% endblock %}
