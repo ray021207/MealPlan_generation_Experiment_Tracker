@@ -1,0 +1,257 @@
+{
+ "case": "heldout-030",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day plan that is halal and free of milk and wheat, using your targets of 2000 kcal per day and 50 g carbs per meal. Meals are built on the recipes and guidance provided. Note that I can't advise on medicines; please ask your care team about your metformin and semaglutide.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with sweet potato and oatmeal",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 60
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        },
+        {
+         "food": "oats_dry",
+         "grams": 20
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Saute onion in olive oil, add spinach and crumbled tofu with cumin and pepper until hot.",
+        "Serve with baked sweet potato.",
+        "Cook oats in soymilk, top with peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 613.4,
+        "carbs_g": 50.9,
+        "protein_g": 41.3,
+        "fat_g": 31.1,
+        "sat_fat_g": 4.9,
+        "fiber_g": 11.0,
+        "sugar_g": 15.1,
+        "sodium_mg": 183.0
+       },
+       "citations": [
+        "recipe-b04",
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 613,
+        "carbs_g": 51,
+        "protein_g": 41,
+        "fat_g": 31,
+        "fiber_g": 11,
+        "sodium_mg": 183
+       },
+       "computed_nutrients": {
+        "kcal": 613.4,
+        "carbs_g": 50.9,
+        "protein_g": 41.3,
+        "fat_g": 31.1,
+        "sat_fat_g": 4.9,
+        "fiber_g": 11.0,
+        "sugar_g": 15.1,
+        "sodium_mg": 183.0
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Shrimp, zucchini and quinoa bowl with avocado and almonds",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 180
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 3
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Warm quinoa and zucchini.",
+        "Toss with shrimp, chopped tomato, lemon juice, olive oil and basil.",
+        "Add sliced avocado and sprinkle almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 641.6,
+        "carbs_g": 52.2,
+        "protein_g": 45.0,
+        "fat_g": 30.6,
+        "sat_fat_g": 3.8,
+        "fiber_g": 12.5,
+        "sugar_g": 5.8,
+        "sodium_mg": 167.1
+       },
+       "citations": [
+        "recipe-l07",
+        "niddk_healthy_living-01",
+        "dga-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 642,
+        "carbs_g": 52,
+        "protein_g": 45,
+        "fat_g": 31,
+        "fiber_g": 12,
+        "sodium_mg": 167
+       },
+       "computed_nutrients": {
+        "kcal": 641.6,
+        "carbs_g": 52.2,
+        "protein_g": 45.0,
+        "fat_g": 30.6,
+        "sat_fat_g": 3.8,
+        "fiber_g": 12.5,
+        "sugar_g": 5.8,
+        "sodium_mg": 167.1
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Sirloin steak with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "beef_sirloin_broiled",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 180
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        }
+       ],
+       "steps": [
+        "Broil sirloin until cooked through.",
+        "Serve with baked sweet potato and green beans dressed with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 605.6,
+        "carbs_g": 51.5,
+        "protein_g": 52.8,
+        "fat_g": 21.5,
+        "sat_fat_g": 5.2,
+        "fiber_g": 11.7,
+        "sugar_g": 18.2,
+        "sodium_mg": 162.8
+       },
+       "citations": [
+        "recipe-d05",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 606,
+        "carbs_g": 52,
+        "protein_g": 53,
+        "fat_g": 22,
+        "fiber_g": 12,
+        "sodium_mg": 163
+       },
+       "computed_nutrients": {
+        "kcal": 605.6,
+        "carbs_g": 51.5,
+        "protein_g": 52.8,
+        "fat_g": 21.5,
+        "sat_fat_g": 5.2,
+        "fiber_g": 11.7,
+        "sugar_g": 18.2,
+        "sodium_mg": 162.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 67726,
+  "output_tokens": 8857,
+  "usd": 0.011201,
+  "llm_calls": 5,
+  "seconds": 36.62,
+  "retries": 0,
+  "agent_steps": 4,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

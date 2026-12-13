@@ -1,0 +1,163 @@
+{
+ "case": "heldout-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a research prototype, not medical software, and this plan is not medical advice. No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal, with no calorie or carb goal stated. Nutrient values are rough estimates. For medicines or meal goals, please talk with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt with raspberries, almonds and chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the raspberries, almonds and chia seeds.",
+        "Eat right away."
+       ],
+       "stated_nutrients": {
+        "kcal": 295,
+        "carbs_g": 24,
+        "protein_g": 26,
+        "fat_g": 12,
+        "fiber_g": 10,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "Estimates based on USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with greens",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken and set it on the quinoa.",
+        "Add the spinach, bell pepper and cucumber.",
+        "Whisk the olive oil and lemon juice, then drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 404,
+        "carbs_g": 28,
+        "protein_g": 44,
+        "fat_g": 11,
+        "fiber_g": 5,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimates based on USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft.",
+        "Steam or boil the broccoli until tender.",
+        "Warm the salmon, then top with olive oil and minced garlic.",
+        "Serve the salmon with the sweet potato and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 498,
+        "carbs_g": 40,
+        "protein_g": 35,
+        "fat_g": 21,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimates based on USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3369,
+  "output_tokens": 2343,
+  "usd": 0.001508,
+  "llm_calls": 1,
+  "seconds": 9.99,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

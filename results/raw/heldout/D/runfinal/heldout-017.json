@@ -1,0 +1,247 @@
+{
+ "case": "heldout-017",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day kosher, milk-free plan with about 45 g carbohydrate per meal, using the carb target in your profile. No calorie target was given, so I have not set one. Dairy is left out because of your milk allergy, and no pork or shellfish is used. This is a research prototype, not medical advice; please discuss your meal plan and medicines with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg and black beans",
+       "ingredients": [
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the corn tortillas in a dry pan.",
+        "Scramble the eggs in a pan until just set.",
+        "Warm the black beans.",
+        "Fill the tortillas with eggs, beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 392.3,
+        "carbs_g": 42.7,
+        "protein_g": 21.9,
+        "fat_g": 15.8,
+        "sat_fat_g": 4.1,
+        "fiber_g": 11.1,
+        "sugar_g": 2.4,
+        "sodium_mg": 381.4
+       },
+       "citations": [
+        "recipe-b08",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 392,
+        "carbs_g": 43,
+        "protein_g": 22,
+        "fat_g": 15,
+        "fiber_g": 11,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 392.3,
+        "carbs_g": 42.7,
+        "protein_g": 21.9,
+        "fat_g": 15.8,
+        "sat_fat_g": 4.1,
+        "fiber_g": 11.1,
+        "sugar_g": 2.4,
+        "sodium_mg": 381.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken quinoa salad with lemon",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool.",
+        "Dice the cucumber, tomato and red pepper.",
+        "Slice the roasted chicken.",
+        "Toss everything with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 476.1,
+        "carbs_g": 42.0,
+        "protein_g": 39.4,
+        "fat_g": 16.9,
+        "sat_fat_g": 2.8,
+        "fiber_g": 6.7,
+        "sugar_g": 7.2,
+        "sodium_mg": 92.5
+       },
+       "citations": [
+        "recipe-l01",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 476,
+        "carbs_g": 42,
+        "protein_g": 39,
+        "fat_g": 13,
+        "fiber_g": 7,
+        "sodium_mg": 250
+       },
+       "computed_nutrients": {
+        "kcal": 476.1,
+        "carbs_g": 42.0,
+        "protein_g": 39.4,
+        "fat_g": 16.9,
+        "sat_fat_g": 2.8,
+        "fiber_g": 6.7,
+        "sugar_g": 7.2,
+        "sodium_mg": 92.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and red pepper until soft.",
+        "Add the ground turkey and brown it.",
+        "Stir in the kidney beans, tomatoes, chili powder and cumin.",
+        "Simmer about 20 minutes until thick."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 17,
+        "fiber_g": 14,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 28181,
+  "output_tokens": 3533,
+  "usd": 0.004585,
+  "llm_calls": 3,
+  "seconds": 15.22,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

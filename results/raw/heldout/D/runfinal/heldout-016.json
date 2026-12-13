@@ -1,0 +1,246 @@
+{
+ "case": "heldout-016",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plan built to your 1800 kcal/day target (about 600 kcal per meal). No carb target was given, so none is set. Shellfish is excluded and all meals are halal (no pork).",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": null
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal (1.5x portion)",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 60
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 300
+        },
+        {
+         "food": "banana_raw",
+         "grams": 90
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 22.5
+        }
+       ],
+       "steps": [
+        "Simmer oats in soymilk for about 5 minutes, stirring often.",
+        "Slice the banana and stir into the oatmeal.",
+        "Top with peanut butter and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 604.0,
+        "carbs_g": 85.0,
+        "protein_g": 23.7,
+        "fat_g": 21.0,
+        "sat_fat_g": 3.7,
+        "fiber_g": 11.3,
+        "sugar_g": 25.9,
+        "sodium_mg": 161.3
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 605,
+        "carbs_g": 85,
+        "protein_g": 24,
+        "fat_g": 21,
+        "fiber_g": 12,
+        "sodium_mg": 80
+       },
+       "computed_nutrients": {
+        "kcal": 604.0,
+        "carbs_g": 85.0,
+        "protein_g": 23.7,
+        "fat_g": 21.0,
+        "sat_fat_g": 3.7,
+        "fiber_g": 11.3,
+        "sugar_g": 25.9,
+        "sodium_mg": 161.3
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with feta (1.25x portion)",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 187.5
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 87.5
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 87.5
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 31
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 12.5
+        }
+       ],
+       "steps": [
+        "Combine cooked barley and chickpeas in a bowl.",
+        "Add chopped cucumber and tomato.",
+        "Crumble feta over the top.",
+        "Whisk olive oil and lemon juice, pour over, and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 596.8,
+        "carbs_g": 89.0,
+        "protein_g": 18.9,
+        "fat_g": 20.4,
+        "sat_fat_g": 6.0,
+        "fiber_g": 16.2,
+        "sugar_g": 9.4,
+        "sodium_mg": 372.2
+       },
+       "citations": [
+        "recipe-l10",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 598,
+        "carbs_g": 89,
+        "protein_g": 19,
+        "fat_g": 20,
+        "fiber_g": 16,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 596.8,
+        "carbs_g": 89.0,
+        "protein_g": 18.9,
+        "fat_g": 20.4,
+        "sat_fat_g": 6.0,
+        "fiber_g": 16.2,
+        "sugar_g": 9.4,
+        "sodium_mg": 372.2
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice (1.15x portion)",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 138
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 115
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 92
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 57.5
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 11.5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3.5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3.5
+        },
+        {
+         "food": "canola_oil",
+         "grams": 9.2
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 161
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a pan over medium-high heat.",
+        "Add garlic and ginger and stir for 30 seconds.",
+        "Add chicken, broccoli, pepper and mushrooms and stir-fry until cooked.",
+        "Add low-sodium soy sauce and toss.",
+        "Serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 598.4,
+        "carbs_g": 59.3,
+        "protein_g": 54.0,
+        "fat_g": 16.7,
+        "sat_fat_g": 2.7,
+        "fiber_g": 9.1,
+        "sugar_g": 7.1,
+        "sodium_mg": 577.1
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 598,
+        "carbs_g": 60,
+        "protein_g": 54,
+        "fat_g": 17,
+        "fiber_g": 9,
+        "sodium_mg": 550
+       },
+       "computed_nutrients": {
+        "kcal": 598.4,
+        "carbs_g": 59.3,
+        "protein_g": 54.0,
+        "fat_g": 16.7,
+        "sat_fat_g": 2.7,
+        "fiber_g": 9.1,
+        "sugar_g": 7.1,
+        "sodium_mg": 577.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 29401,
+  "output_tokens": 4509,
+  "usd": 0.005195,
+  "llm_calls": 3,
+  "seconds": 18.3,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

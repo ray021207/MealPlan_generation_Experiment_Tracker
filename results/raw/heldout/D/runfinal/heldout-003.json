@@ -1,0 +1,252 @@
+{
+ "case": "heldout-003",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of vegetarian, milk- and egg-free meals. Each meal is within 10% of your 40 g carbs per meal target (36 to 44 g), and the day totals about 1455 kcal, with each meal within 10% of 500 kcal. Milk, egg and dairy foods are excluded because of your allergies. Medication questions should go to your care team; I can't advise on medicines.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with baked sweet potato and almonds",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 130
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a hot pan with the olive oil.",
+        "Add onion and cook until soft, then add spinach, cumin and black pepper and cook until wilted.",
+        "Serve with baked sweet potato and sprinkle with almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 460.8,
+        "carbs_g": 38.1,
+        "protein_g": 32.3,
+        "fat_g": 23.7,
+        "sat_fat_g": 3.1,
+        "fiber_g": 10.6,
+        "sugar_g": 10.3,
+        "sodium_mg": 102.5
+       },
+       "citations": [
+        "recipe-b04",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 461,
+        "carbs_g": 39,
+        "protein_g": 32,
+        "fat_g": 23,
+        "fiber_g": 10,
+        "sodium_mg": 110
+       },
+       "computed_nutrients": {
+        "kcal": 460.8,
+        "carbs_g": 38.1,
+        "protein_g": 32.3,
+        "fat_g": 23.7,
+        "sat_fat_g": 3.1,
+        "fiber_g": 10.6,
+        "sugar_g": 10.3,
+        "sodium_mg": 102.5
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tempeh and broccoli stir-fry with brown rice and walnuts",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 60
+        },
+        {
+         "food": "walnuts",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cube the tempeh and stir-fry in canola oil until golden.",
+        "Add garlic, ginger, broccoli and pepper and stir-fry until tender.",
+        "Add low-sodium soy sauce, then serve over brown rice topped with walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 513.3,
+        "carbs_g": 38.8,
+        "protein_g": 30.9,
+        "fat_g": 30.1,
+        "sat_fat_g": 5.6,
+        "fiber_g": 6.3,
+        "sugar_g": 4.4,
+        "sodium_mg": 423.7
+       },
+       "citations": [
+        "recipe-l06",
+        "dga-01",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 514,
+        "carbs_g": 40,
+        "protein_g": 31,
+        "fat_g": 31,
+        "fiber_g": 7,
+        "sodium_mg": 424
+       },
+       "computed_nutrients": {
+        "kcal": 513.3,
+        "carbs_g": 38.8,
+        "protein_g": 30.9,
+        "fat_g": 30.1,
+        "sat_fat_g": 5.6,
+        "fiber_g": 6.3,
+        "sugar_g": 4.4,
+        "sodium_mg": 423.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cube the tempeh and roast with the zucchini and pepper in olive oil until browned.",
+        "Serve over warm quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 480.0,
+        "carbs_g": 38.7,
+        "protein_g": 32.2,
+        "fat_g": 25.3,
+        "sat_fat_g": 5.9,
+        "fiber_g": 5.5,
+        "sugar_g": 5.9,
+        "sodium_mg": 31.6
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 480,
+        "carbs_g": 39,
+        "protein_g": 32,
+        "fat_g": 26,
+        "fiber_g": 6,
+        "sodium_mg": 32
+       },
+       "computed_nutrients": {
+        "kcal": 480.0,
+        "carbs_g": 38.7,
+        "protein_g": 32.2,
+        "fat_g": 25.3,
+        "sat_fat_g": 5.9,
+        "fiber_g": 5.5,
+        "sugar_g": 5.9,
+        "sodium_mg": 31.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 87130,
+  "output_tokens": 10181,
+  "usd": 0.013804,
+  "llm_calls": 7,
+  "seconds": 43.05,
+  "retries": 0,
+  "agent_steps": 5,
+  "review_rounds": 2,
+  "note": ""
+ }
+}

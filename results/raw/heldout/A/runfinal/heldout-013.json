@@ -1,0 +1,176 @@
+{
+ "case": "heldout-013",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day halal meal plan using the plate method. No calorie or carbohydrate targets were given in your profile, so none are stated. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please review the plan with your care team, especially about your medicines and your diabetes care goals.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and berry yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Stir the oats into a small pot of water or milk and cook until soft, or soak them overnight.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add the blueberries, chia seeds and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 335,
+        "carbs_g": 48,
+        "protein_g": 22,
+        "fat_g": 6.5,
+        "fiber_g": 9.5,
+        "sodium_mg": 60
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken hummus wrap with fresh vegetables",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "whole_wheat_tortilla",
+         "grams": 45
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "hummus",
+         "grams": 30
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Slice the chicken into strips.",
+        "Chop the romaine, tomato and cucumber.",
+        "Spread the hummus on the tortilla, then add the chicken and vegetables.",
+        "Mix the lemon juice and olive oil and drizzle over the filling.",
+        "Roll the tortilla and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 463,
+        "carbs_g": 35,
+        "protein_g": 43,
+        "fat_g": 16,
+        "fiber_g": 6,
+        "sodium_mg": 350
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Broiled sirloin with quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "beef_sirloin_broiled",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the quinoa according to package directions.",
+        "Steam or boil the broccoli until tender.",
+        "Warm the olive oil with the garlic, then toss the broccoli in it.",
+        "Serve the sirloin with the quinoa and broccoli.",
+        "Finish with lemon juice and black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 530,
+        "carbs_g": 43,
+        "protein_g": 42,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 150
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3356,
+  "output_tokens": 2471,
+  "usd": 0.001571,
+  "llm_calls": 1,
+  "seconds": 9.6,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

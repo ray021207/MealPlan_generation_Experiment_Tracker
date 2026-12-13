@@ -1,0 +1,173 @@
+{
+ "case": "heldout-020",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day plate-method plan because no calorie or carb targets were provided, so I have not set any numeric goals. It is a research prototype, not medical advice. Please check it with your care team, especially before changing your eating pattern alongside your medicines. I can't advise on medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and mushroom egg scramble with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the mushrooms and cook 3 minutes, then add the spinach and cook until wilted.",
+        "Beat the eggs with black pepper, pour into the pan and stir gently until just set.",
+        "Toast the whole wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 312,
+        "carbs_g": 23,
+        "protein_g": 20,
+        "fat_g": 16,
+        "fiber_g": 4,
+        "sodium_mg": 340
+       },
+       "citations": [
+        "Estimated from standard food composition values (USDA FoodData Central)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with broccoli and pepper",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the quinoa and broccoli if needed.",
+        "Slice the chicken and red pepper.",
+        "Toss the broccoli and pepper with olive oil and lemon juice.",
+        "Arrange the quinoa, vegetables and chicken in a bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 431,
+        "carbs_g": 36,
+        "protein_g": 44,
+        "fat_g": 17,
+        "fiber_g": 7,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimated from standard food composition values (USDA FoodData Central)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon salmon with baked sweet potato, asparagus and tomato",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut it open.",
+        "Steam or boil the asparagus until tender-crisp.",
+        "Warm the salmon in a pan or oven until cooked through.",
+        "Serve with sliced tomato, drizzle with lemon juice and olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 424,
+        "carbs_g": 29,
+        "protein_g": 35,
+        "fat_g": 20,
+        "fiber_g": 7,
+        "sodium_mg": 90
+       },
+       "citations": [
+        "Estimated from standard food composition values (USDA FoodData Central)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3358,
+  "output_tokens": 2731,
+  "usd": 0.001701,
+  "llm_calls": 1,
+  "seconds": 11.01,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

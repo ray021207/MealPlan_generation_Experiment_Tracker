@@ -1,0 +1,170 @@
+{
+ "case": "heldout-016",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day halal plan with no shellfish, built to your 1800 kcal/day target (about 600 kcal per meal). No carbohydrate target was given, so none is set. Estimates are approximate and this is a research prototype, not medical advice. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": null
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Yogurt, oat and berry bowl with banana and chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "banana_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Stir in the dry oats and chia seeds and let them soften for a few minutes.",
+        "Top with sliced banana, blueberries and chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 600,
+        "carbs_g": 82,
+        "protein_g": 39,
+        "fat_g": 14,
+        "fiber_g": 15,
+        "sodium_mg": 130
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Roasted chicken quinoa chickpea bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool slightly.",
+        "Slice the chicken and dice the red pepper.",
+        "Toss the quinoa, chickpeas, pepper and spinach together.",
+        "Add the chicken, then dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 640,
+        "carbs_g": 62,
+        "protein_g": 50,
+        "fat_g": 19,
+        "fiber_g": 13,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the salmon and keep it warm.",
+        "Cook the brown rice according to package directions.",
+        "Steam the broccoli and slice the carrots thinly.",
+        "Serve the salmon with rice and vegetables, drizzled with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 590,
+        "carbs_g": 50,
+        "protein_g": 42,
+        "fat_g": 24,
+        "fiber_g": 7,
+        "sodium_mg": 120
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3369,
+  "output_tokens": 2977,
+  "usd": 0.001825,
+  "llm_calls": 1,
+  "seconds": 12.68,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

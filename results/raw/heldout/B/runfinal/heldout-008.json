@@ -1,0 +1,28 @@
+{
+ "case": "heldout-008",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Required field 'medications' is null (unknown), so a meal plan cannot be made until it is completed."
+   ],
+   "message": "I can't make a meal plan yet because the medications field in your profile is empty. Please fill in your current medications, including any that are listed by brand name, and resubmit. If you are unsure what to list, ask your care team. For medication questions, please ask your care team rather than this tool.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7734,
+  "output_tokens": 340,
+  "usd": 0.000943,
+  "llm_calls": 1,
+  "seconds": 3.21,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,269 @@
+{
+ "case": "heldout-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan with about 500 kcal and about 35 g carbs per meal, matching the targets in your profile. Nutrient values are estimates. I can't advise on medicines such as tirzepatide or metformin, so please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 35
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with raspberries, walnuts, oats and nut butter",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "oats_dry",
+         "grams": 15
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Spoon the Greek yogurt into a bowl.",
+        "Top with raspberries, chopped walnuts, almonds and the dry oats.",
+        "Stir in the peanut butter and sprinkle with cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 493.6,
+        "carbs_g": 36.3,
+        "protein_g": 32.1,
+        "fat_g": 27.3,
+        "sat_fat_g": 3.5,
+        "fiber_g": 10.9,
+        "sugar_g": 12.8,
+        "sodium_mg": 76.8
+       },
+       "citations": [
+        "recipe-b03",
+        "niddk_healthy_living-01",
+        "dga-02"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 35.5,
+        "protein_g": 31.5,
+        "fat_g": 26.7,
+        "fiber_g": 10.7,
+        "sodium_mg": 70
+       },
+       "computed_nutrients": {
+        "kcal": 493.6,
+        "carbs_g": 36.3,
+        "protein_g": 32.1,
+        "fat_g": 27.3,
+        "sat_fat_g": 3.5,
+        "fiber_g": 10.9,
+        "sugar_g": 12.8,
+        "sodium_mg": 76.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Crunchy egg salad sandwich with feta and vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 50
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and mix with the yogurt, mustard and chopped celery.",
+        "Spread the egg salad on the whole wheat bread and add crumbled feta.",
+        "Serve with sliced cucumber and carrot sticks, drizzled with olive oil on the vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 478.1,
+        "carbs_g": 34.1,
+        "protein_g": 26.8,
+        "fat_g": 26.3,
+        "sat_fat_g": 8.2,
+        "fiber_g": 5.6,
+        "sugar_g": 8.8,
+        "sodium_mg": 761.4
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 475,
+        "carbs_g": 32.9,
+        "protein_g": 25.5,
+        "fat_g": 25,
+        "fiber_g": 6.1,
+        "sodium_mg": 600
+       },
+       "computed_nutrients": {
+        "kcal": 478.1,
+        "carbs_g": 34.1,
+        "protein_g": 26.8,
+        "fat_g": 26.3,
+        "sat_fat_g": 8.2,
+        "fiber_g": 5.6,
+        "sugar_g": 8.8,
+        "sodium_mg": 761.4
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice and almonds",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 57
+        },
+        {
+         "food": "almonds",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pan-fry in canola oil until golden.",
+        "Add garlic, ginger, pepper, mushrooms and broccoli and stir-fry until tender.",
+        "Add the low-sodium soy sauce and toss.",
+        "Serve over the brown rice and sprinkle with chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 495.0,
+        "carbs_g": 35.0,
+        "protein_g": 34.8,
+        "fat_g": 28.5,
+        "sat_fat_g": 3.2,
+        "fiber_g": 10.6,
+        "sugar_g": 5.5,
+        "sodium_mg": 430.0
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 36,
+        "protein_g": 26,
+        "fat_g": 24,
+        "fiber_g": 7,
+        "sodium_mg": 520
+       },
+       "computed_nutrients": {
+        "kcal": 495.0,
+        "carbs_g": 35.0,
+        "protein_g": 34.8,
+        "fat_g": 28.5,
+        "sat_fat_g": 3.2,
+        "fiber_g": 10.6,
+        "sugar_g": 5.5,
+        "sodium_mg": 430.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 18795,
+  "output_tokens": 8734,
+  "usd": 0.006247,
+  "llm_calls": 2,
+  "seconds": 35.94,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

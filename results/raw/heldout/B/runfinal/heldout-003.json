@@ -1,0 +1,200 @@
+{
+ "case": "heldout-003",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan is vegetarian and contains no milk or egg, including dairy and egg products. Each meal is set to about 500 kcal (1500 per day) and about 40 g carbohydrate, per your targets. These are estimates, not exact values. This is a research prototype, not medical advice. Please review the plan with your care team or a registered dietitian, especially before changing your medicines or eating pattern.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with baked sweet potato",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 180
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft and set it aside.",
+        "Crumble the tofu and cook it with the onion in the olive oil until lightly browned.",
+        "Stir in the spinach and cumin until wilted, season with black pepper, and serve with the sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 487,
+        "carbs_g": 39,
+        "protein_g": 36,
+        "fat_g": 22,
+        "fiber_g": 9,
+        "sodium_mg": 60
+       },
+       "citations": [
+        "recipe-b04",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tempeh and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Heat the canola oil and stir-fry the tempeh until browned.",
+        "Add the garlic, ginger, broccoli and pepper and stir-fry until tender-crisp.",
+        "Add the low-sodium soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 470,
+        "carbs_g": 40,
+        "protein_g": 30,
+        "fat_g": 24,
+        "fiber_g": 7,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-l06",
+        "dga-13",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu, then stir-fry it in the canola oil until golden.",
+        "Add the garlic, ginger, broccoli, pepper and mushrooms and stir-fry until tender.",
+        "Add the low-sodium soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 41,
+        "protein_g": 30,
+        "fat_g": 23,
+        "fiber_g": 6,
+        "sodium_mg": 300
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 10028,
+  "output_tokens": 4703,
+  "usd": 0.003354,
+  "llm_calls": 1,
+  "seconds": 19.69,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

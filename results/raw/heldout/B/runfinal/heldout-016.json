@@ -1,0 +1,176 @@
+{
+ "case": "heldout-016",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan targets your 1800 kcal per day (about 600 kcal per meal). No carbohydrate target was given, so none is set. Each meal is built on a recipe from the provided set, scaled to the calorie target. Shellfish and pork are excluded, and the meals follow halal rules. This is a research prototype, not medical advice. Please review the plan with your care team, and ask them about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": null
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal (scaled 1.5x)",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 60
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 300
+        },
+        {
+         "food": "banana_raw",
+         "grams": 90
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 22
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Slice the banana and stir it in.",
+        "Top with the peanut butter and serve warm."
+       ],
+       "stated_nutrients": {
+        "kcal": 605,
+        "carbs_g": 86,
+        "protein_g": 24,
+        "fat_g": 21,
+        "fiber_g": 12,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl (scaled 1.3x)",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 117
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 130
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 104
+        },
+        {
+         "food": "salsa",
+         "grams": 52
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 52
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 52
+        }
+       ],
+       "steps": [
+        "Warm the cooked turkey and black beans together.",
+        "Serve over the brown rice with corn.",
+        "Add chopped romaine and salsa on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 603,
+        "carbs_g": 73,
+        "protein_g": 49,
+        "fat_g": 10,
+        "fiber_g": 16,
+        "sodium_mg": 420
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili (scaled 1.2x)",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 132
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 144
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 180
+        },
+        {
+         "food": "onion_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 72
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3.6
+        },
+        {
+         "food": "cumin",
+         "grams": 1.2
+        },
+        {
+         "food": "olive_oil",
+         "grams": 6
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and bell pepper until soft.",
+        "Add the turkey, chili powder and cumin and brown.",
+        "Add the kidney beans and tomatoes, then simmer for 20 minutes."
+       ],
+       "stated_nutrients": {
+        "kcal": 590,
+        "carbs_g": 52,
+        "protein_g": 52,
+        "fat_g": 17,
+        "fiber_g": 17,
+        "sodium_mg": 300
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9274,
+  "output_tokens": 2132,
+  "usd": 0.001993,
+  "llm_calls": 1,
+  "seconds": 9.45,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

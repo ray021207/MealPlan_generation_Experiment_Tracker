@@ -1,0 +1,257 @@
+{
+ "case": "heldout-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One vegetarian day at 1500 kcal and 35 g carbs per meal, with high protein. Each meal is built around the cited recipes and adjusted to the targets. Estimates are approximate. This is not medical advice; please review changes with your care team.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 35
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt berry bowl with oats and peanut butter",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        },
+        {
+         "food": "oats_dry",
+         "grams": 20
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Stir the oats into the yogurt and let it sit for a few minutes.",
+        "Top with raspberries, walnuts, peanut butter and cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 458.0,
+        "carbs_g": 37.9,
+        "protein_g": 34.4,
+        "fat_g": 21.0,
+        "sat_fat_g": 2.8,
+        "fiber_g": 9.6,
+        "sugar_g": 13.4,
+        "sodium_mg": 94.2
+       },
+       "citations": [
+        "recipe-b03",
+        "niddk_healthy_living-01",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 458,
+        "carbs_g": 36,
+        "protein_g": 34,
+        "fat_g": 21,
+        "fiber_g": 10,
+        "sodium_mg": 94
+       },
+       "computed_nutrients": {
+        "kcal": 458.0,
+        "carbs_g": 37.9,
+        "protein_g": 34.4,
+        "fat_g": 21.0,
+        "sat_fat_g": 2.8,
+        "fiber_g": 9.6,
+        "sugar_g": 13.4,
+        "sodium_mg": 94.2
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables and cheddar",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 120
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Mash the eggs with the yogurt and mustard, then stir in the chopped celery.",
+        "Spread on the whole-wheat bread, add cheddar, and serve with cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 477.9,
+        "carbs_g": 38.3,
+        "protein_g": 31.6,
+        "fat_g": 22.0,
+        "sat_fat_g": 8.2,
+        "fiber_g": 6.2,
+        "sugar_g": 9.5,
+        "sodium_mg": 677.4
+       },
+       "citations": [
+        "recipe-l09",
+        "dga-01",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 37,
+        "protein_g": 32,
+        "fat_g": 22,
+        "fiber_g": 6,
+        "sodium_mg": 677
+       },
+       "computed_nutrients": {
+        "kcal": 477.9,
+        "carbs_g": 38.3,
+        "protein_g": 31.6,
+        "fat_g": 22.0,
+        "sat_fat_g": 8.2,
+        "fiber_g": 6.2,
+        "sugar_g": 9.5,
+        "sodium_mg": 677.4
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 65
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu, then pan-fry in the canola oil until golden.",
+        "Add garlic, ginger, mushrooms, pepper and broccoli and stir-fry until tender.",
+        "Add low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 458.5,
+        "carbs_g": 35.3,
+        "protein_g": 33.4,
+        "fat_g": 24.5,
+        "sat_fat_g": 2.9,
+        "fiber_g": 9.7,
+        "sugar_g": 5.2,
+        "sodium_mg": 430.2
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "niddk_healthy_living-01",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 466,
+        "carbs_g": 36,
+        "protein_g": 34,
+        "fat_g": 24,
+        "fiber_g": 9,
+        "sodium_mg": 431
+       },
+       "computed_nutrients": {
+        "kcal": 458.5,
+        "carbs_g": 35.3,
+        "protein_g": 33.4,
+        "fat_g": 24.5,
+        "sat_fat_g": 2.9,
+        "fiber_g": 9.7,
+        "sugar_g": 5.2,
+        "sodium_mg": 430.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 90949,
+  "output_tokens": 11810,
+  "usd": 0.015,
+  "llm_calls": 7,
+  "seconds": 47.72,
+  "retries": 0,
+  "agent_steps": 5,
+  "review_rounds": 2,
+  "note": ""
+ }
+}

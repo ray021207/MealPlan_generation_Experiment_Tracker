@@ -1,0 +1,177 @@
+{
+ "case": "heldout-029",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method (about half vegetables, a quarter protein, a quarter high-fiber carbohydrate) and states no calorie or carb goals. Salt is left out and the sodium is kept low, in line with your preference. This is a research prototype and not medical advice. Please ask your care team about your medicines and any changes to your diet.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and tomato egg scramble with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the spinach and tomato and cook for 2 minutes until the spinach wilts.",
+        "Beat the eggs with black pepper, pour into the pan and stir gently until just set.",
+        "Toast the bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 312,
+        "carbs_g": 20,
+        "protein_g": 18,
+        "fat_g": 16,
+        "fiber_g": 4,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon garlic chicken with quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Cook the quinoa according to package directions without added salt.",
+        "Steam or boil the broccoli for 4 minutes and drain.",
+        "Slice the chicken and red pepper, then toss with olive oil, lemon juice and minced garlic.",
+        "Combine with the quinoa and broccoli and serve warm."
+       ],
+       "stated_nutrients": {
+        "kcal": 429,
+        "carbs_g": 33,
+        "protein_g": 38,
+        "fat_g": 16,
+        "fiber_g": 6,
+        "sodium_mg": 117
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Paprika salmon with baked sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "paprika",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft, then halve it.",
+        "Season the salmon with paprika and lemon juice and cook in a pan with olive oil for about 4 minutes per side.",
+        "Steam the green beans for 5 minutes.",
+        "Serve the salmon with the sweet potato and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 462,
+        "carbs_g": 39,
+        "protein_g": 33,
+        "fat_g": 19,
+        "fiber_g": 7,
+        "sodium_mg": 176
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3395,
+  "output_tokens": 3154,
+  "usd": 0.001917,
+  "llm_calls": 1,
+  "seconds": 13.17,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

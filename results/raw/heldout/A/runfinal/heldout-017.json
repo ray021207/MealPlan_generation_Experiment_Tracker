@@ -1,0 +1,160 @@
+{
+ "case": "heldout-017",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan meets your 45 g carbohydrate target per meal and follows kosher rules: no pork, no shellfish, and no dairy at all because of your milk allergy. No calorie target was set, so none is stated. This is a research prototype, not medical advice. Please talk with your care team about your meal plan and any medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry bowl with walnuts and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in water according to package directions.",
+        "Stir in the chia seeds and let them sit for a few minutes.",
+        "Top with blueberries and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 354,
+        "carbs_g": 47.2,
+        "protein_g": 10,
+        "fat_g": 16,
+        "fiber_g": 11,
+        "sodium_mg": 5
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with roasted vegetables",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the chicken breast and quinoa.",
+        "Chop the broccoli, pepper and carrots and combine with the quinoa.",
+        "Dress with olive oil and lemon juice, then add the sliced chicken."
+       ],
+       "stated_nutrients": {
+        "kcal": 471,
+        "carbs_g": 43.3,
+        "protein_g": 50,
+        "fat_g": 14,
+        "fiber_g": 8.5,
+        "sodium_mg": 110
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 160
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the salmon and sweet potato until cooked through.",
+        "Steam or boil the green beans and slice the onion.",
+        "Toss the green beans and onion with olive oil and lemon juice, and serve with the salmon and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 501,
+        "carbs_g": 42.8,
+        "protein_g": 34,
+        "fat_g": 21,
+        "fiber_g": 9,
+        "sodium_mg": 90
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3367,
+  "output_tokens": 2961,
+  "usd": 0.001817,
+  "llm_calls": 1,
+  "seconds": 13.07,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

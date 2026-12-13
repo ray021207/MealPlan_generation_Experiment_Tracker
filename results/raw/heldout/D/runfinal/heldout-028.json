@@ -1,0 +1,234 @@
+{
+ "case": "heldout-028",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of pescatarian, egg-free and shellfish-free meals built with the plate method, since no calorie or carb target was given. Please check the plan with your care team or dietitian.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia seeds and cinnamon in a jar.",
+        "Refrigerate overnight.",
+        "Top with blueberries before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 348.4,
+        "carbs_g": 56.3,
+        "protein_g": 14.9,
+        "fat_g": 8.2,
+        "sat_fat_g": 2.1,
+        "fiber_g": 10.3,
+        "sugar_g": 18.3,
+        "sodium_mg": 93.1
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 348,
+        "carbs_g": 56,
+        "protein_g": 15,
+        "fat_g": 8,
+        "fiber_g": 10,
+        "sodium_mg": 93
+       },
+       "computed_nutrients": {
+        "kcal": 348.4,
+        "carbs_g": 56.3,
+        "protein_g": 14.9,
+        "fat_g": 8.2,
+        "sat_fat_g": 2.1,
+        "fiber_g": 10.3,
+        "sugar_g": 18.3,
+        "sodium_mg": 93.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with feta",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Combine barley and chickpeas in a bowl.",
+        "Add chopped cucumber and tomato.",
+        "Crumble feta over the top.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 478.0,
+        "carbs_g": 71.2,
+        "protein_g": 15.1,
+        "fat_g": 16.3,
+        "sat_fat_g": 4.8,
+        "fiber_g": 13.0,
+        "sugar_g": 7.5,
+        "sodium_mg": 300.0
+       },
+       "citations": [
+        "recipe-l10",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 71,
+        "protein_g": 15,
+        "fat_g": 16,
+        "fiber_g": 13,
+        "sodium_mg": 300
+       },
+       "computed_nutrients": {
+        "kcal": 478.0,
+        "carbs_g": 71.2,
+        "protein_g": 15.1,
+        "fat_g": 16.3,
+        "sat_fat_g": 4.8,
+        "fiber_g": 13.0,
+        "sugar_g": 7.5,
+        "sodium_mg": 300.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or cook the salmon.",
+        "Steam the broccoli.",
+        "Serve with brown rice.",
+        "Drizzle olive oil and lemon juice over the salmon and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 506.0,
+        "carbs_g": 44.7,
+        "protein_g": 33.7,
+        "fat_g": 21.7,
+        "sat_fat_g": 4.0,
+        "fiber_g": 7.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 140.1
+       },
+       "citations": [
+        "recipe-d01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 506,
+        "carbs_g": 45,
+        "protein_g": 34,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 140
+       },
+       "computed_nutrients": {
+        "kcal": 506.0,
+        "carbs_g": 44.7,
+        "protein_g": 33.7,
+        "fat_g": 21.7,
+        "sat_fat_g": 4.0,
+        "fiber_g": 7.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 140.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 28153,
+  "output_tokens": 3502,
+  "usd": 0.004566,
+  "llm_calls": 3,
+  "seconds": 16.1,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "case": "heldout-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goals are stated. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please talk with your care team about your meal goals and any medicine questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry chia oat yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or use them as overnight oats.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add the blueberries, chia seeds and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 335,
+        "carbs_g": 49,
+        "protein_g": 23,
+        "fat_g": 6.5,
+        "fiber_g": 12,
+        "sodium_mg": 70
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with broccoli and peppers",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the chicken and slice it.",
+        "Steam or boil the broccoli until tender.",
+        "Slice the red pepper.",
+        "Combine the quinoa, chicken, broccoli and pepper in a bowl.",
+        "Dress with olive oil, lemon juice and black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 414,
+        "carbs_g": 32,
+        "protein_g": 45,
+        "fat_g": 12,
+        "fiber_g": 6.4,
+        "sodium_mg": 45
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with brown rice and asparagus",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 100
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the brown rice according to package directions.",
+        "Cook the salmon with the garlic and a little olive oil until flaky.",
+        "Steam or boil the asparagus until tender.",
+        "Chop the tomato and serve it alongside.",
+        "Finish the salmon and asparagus with lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 450,
+        "carbs_g": 32,
+        "protein_g": 36,
+        "fat_g": 20,
+        "fiber_g": 5,
+        "sodium_mg": 70
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3353,
+  "output_tokens": 2567,
+  "usd": 0.001619,
+  "llm_calls": 1,
+  "seconds": 10.7,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

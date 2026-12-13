@@ -1,0 +1,179 @@
+{
+ "case": "heldout-022",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this one-day plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. Nutrient values are rough estimates. The plan avoids wheat, barley and rye (gluten-free), milk and dairy, egg, and soy. Oats were left out to keep the plan simple. This is a research prototype and not medical advice. For questions about your medicines or your blood sugar goals, please talk with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry quinoa bowl with walnuts",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Spoon the cooked quinoa into a bowl.",
+        "Top with the blueberries and walnuts.",
+        "Sprinkle with cinnamon and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 335,
+        "carbs_g": 48,
+        "protein_g": 9.5,
+        "fat_g": 13,
+        "fiber_g": 6.5,
+        "sodium_mg": 10
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken and chickpea salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber and tomato and place in a large bowl.",
+        "Slice the chicken and add it with the chickpeas.",
+        "Whisk the olive oil, lemon juice, black pepper and salt, then toss with the salad.",
+        "Serve immediately."
+       ],
+       "stated_nutrients": {
+        "kcal": 460,
+        "carbs_g": 31,
+        "protein_g": 45,
+        "fat_g": 16.5,
+        "fiber_g": 10,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon garlic salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Cook the brown rice and boil or steam the broccoli until tender.",
+        "Warm the olive oil and garlic gently, then spoon over the salmon with the lemon juice and salt.",
+        "Serve the salmon with the rice and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 510,
+        "carbs_g": 43,
+        "protein_g": 37,
+        "fat_g": 21,
+        "fiber_g": 6.5,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3387,
+  "output_tokens": 3179,
+  "usd": 0.001928,
+  "llm_calls": 1,
+  "seconds": 13.36,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

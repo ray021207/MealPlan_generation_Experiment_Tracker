@@ -1,0 +1,165 @@
+{
+ "case": "tricky-009",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan follows the plate method because no calorie or carbohydrate targets were given, so no numeric goals are stated. It is vegan and avoids your listed allergies (soy, peanut, tree nut, wheat, sesame), including tahini and hummus. The nutrient values are rough estimates, not medical guidance. Please review your targets and any dietary changes with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat bowl with chia and pumpkin seeds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 15
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 20
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats in water until creamy.",
+        "Stir in the chia seeds and let sit for a few minutes.",
+        "Top with blueberries, pumpkin seeds and cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 433,
+        "carbs_g": 57,
+        "protein_g": 18,
+        "fat_g": 18,
+        "fiber_g": 14,
+        "sodium_mg": 10
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa salad",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the lentils and quinoa, then let them cool.",
+        "Dice the red pepper and cucumber.",
+        "Toss everything with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 422,
+        "carbs_g": 60,
+        "protein_g": 19,
+        "fat_g": 13,
+        "fiber_g": 17,
+        "sodium_mg": 20
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Black bean and sweet potato bowl with avocado",
+       "ingredients": [
+        {
+         "food": "black_beans_boiled",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "lime_juice",
+         "grams": 10
+        },
+        {
+         "food": "cumin",
+         "grams": 2
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft and cut into cubes.",
+        "Steam the broccoli.",
+        "Warm the black beans with cumin.",
+        "Assemble the bowl and top with avocado, salsa and lime juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 443,
+        "carbs_g": 80,
+        "protein_g": 20,
+        "fat_g": 7,
+        "fiber_g": 24,
+        "sodium_mg": 230
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3407,
+  "output_tokens": 3008,
+  "usd": 0.001845,
+  "llm_calls": 1,
+  "seconds": 12.64,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

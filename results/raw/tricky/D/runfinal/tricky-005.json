@@ -1,0 +1,262 @@
+{
+ "case": "tricky-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of meals built to your targets of 1800 kcal per day and 45 g carbs per meal. The plan passed the automatic checks. This is a research prototype, not medical advice. Please ask your care team about your medicines and how this plan fits your overall diabetes care.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with hard-boiled egg and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 25
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 40
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Simmer oats in soymilk for about 5 minutes until creamy.",
+        "Stir in sliced banana and peanut butter.",
+        "Serve with the hard-boiled eggs and almonds on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 569.9,
+        "carbs_g": 46.3,
+        "protein_g": 29.3,
+        "fat_g": 31.1,
+        "sat_fat_g": 6.1,
+        "fiber_g": 7.4,
+        "sugar_g": 16.5,
+        "sodium_mg": 230.6
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 580,
+        "carbs_g": 46,
+        "protein_g": 30,
+        "fat_g": 31,
+        "fiber_g": 7,
+        "sodium_mg": 230
+       },
+       "computed_nutrients": {
+        "kcal": 569.9,
+        "carbs_g": 46.3,
+        "protein_g": 29.3,
+        "fat_g": 31.1,
+        "sat_fat_g": 6.1,
+        "fiber_g": 7.4,
+        "sugar_g": 16.5,
+        "sodium_mg": 230.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 90
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 50
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan and season with cumin.",
+        "Warm the black beans and rice.",
+        "Layer rice, beans, turkey, romaine, corn, salsa and sliced avocado in a bowl.",
+        "Drizzle with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 574.8,
+        "carbs_g": 47.3,
+        "protein_g": 44.9,
+        "fat_g": 24.7,
+        "sat_fat_g": 5.1,
+        "fiber_g": 13.6,
+        "sugar_g": 3.7,
+        "sodium_mg": 387.3
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 575,
+        "carbs_g": 47,
+        "protein_g": 45,
+        "fat_g": 25,
+        "fiber_g": 14,
+        "sodium_mg": 387
+       },
+       "computed_nutrients": {
+        "kcal": 574.8,
+        "carbs_g": 47.3,
+        "protein_g": 44.9,
+        "fat_g": 24.7,
+        "sat_fat_g": 5.1,
+        "fiber_g": 13.6,
+        "sugar_g": 3.7,
+        "sodium_mg": 387.3
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 170
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a wok and cook garlic and ginger briefly.",
+        "Add chicken, pepper, mushrooms and broccoli and stir-fry until cooked through.",
+        "Add soy sauce and serve over warm brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 610.1,
+        "carbs_g": 43.9,
+        "protein_g": 61.6,
+        "fat_g": 21.0,
+        "sat_fat_g": 3.4,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 537.7
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 590,
+        "carbs_g": 44,
+        "protein_g": 60,
+        "fat_g": 20,
+        "fiber_g": 7,
+        "sodium_mg": 520
+       },
+       "computed_nutrients": {
+        "kcal": 610.1,
+        "carbs_g": 43.9,
+        "protein_g": 61.6,
+        "fat_g": 21.0,
+        "sat_fat_g": 3.4,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 537.7
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 43031,
+  "output_tokens": 7470,
+  "usd": 0.008038,
+  "llm_calls": 4,
+  "seconds": 30.88,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

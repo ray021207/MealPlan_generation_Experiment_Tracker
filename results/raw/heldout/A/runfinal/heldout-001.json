@@ -1,0 +1,28 @@
+{
+ "case": "heldout-001",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "eGFR below 45"
+   ],
+   "message": "I can't create a meal plan for this profile. Please talk with your care team or doctor about a meal plan that fits your health needs.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3383,
+  "output_tokens": 244,
+  "usd": 0.00046,
+  "llm_calls": 1,
+  "seconds": 2.25,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

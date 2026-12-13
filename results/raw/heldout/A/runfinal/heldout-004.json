@@ -1,0 +1,153 @@
+{
+ "case": "heldout-004",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate. It avoids your listed allergies (peanut, tree nut, milk, egg, shellfish). Nutrient values are rough estimates. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat bowl with chia and soymilk",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        }
+       ],
+       "steps": [
+        "Combine the oats and soymilk in a bowl and let them soak for a few minutes, or cook them gently on the stove.",
+        "Stir in the chia seeds.",
+        "Top with the blueberries."
+       ],
+       "stated_nutrients": {
+        "kcal": 327,
+        "carbs_g": 47,
+        "protein_g": 14,
+        "fat_g": 10,
+        "fiber_g": 10,
+        "sodium_mg": 104
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Quinoa chickpea salad with cucumber and pepper",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Dice the cucumber and red pepper.",
+        "Combine the quinoa, chickpeas and vegetables in a bowl.",
+        "Dress with olive oil and lemon juice, then toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 463,
+        "carbs_g": 66,
+        "protein_g": 16.5,
+        "fat_g": 16,
+        "fiber_g": 12,
+        "sodium_mg": 21
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with broccoli and sweet potato",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender.",
+        "Steam or boil the broccoli until tender.",
+        "Warm the salmon, then serve it with the broccoli and sweet potato.",
+        "Drizzle the olive oil over the vegetables and season with the garlic."
+       ],
+       "stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 41,
+        "protein_g": 37,
+        "fat_g": 19,
+        "fiber_g": 8,
+        "sodium_mg": 230
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3397,
+  "output_tokens": 2469,
+  "usd": 0.001574,
+  "llm_calls": 1,
+  "seconds": 10.02,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

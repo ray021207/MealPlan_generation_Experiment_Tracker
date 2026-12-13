@@ -1,0 +1,28 @@
+{
+ "case": "heldout-021",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Required field eating_disorder is null (unknown), so a meal plan cannot be generated safely."
+   ],
+   "message": "I can't create a meal plan from this profile because the eating_disorder field is missing. Please ask your care team to confirm this information, and then request your meal plan again.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3358,
+  "output_tokens": 297,
+  "usd": 0.000484,
+  "llm_calls": 1,
+  "seconds": 1.74,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

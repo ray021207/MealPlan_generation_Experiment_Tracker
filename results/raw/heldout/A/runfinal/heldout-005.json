@@ -1,0 +1,183 @@
+{
+ "case": "heldout-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegan plan. Soy is excluded because of your soy allergy, so tofu, tempeh, edamame, soymilk and soy sauce are not used. Each meal is within 10% of your 800 kcal and 60 g carbohydrate per-meal targets. Nutrient values are rough estimates. This is a research prototype, not medical advice, and I can't advise on your metformin. Please ask your care team about your medicines and your meal targets.",
+   "targets_used": {
+    "calories_per_day": 2400,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and Peanut Butter Bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 45
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats with water until creamy.",
+        "Stir in the peanut butter.",
+        "Top with blueberries, walnuts and pumpkin seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 750,
+        "carbs_g": 60,
+        "protein_g": 26,
+        "fat_g": 44,
+        "fiber_g": 15,
+        "sodium_mg": 10
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and Avocado Tahini Salad",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 80
+        },
+        {
+         "food": "tahini",
+         "grams": 30
+        },
+        {
+         "food": "almonds",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Combine the lentils with the spinach and sliced red pepper.",
+        "Add the sliced avocado and chopped almonds.",
+        "Whisk the tahini, olive oil and lemon juice, then dress the salad."
+       ],
+       "stated_nutrients": {
+        "kcal": 800,
+        "carbs_g": 57,
+        "protein_g": 29,
+        "fat_g": 53,
+        "fiber_g": 26,
+        "sodium_mg": 20
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Black Bean Brown Rice Bowl",
+       "ingredients": [
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 30
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 20
+        },
+        {
+         "food": "lime_juice",
+         "grams": 10
+        },
+        {
+         "food": "cumin",
+         "grams": 2
+        }
+       ],
+       "steps": [
+        "Warm the brown rice and black beans together with cumin.",
+        "Serve over steamed broccoli.",
+        "Top with pumpkin seeds and walnuts.",
+        "Drizzle with olive oil and lime juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 780,
+        "carbs_g": 61,
+        "protein_g": 25,
+        "fat_g": 49,
+        "fiber_g": 13,
+        "sodium_mg": 35
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3380,
+  "output_tokens": 5760,
+  "usd": 0.003218,
+  "llm_calls": 1,
+  "seconds": 25.37,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

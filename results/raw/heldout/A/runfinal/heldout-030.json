@@ -1,0 +1,186 @@
+{
+ "case": "heldout-030",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan follows your calorie target (about 2000 kcal per day, split across meals) and carbohydrate target (about 50 g per meal). It avoids milk and wheat and is halal. Dairy and wheat products, including soy sauce, are left out, so check labels on any packaged items. This is a research prototype, not medical advice. Please talk with your care team about your medicines and your meal plan.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and Egg Scramble with Turkey and Blueberries",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 60
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Cook the oats in water until soft, then stir in cinnamon.",
+        "Scramble the eggs and crumble in the cooked turkey, heating through.",
+        "Serve the oats topped with blueberries, chopped almonds, and the egg and turkey scramble on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 702,
+        "carbs_g": 51,
+        "protein_g": 50,
+        "fat_g": 37,
+        "fiber_g": 10,
+        "sodium_mg": 260
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, Quinoa and Chickpea Salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool slightly.",
+        "Slice the chicken and chop the tomato and cucumber.",
+        "Combine the spinach, quinoa, chickpeas and vegetables in a bowl.",
+        "Top with the chicken, then dress with olive oil, lemon juice and black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 616,
+        "carbs_g": 50,
+        "protein_g": 66,
+        "fat_g": 21,
+        "fiber_g": 12,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked Salmon with Sweet Potato and Broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 180
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "paprika",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut into pieces.",
+        "Steam or boil the broccoli until just tender.",
+        "Rub the salmon with olive oil, garlic, paprika and lemon juice, then bake until cooked through.",
+        "Serve the salmon with the sweet potato and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 630,
+        "carbs_g": 47,
+        "protein_g": 47,
+        "fat_g": 27,
+        "fiber_g": 10,
+        "sodium_mg": 120
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3410,
+  "output_tokens": 3641,
+  "usd": 0.002161,
+  "llm_calls": 1,
+  "seconds": 15.02,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

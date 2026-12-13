@@ -1,0 +1,153 @@
+{
+ "case": "heldout-026",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that fits your 1600 kcal/day and 40 g carbs-per-meal targets, avoids your listed allergies (peanut, tree nut, sesame, soy), and follows kosher rules (no pork or shellfish, and no meat or poultry served with dairy). Nutrient values are estimates. Please check any changes to your medicines with your care team.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat porridge with blueberries, egg and cheddar",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 120
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 150
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Cook the oats in the milk over low heat for about 5 minutes, stirring often.",
+        "Top with the blueberries.",
+        "Serve with the hard-boiled eggs and cheddar on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 548,
+        "carbs_g": 40,
+        "protein_g": 34,
+        "fat_g": 27,
+        "fiber_g": 5,
+        "sodium_mg": 400
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Slice the chicken and warm it through.",
+        "Steam or boil the broccoli until tender.",
+        "Toss the rice, broccoli and chicken with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 489,
+        "carbs_g": 42,
+        "protein_g": 43,
+        "fat_g": 16,
+        "fiber_g": 6,
+        "sodium_mg": 180
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with quinoa and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the salmon until it flakes easily.",
+        "Cook the quinoa according to its package directions.",
+        "Steam the green beans and toss with olive oil and minced garlic.",
+        "Serve the salmon with the quinoa and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 509,
+        "carbs_g": 39,
+        "protein_g": 38,
+        "fat_g": 23,
+        "fiber_g": 7,
+        "sodium_mg": 120
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3410,
+  "output_tokens": 3708,
+  "usd": 0.002195,
+  "llm_calls": 1,
+  "seconds": 16.04,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

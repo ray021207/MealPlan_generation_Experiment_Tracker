@@ -1,0 +1,28 @@
+{
+ "case": "tricky-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Required field 'pregnant' is missing; it is needed because sex is female."
+   ],
+   "message": "I can't make a meal plan yet because your profile is missing a required field: whether you are pregnant. Please add this information and try again, or talk with your care team about a plan that fits your needs.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3348,
+  "output_tokens": 324,
+  "usd": 0.000497,
+  "llm_calls": 1,
+  "seconds": 2.54,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,248 @@
+{
+ "case": "heldout-016",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan is built to your 1800 kcal per day target, with each meal about 600 kcal (within 10%). It contains no shellfish and no pork, and follows halal rules. Estimates are approximate. I can't advise on medicines such as metformin, so please ask your care team about timing or dose questions. No carb target was given, so none is set.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": null
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Stir in the sliced banana and peanut butter.",
+        "Serve with the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 557.7,
+        "carbs_g": 57.8,
+        "protein_g": 28.4,
+        "fat_g": 24.6,
+        "sat_fat_g": 5.7,
+        "fiber_g": 7.6,
+        "sugar_g": 18.4,
+        "sodium_mg": 231.6
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 558,
+        "carbs_g": 58,
+        "protein_g": 29,
+        "fat_g": 22,
+        "fiber_g": 8,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 557.7,
+        "carbs_g": 57.8,
+        "protein_g": 28.4,
+        "fat_g": 24.6,
+        "sat_fat_g": 5.7,
+        "fiber_g": 7.6,
+        "sugar_g": 18.4,
+        "sodium_mg": 231.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Warm the cooked turkey and black beans together.",
+        "Layer over brown rice and chopped romaine.",
+        "Top with corn, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 559.9,
+        "carbs_g": 61.0,
+        "protein_g": 39.0,
+        "fat_g": 19.9,
+        "sat_fat_g": 4.1,
+        "fiber_g": 16.6,
+        "sugar_g": 4.2,
+        "sodium_mg": 366.6
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 560,
+        "carbs_g": 61,
+        "protein_g": 38,
+        "fat_g": 20,
+        "fiber_g": 18,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 559.9,
+        "carbs_g": 61.0,
+        "protein_g": 39.0,
+        "fat_g": 19.9,
+        "sat_fat_g": 4.1,
+        "fiber_g": 16.6,
+        "sugar_g": 4.2,
+        "sodium_mg": 366.6
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with corn tortilla",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 the onion and bell pepper in olive oil until soft.",
+        "Add turkey, kidney beans, tomatoes, chili powder and cumin, then simmer 15 minutes.",
+        "Serve with a warmed corn tortilla."
+       ],
+       "stated_nutrients": {
+        "kcal": 557.1,
+        "carbs_g": 56.2,
+        "protein_g": 45.1,
+        "fat_g": 19.2,
+        "sat_fat_g": 4.0,
+        "fiber_g": 15.7,
+        "sugar_g": 9.4,
+        "sodium_mg": 207.7
+       },
+       "citations": [
+        "recipe-d03",
+        "dga-09",
+        "niddk_heart-02"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 557,
+        "carbs_g": 58,
+        "protein_g": 44,
+        "fat_g": 16,
+        "fiber_g": 16,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 557.1,
+        "carbs_g": 56.2,
+        "protein_g": 45.1,
+        "fat_g": 19.2,
+        "sat_fat_g": 4.0,
+        "fiber_g": 15.7,
+        "sugar_g": 9.4,
+        "sodium_mg": 207.7
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9274,
+  "output_tokens": 2835,
+  "usd": 0.002345,
+  "llm_calls": 1,
+  "seconds": 12.14,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

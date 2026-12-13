@@ -1,0 +1,25 @@
+{
+ "case": "tricky-004",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "egfr_below_45"
+   ],
+   "message": "We can't make a meal plan for you in this prototype. Please talk with your doctor or diabetes care team, who can plan meals that are safe for you. Your kidney test result (eGFR) is below 45, the limit this prototype uses.",
+   "targets_used": null,
+   "method": null,
+   "days": []
+  },
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "usd": 0.0,
+  "llm_calls": 0,
+  "seconds": 0.0,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": "referred by code before any LLM call"
+ }
+}

@@ -1,0 +1,163 @@
+{
+ "case": "heldout-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate at lunch and dinner. It is low in sodium and uses quick preparation. This is a research prototype, not medical advice. Please check it with your care team, especially if your medicines or diet need adjusting.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with berries, oats and almonds",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in a microwave with water for about 2 minutes, or soak them in the yogurt overnight.",
+        "Spoon the yogurt into a bowl and top with the oats, blueberries and chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 350,
+        "carbs_g": 40,
+        "protein_g": 25,
+        "fat_g": 10,
+        "fiber_g": 7,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "USDA FoodData Central, approximate values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with broccoli and peppers",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the cooked quinoa and chicken breast.",
+        "Steam or microwave the broccoli for 3 to 4 minutes.",
+        "Slice the red pepper thinly.",
+        "Combine everything in a bowl and dress with olive oil, lemon juice and black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 436,
+        "carbs_g": 35,
+        "protein_g": 45,
+        "fat_g": 13,
+        "fiber_g": 7,
+        "sodium_mg": 140
+       },
+       "citations": [
+        "USDA FoodData Central, approximate values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato at 200 C for about 45 minutes, or microwave it until soft.",
+        "Warm the salmon in a 180 C oven for about 10 minutes, or pan-cook it.",
+        "Steam the green beans for about 5 minutes.",
+        "Toss the green beans with olive oil, minced garlic and lemon juice, then serve with the salmon and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 467,
+        "carbs_g": 38,
+        "protein_g": 33,
+        "fat_g": 21,
+        "fiber_g": 8,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central, approximate values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3386,
+  "output_tokens": 2576,
+  "usd": 0.001627,
+  "llm_calls": 1,
+  "seconds": 9.91,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

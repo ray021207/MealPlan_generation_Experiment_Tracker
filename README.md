@@ -14,6 +14,9 @@ It has two parts:
    C: + code checks, D: + planner and reviewer agents) on the same synthetic
    profiles.
 
+**Results:** code checks (version C) removed every measured violation on unseen
+profiles at about $0.002 per plan; see `REPORT.md`.
+
 See `PLAN.md` for the design, `docs/SOURCES.md` for every source and
 license, and `REPORT.md` for the results.
 

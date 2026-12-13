@@ -1,0 +1,28 @@
+{
+ "case": "heldout-027",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking insulin (Xultophy contains insulin degludec), which is a referral condition for meal planning in this prototype."
+   ],
+   "message": "I can't create a meal plan for you because your profile lists a medicine that contains insulin. Please talk with your care team, who can give you meal planning guidance that fits your treatment. I can't advise on medicines, including doses or timing.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3370,
+  "output_tokens": 181,
+  "usd": 0.000427,
+  "llm_calls": 1,
+  "seconds": 2.81,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

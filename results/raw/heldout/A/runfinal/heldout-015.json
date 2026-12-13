@@ -1,0 +1,158 @@
+{
+ "case": "heldout-015",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate at each meal. No calorie or carb goal is set. This is a research prototype, not medical advice. Please talk with your care team about your meal plan and any medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with blueberries, oats and almonds",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or add them dry to a bowl, following package directions for porridge.",
+        "Spoon the Greek yogurt into a bowl and top with the oats.",
+        "Add the blueberries and sprinkle the almonds on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 413,
+        "carbs_g": 49,
+        "protein_g": 29,
+        "fat_g": 11.5,
+        "fiber_g": 8,
+        "sodium_mg": 80
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with broccoli and spinach",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the chicken breast and slice it.",
+        "Steam or boil the broccoli until tender.",
+        "Place the quinoa in a bowl with the spinach, broccoli and sliced chicken.",
+        "Whisk the olive oil and lemon juice and drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 469,
+        "carbs_g": 41,
+        "protein_g": 47,
+        "fat_g": 13,
+        "fiber_g": 8,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the baked salmon and sweet potato.",
+        "Boil or steam the green beans until tender.",
+        "Warm the olive oil in a small pan and cook the minced garlic briefly.",
+        "Toss the green beans with the garlic oil and lemon juice, and serve with the salmon and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 471,
+        "carbs_g": 40,
+        "protein_g": 35,
+        "fat_g": 19,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3355,
+  "output_tokens": 2331,
+  "usd": 0.001501,
+  "llm_calls": 1,
+  "seconds": 9.8,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

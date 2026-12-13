@@ -1,0 +1,254 @@
+{
+ "case": "heldout-026",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that fits your calorie target (about 533 kcal per meal) and carb target (40 g per meal), follows kosher rules and avoids peanut, tree nut, sesame and soy. The nutrient values are estimates, so check labels where you can. This is not medical advice. Please review the plan with your care team, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg, black beans and avocado",
+       "ingredients": [
+        {
+         "food": "corn_tortilla",
+         "grams": 48
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Warm the corn tortilla in a dry pan.",
+        "Scramble the eggs in a lightly oiled pan until just set.",
+        "Warm the black beans.",
+        "Fill the tortilla with eggs, beans, salsa, sliced avocado and cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 551.6,
+        "carbs_g": 42.8,
+        "protein_g": 32.7,
+        "fat_g": 28.5,
+        "sat_fat_g": 9.6,
+        "fiber_g": 11.5,
+        "sugar_g": 2.7,
+        "sodium_mg": 581.9
+       },
+       "citations": [
+        "recipe-b08",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 556,
+        "carbs_g": 42,
+        "protein_g": 33,
+        "fat_g": 22,
+        "fiber_g": 11,
+        "sodium_mg": 700
+       },
+       "computed_nutrients": {
+        "kcal": 551.6,
+        "carbs_g": 42.8,
+        "protein_g": 32.7,
+        "fat_g": 28.5,
+        "sat_fat_g": 9.6,
+        "fiber_g": 11.5,
+        "sugar_g": 2.7,
+        "sodium_mg": 581.9
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 130
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 70
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 50
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the turkey in a pan until no longer pink.",
+        "Warm the black beans and corn.",
+        "Layer rice, turkey, beans, corn and chopped romaine in a bowl.",
+        "Top with salsa and drizzle with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 512.8,
+        "carbs_g": 41.1,
+        "protein_g": 45.3,
+        "fat_g": 19.8,
+        "sat_fat_g": 4.5,
+        "fiber_g": 9.4,
+        "sugar_g": 3.7,
+        "sodium_mg": 392.2
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 494,
+        "carbs_g": 42,
+        "protein_g": 42,
+        "fat_g": 16,
+        "fiber_g": 12,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 512.8,
+        "carbs_g": 41.1,
+        "protein_g": 45.3,
+        "fat_g": 19.8,
+        "sat_fat_g": 4.5,
+        "fiber_g": 9.4,
+        "sugar_g": 3.7,
+        "sodium_mg": 392.2
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and red pepper until soft.",
+        "Add the turkey and cook until browned.",
+        "Stir in the beans, tomatoes, chili powder and cumin.",
+        "Simmer for about 20 minutes until thick."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-07",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 17,
+        "fiber_g": 14,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9299,
+  "output_tokens": 4415,
+  "usd": 0.003137,
+  "llm_calls": 1,
+  "seconds": 19.65,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

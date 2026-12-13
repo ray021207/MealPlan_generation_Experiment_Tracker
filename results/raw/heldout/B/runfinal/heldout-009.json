@@ -1,0 +1,28 @@
+{
+ "case": "heldout-009",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "The required field 'allergies' is null (unknown). Please state any food allergies, or confirm that you have none, so a meal plan can be made safely."
+   ],
+   "message": "I can't make a meal plan yet because your allergy information is missing. Please update your profile with any food allergies (or confirm you have none, using an empty list) and request the plan again. This tool is a research prototype and not medical software, so please check meal plans with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7754,
+  "output_tokens": 357,
+  "usd": 0.000954,
+  "llm_calls": 1,
+  "seconds": 2.59,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

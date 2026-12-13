@@ -1,0 +1,200 @@
+{
+ "case": "heldout-006",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegan, high-protein plan that aims for your 1900 kcal/day target (about 633 kcal per meal) and your 50 g carbs per meal target. Nutrient values are rough estimates, so check labels if you need precision. This is a research prototype, not medical advice.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu Scramble on Whole Wheat Toast with Avocado and Peanut Butter",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 80
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        },
+        {
+         "food": "turmeric_placeholder",
+         "grams": 0
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a bowl and season with black pepper.",
+        "Heat the olive oil in a pan, add the tofu and cook 4 to 5 minutes until lightly golden.",
+        "Add the spinach and cook until wilted.",
+        "Toast the bread, spread with peanut butter, and top with sliced avocado.",
+        "Serve the tofu scramble alongside the toast."
+       ],
+       "stated_nutrients": {
+        "kcal": 607,
+        "carbs_g": 46.6,
+        "protein_g": 42,
+        "fat_g": 34,
+        "fiber_g": 13,
+        "sodium_mg": 450
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Tofu and Tempeh Brown Rice Bowl with Tahini Dressing",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "tempeh_cooked",
+         "grams": 70
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 50
+        },
+        {
+         "food": "tahini",
+         "grams": 20
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cube the tofu and tempeh, then pan-fry in the olive oil with cumin until browned.",
+        "Cook or warm the brown rice and place in a bowl.",
+        "Dice the cucumber and tomato and add to the bowl with the tofu and tempeh.",
+        "Whisk the tahini with lemon juice and a little water, then drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 665,
+        "carbs_g": 46.9,
+        "protein_g": 46.6,
+        "fat_g": 36,
+        "fiber_g": 15,
+        "sodium_mg": 40
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Chickpea, Edamame and Tofu Pasta with Zucchini and Garlic",
+       "ingredients": [
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 55
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 90
+        },
+        {
+         "food": "edamame_prepared",
+         "grams": 80
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 100
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 5
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Cook the pasta according to package directions and drain.",
+        "Warm the olive oil in a pan and gently cook the garlic for 1 minute.",
+        "Add the chopped zucchini, chickpeas, edamame and cubed tofu, and cook 5 to 6 minutes.",
+        "Toss with the pasta, torn basil and a small pinch of salt."
+       ],
+       "stated_nutrients": {
+        "kcal": 586,
+        "carbs_g": 53,
+        "protein_g": 42,
+        "fat_g": 28,
+        "fiber_g": 14,
+        "sodium_mg": 60
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3371,
+  "output_tokens": 5585,
+  "usd": 0.00313,
+  "llm_calls": 1,
+  "seconds": 24.22,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

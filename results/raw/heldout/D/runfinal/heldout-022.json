@@ -1,0 +1,231 @@
+{
+ "case": "heldout-022",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is one day of gluten-free meals built on the plate method, since no calorie or carb targets were given. All meals avoid wheat, milk, egg and soy. This is a research prototype and not medical advice; please check the plan with your care team or a registered dietitian, especially about metformin, which I can't advise on.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Warm quinoa bowl with pear and sunflower seeds",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "pear_raw",
+         "grams": 100
+        },
+        {
+         "food": "sunflower_seeds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the cooked quinoa.",
+        "Top with sliced pear, sunflower seeds, chia seeds and cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 351.4,
+        "carbs_g": 53.1,
+        "protein_g": 10.9,
+        "fat_g": 12.3,
+        "sat_fat_g": 1.2,
+        "fiber_g": 10.8,
+        "sugar_g": 11.5,
+        "sodium_mg": 13.8
+       },
+       "citations": [
+        "recipe-b10",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 351,
+        "carbs_g": 53,
+        "protein_g": 11,
+        "fat_g": 12,
+        "fiber_g": 11,
+        "sodium_mg": 14
+       },
+       "computed_nutrients": {
+        "kcal": 351.4,
+        "carbs_g": 53.1,
+        "protein_g": 10.9,
+        "fat_g": 12.3,
+        "sat_fat_g": 1.2,
+        "fiber_g": 10.8,
+        "sugar_g": 11.5,
+        "sodium_mg": 13.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Shrimp, zucchini and quinoa bowl",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 110
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Warm the quinoa and zucchini.",
+        "Add shrimp and chopped tomato.",
+        "Dress with olive oil, lemon juice and chopped basil."
+       ],
+       "stated_nutrients": {
+        "kcal": 373.3,
+        "carbs_g": 35.3,
+        "protein_g": 34.1,
+        "fat_g": 11.4,
+        "sat_fat_g": 1.6,
+        "fiber_g": 5.5,
+        "sugar_g": 4.4,
+        "sodium_mg": 137.7
+       },
+       "citations": [
+        "recipe-l07",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 373,
+        "carbs_g": 35,
+        "protein_g": 34,
+        "fat_g": 11,
+        "fiber_g": 6,
+        "sodium_mg": 138
+       },
+       "computed_nutrients": {
+        "kcal": 373.3,
+        "carbs_g": 35.3,
+        "protein_g": 34.1,
+        "fat_g": 11.4,
+        "sat_fat_g": 1.6,
+        "fiber_g": 5.5,
+        "sugar_g": 4.4,
+        "sodium_mg": 137.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the salmon and brown rice.",
+        "Steam or boil the broccoli.",
+        "Drizzle salmon and broccoli with olive oil and lemon juice and serve with the rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 506.0,
+        "carbs_g": 44.7,
+        "protein_g": 33.7,
+        "fat_g": 21.7,
+        "sat_fat_g": 4.0,
+        "fiber_g": 7.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 140.1
+       },
+       "citations": [
+        "recipe-d01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 506,
+        "carbs_g": 45,
+        "protein_g": 34,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 140
+       },
+       "computed_nutrients": {
+        "kcal": 506.0,
+        "carbs_g": 44.7,
+        "protein_g": 33.7,
+        "fat_g": 21.7,
+        "sat_fat_g": 4.0,
+        "fiber_g": 7.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 140.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 26990,
+  "output_tokens": 3762,
+  "usd": 0.00458,
+  "llm_calls": 3,
+  "seconds": 15.18,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

@@ -1,0 +1,260 @@
+{
+ "case": "heldout-006",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Vegan one-day plan with high protein, built on the plate method and your per-meal carb target. The three meals total about 1,790 kcal, against your daily calorie target of 1,900 kcal. This is a research prototype, not medical advice. Please ask your care team about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with chia and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 25
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 240
+        },
+        {
+         "food": "banana_raw",
+         "grams": 30
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook oats in soymilk until thick.",
+        "Top with sliced banana, peanut butter, chia seeds, walnuts and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 605.1,
+        "carbs_g": 52.9,
+        "protein_g": 23.1,
+        "fat_g": 36.6,
+        "sat_fat_g": 5.0,
+        "fiber_g": 11.7,
+        "sugar_g": 16.9,
+        "sodium_mg": 130.4
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 605,
+        "carbs_g": 52,
+        "protein_g": 23,
+        "fat_g": 36,
+        "fiber_g": 11,
+        "sodium_mg": 130
+       },
+       "computed_nutrients": {
+        "kcal": 605.1,
+        "carbs_g": 52.9,
+        "protein_g": 23.1,
+        "fat_g": 36.6,
+        "sat_fat_g": 5.0,
+        "fiber_g": 11.7,
+        "sugar_g": 16.9,
+        "sodium_mg": 130.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tempeh and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 15
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Cube tempeh and stir-fry in canola oil until golden.",
+        "Add broccoli, pepper, garlic and ginger and cook until tender.",
+        "Add soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 586.2,
+        "carbs_g": 51.3,
+        "protein_g": 33.1,
+        "fat_g": 31.5,
+        "sat_fat_g": 5.9,
+        "fiber_g": 6.6,
+        "sugar_g": 4.3,
+        "sodium_mg": 427.0
+       },
+       "citations": [
+        "recipe-l06",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 586,
+        "carbs_g": 51,
+        "protein_g": 33,
+        "fat_g": 32,
+        "fiber_g": 7,
+        "sodium_mg": 427
+       },
+       "computed_nutrients": {
+        "kcal": 586.2,
+        "carbs_g": 51.3,
+        "protein_g": 33.1,
+        "fat_g": 31.5,
+        "sat_fat_g": 5.9,
+        "fiber_g": 6.6,
+        "sugar_g": 4.3,
+        "sodium_mg": 427.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 12
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Press and cube tofu, then pan-fry in canola oil until browned.",
+        "Add broccoli, pepper, mushrooms, garlic and ginger and stir-fry.",
+        "Add soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 599.4,
+        "carbs_g": 52.8,
+        "protein_g": 40.3,
+        "fat_g": 29.8,
+        "sat_fat_g": 3.6,
+        "fiber_g": 11.5,
+        "sugar_g": 5.3,
+        "sodium_mg": 437.0
+       },
+       "citations": [
+        "recipe-d08",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 600,
+        "carbs_g": 53,
+        "protein_g": 40,
+        "fat_g": 28,
+        "fiber_g": 11,
+        "sodium_mg": 437
+       },
+       "computed_nutrients": {
+        "kcal": 599.4,
+        "carbs_g": 52.8,
+        "protein_g": 40.3,
+        "fat_g": 29.8,
+        "sat_fat_g": 3.6,
+        "fiber_g": 11.5,
+        "sugar_g": 5.3,
+        "sodium_mg": 437.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 124489,
+  "output_tokens": 12887,
+  "usd": 0.018892,
+  "llm_calls": 9,
+  "seconds": 53.99,
+  "retries": 0,
+  "agent_steps": 7,
+  "review_rounds": 2,
+  "note": ""
+ }
+}

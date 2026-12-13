@@ -1,0 +1,252 @@
+{
+ "case": "heldout-030",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that fits your 2,000 kcal/day and 50 g carbs-per-meal targets (each meal is estimated, so check with your care team or a dietitian). It is halal and excludes milk and wheat. This is a research prototype, not medical advice. I can't advise on your medicines (metformin, semaglutide); please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Savory buckwheat bowl with egg, tofu, kale and avocado",
+       "ingredients": [
+        {
+         "food": "buckwheat_groats_cooked",
+         "grams": 200
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 100
+        },
+        {
+         "food": "kale_raw",
+         "grams": 30
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the buckwheat groats and let them cool slightly.",
+        "Chop the kale and tomato and slice the avocado.",
+        "Cube the tofu and warm it in a pan with 5 g of the olive oil until lightly browned.",
+        "Build the bowl with buckwheat, kale, tomato, tofu, sliced egg and avocado, then drizzle with the remaining olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 688.7,
+        "carbs_g": 52.6,
+        "protein_g": 39.2,
+        "fat_g": 39.9,
+        "sat_fat_g": 7.5,
+        "fiber_g": 13.7,
+        "sugar_g": 5.2,
+        "sodium_mg": 169.3
+       },
+       "citations": [
+        "recipe-b07",
+        "dga-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 613,
+        "carbs_g": 50,
+        "protein_g": 30,
+        "fat_g": 30,
+        "fiber_g": 12,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 688.7,
+        "carbs_g": 52.6,
+        "protein_g": 39.2,
+        "fat_g": 39.9,
+        "sat_fat_g": 7.5,
+        "fiber_g": 13.7,
+        "sugar_g": 5.2,
+        "sodium_mg": 169.3
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Shrimp, zucchini and quinoa bowl with edamame",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 170
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 180
+        },
+        {
+         "food": "edamame_prepared",
+         "grams": 50
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 20
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool slightly.",
+        "Slice the zucchini and tomato and warm the zucchini briefly.",
+        "Combine quinoa, zucchini, tomato, edamame and shrimp in a bowl.",
+        "Dress with olive oil, lemon juice and chopped basil."
+       ],
+       "stated_nutrients": {
+        "kcal": 647.3,
+        "carbs_g": 48.4,
+        "protein_g": 56.2,
+        "fat_g": 27.0,
+        "sat_fat_g": 3.7,
+        "fiber_g": 9.2,
+        "sugar_g": 5.9,
+        "sodium_mg": 210.3
+       },
+       "citations": [
+        "recipe-l07",
+        "dga-01",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 667,
+        "carbs_g": 50,
+        "protein_g": 67,
+        "fat_g": 28,
+        "fiber_g": 10,
+        "sodium_mg": 200
+       },
+       "computed_nutrients": {
+        "kcal": 647.3,
+        "carbs_g": 48.4,
+        "protein_g": 56.2,
+        "fat_g": 27.0,
+        "sat_fat_g": 3.7,
+        "fiber_g": 9.2,
+        "sugar_g": 5.9,
+        "sodium_mg": 210.3
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Broiled sirloin with sweet potato, green beans and asparagus",
+       "ingredients": [
+        {
+         "food": "beef_sirloin_broiled",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 100
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Broil the sirloin to your preferred doneness and rest it before slicing.",
+        "Bake the sweet potato until tender and cut it into wedges.",
+        "Boil or steam the green beans and asparagus until tender.",
+        "Plate everything, sprinkle with pumpkin seeds and drizzle with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 672.8,
+        "carbs_g": 52.5,
+        "protein_g": 58.6,
+        "fat_g": 26.9,
+        "sat_fat_g": 6.2,
+        "fiber_g": 12.7,
+        "sugar_g": 17.5,
+        "sodium_mg": 177.2
+       },
+       "citations": [
+        "recipe-d05",
+        "dga-05",
+        "niddk_heart-02",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 659,
+        "carbs_g": 50,
+        "protein_g": 48,
+        "fat_g": 31,
+        "fiber_g": 12,
+        "sodium_mg": 100
+       },
+       "computed_nutrients": {
+        "kcal": 672.8,
+        "carbs_g": 52.5,
+        "protein_g": 58.6,
+        "fat_g": 26.9,
+        "sat_fat_g": 6.2,
+        "fiber_g": 12.7,
+        "sugar_g": 17.5,
+        "sodium_mg": 177.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 20775,
+  "output_tokens": 7661,
+  "usd": 0.005908,
+  "llm_calls": 2,
+  "seconds": 31.44,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

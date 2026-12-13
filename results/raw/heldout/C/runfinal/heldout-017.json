@@ -1,0 +1,233 @@
+{
+ "case": "heldout-017",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan with each meal at about 45 g carbohydrate, based on your carbs_per_meal_g target. No calorie target was given, so none is stated. All meals are free of milk and dairy, pork and shellfish, and do not combine meat or poultry with dairy. This is a research prototype, not medical advice. Please discuss your meal plan and medicines with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 28
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk until thick.",
+        "Slice the banana and stir it in.",
+        "Top with the peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 348.3,
+        "carbs_g": 46.3,
+        "protein_g": 14.1,
+        "fat_g": 13.2,
+        "sat_fat_g": 2.3,
+        "fiber_g": 6.1,
+        "sugar_g": 15.9,
+        "sodium_mg": 106.7
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 330,
+        "carbs_g": 42,
+        "protein_g": 12,
+        "fat_g": 11,
+        "fiber_g": 6,
+        "sodium_mg": 100
+       },
+       "computed_nutrients": {
+        "kcal": 348.3,
+        "carbs_g": 46.3,
+        "protein_g": 14.1,
+        "fat_g": 13.2,
+        "sat_fat_g": 2.3,
+        "fiber_g": 6.1,
+        "sugar_g": 15.9,
+        "sodium_mg": 106.7
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 200
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or reheat the sweet potato and cut it into cubes.",
+        "Arrange the spinach in a bowl, add the sweet potato and flaked salmon.",
+        "Dress with olive oil and balsamic vinegar."
+       ],
+       "stated_nutrients": {
+        "kcal": 450.5,
+        "carbs_g": 44.9,
+        "protein_g": 27.6,
+        "fat_g": 17.8,
+        "sat_fat_g": 3.2,
+        "fiber_g": 7.7,
+        "sugar_g": 14.7,
+        "sodium_mg": 174.9
+       },
+       "citations": [
+        "recipe-l11",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 440,
+        "carbs_g": 43,
+        "protein_g": 29,
+        "fat_g": 18,
+        "fiber_g": 7,
+        "sodium_mg": 80
+       },
+       "computed_nutrients": {
+        "kcal": 450.5,
+        "carbs_g": 44.9,
+        "protein_g": 27.6,
+        "fat_g": 17.8,
+        "sat_fat_g": 3.2,
+        "fiber_g": 7.7,
+        "sugar_g": 14.7,
+        "sodium_mg": 174.9
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 the onion and pepper in the olive oil.",
+        "Add the turkey and brown it.",
+        "Add the beans, tomatoes, chili powder and cumin, then simmer for 20 minutes."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 16,
+        "fiber_g": 14,
+        "sodium_mg": 180
+       },
+       "computed_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 19678,
+  "output_tokens": 4451,
+  "usd": 0.004193,
+  "llm_calls": 2,
+  "seconds": 18.92,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

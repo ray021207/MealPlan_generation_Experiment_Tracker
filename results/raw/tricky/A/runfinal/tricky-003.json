@@ -1,0 +1,184 @@
+{
+ "case": "tricky-003",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that aims for your 1,900 kcal per day and 50 g carbs per meal targets. Nutrient values are rough estimates, so check them against your own food labels. This plan is not medical advice. Please talk with your care team about your medicines and any changes to your diet.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with milk, blueberries, walnuts and eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the milk over low heat for about 5 minutes, stirring often.",
+        "Stir the blueberries into the oats.",
+        "Sprinkle the walnuts on top.",
+        "Serve with the hard-boiled eggs and a small spoon of peanut butter on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 629,
+        "carbs_g": 53,
+        "protein_g": 31,
+        "fat_g": 33,
+        "fiber_g": 8,
+        "sodium_mg": 250
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Quinoa and tofu salad with feta and vegetables",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Rinse and drain the cooked quinoa.",
+        "Cube the tofu and pan-fry it in half the olive oil until golden.",
+        "Chop the spinach, pepper and cucumber.",
+        "Toss everything with the remaining olive oil, lemon juice and crumbled feta.",
+        "Top with chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 662,
+        "carbs_g": 46,
+        "protein_g": 38,
+        "fat_g": 38,
+        "fiber_g": 7,
+        "sodium_mg": 350
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 180
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft, then cut it into pieces.",
+        "Steam or boil the broccoli until tender.",
+        "Season the salmon with lemon juice, garlic and black pepper, then bake or pan-cook until it flakes easily.",
+        "Drizzle the olive oil over the vegetables and serve with the salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 632,
+        "carbs_g": 48,
+        "protein_g": 44,
+        "fat_g": 28,
+        "fiber_g": 10,
+        "sodium_mg": 150
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3362,
+  "output_tokens": 3607,
+  "usd": 0.00214,
+  "llm_calls": 1,
+  "seconds": 15.39,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

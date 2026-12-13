@@ -1,0 +1,172 @@
+{
+ "case": "tricky-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that meets your 1800 kcal per day target (about 600 kcal per meal) and your 45 g carbohydrate per meal target. Nutrient values are estimates. This plan does not account for your medication, so please ask your care team about meal timing and any medicine questions.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry bowl with boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 250
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Cook the oats in the milk over low heat for about 5 minutes, stirring.",
+        "Top with the blueberries and walnuts.",
+        "Serve with the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 551,
+        "carbs_g": 47.9,
+        "protein_g": 28.8,
+        "fat_g": 28.5,
+        "fiber_g": 6.3,
+        "sodium_mg": 247
+       },
+       "citations": [
+        "Estimated from standard nutrient composition tables"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken quinoa salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken and set aside.",
+        "Chop the tomato, cucumber and red pepper.",
+        "Combine the quinoa, spinach and chopped vegetables in a bowl.",
+        "Top with the chicken, then drizzle with the olive oil and lemon juice and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 578,
+        "carbs_g": 44.0,
+        "protein_g": 47.0,
+        "fat_g": 23.0,
+        "fiber_g": 9.4,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "Estimated from standard nutrient composition tables"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 160
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the salmon until cooked through.",
+        "Bake the sweet potato until tender and cut into pieces.",
+        "Steam or boil the broccoli until tender.",
+        "Serve the salmon with the sweet potato and broccoli, sprinkle with the chopped almonds and drizzle with the olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 558,
+        "carbs_g": 43.0,
+        "protein_g": 39.0,
+        "fat_g": 26.7,
+        "fiber_g": 9.2,
+        "sodium_mg": 160
+       },
+       "citations": [
+        "Estimated from standard nutrient composition tables"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3360,
+  "output_tokens": 3763,
+  "usd": 0.002217,
+  "llm_calls": 1,
+  "seconds": 16.78,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

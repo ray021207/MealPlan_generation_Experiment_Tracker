@@ -1,0 +1,174 @@
+{
+ "case": "heldout-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian, high-protein plan that meets your 1500 kcal/day and 35 g carbs-per-meal targets. Nutrient values are rough estimates, so check them against a food database. This is a research prototype, not medical advice. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 35
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt, oat and blueberry bowl with eggs",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "oats_dry",
+         "grams": 22
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or make overnight oats by soaking them in the yogurt.",
+        "Stir in the chia seeds and top with blueberries and peanut butter.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 494,
+        "carbs_g": 36,
+        "protein_g": 40,
+        "fat_g": 20,
+        "fiber_g": 7.7,
+        "sodium_mg": 220
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon spinach tofu with lentils and bell pepper",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 130
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cube the tofu and pan-fry it in the olive oil until golden.",
+        "Add the chopped bell pepper and spinach and cook until the spinach wilts.",
+        "Stir in the warm lentils and lemon juice.",
+        "Top with the parmesan."
+       ],
+       "stated_nutrients": {
+        "kcal": 481,
+        "carbs_g": 36,
+        "protein_g": 36,
+        "fat_g": 20,
+        "fiber_g": 11,
+        "sodium_mg": 220
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh and broccoli quinoa bowl with feta",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 90
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Slice the tempeh and pan-fry it in the olive oil with the minced garlic.",
+        "Splash in the low-sodium soy sauce and toss to coat.",
+        "Steam or boil the broccoli until tender.",
+        "Serve the tempeh and broccoli over the quinoa and crumble the feta on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 498,
+        "carbs_g": 36.6,
+        "protein_g": 33,
+        "fat_g": 25,
+        "fiber_g": 14,
+        "sodium_mg": 700
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3399,
+  "output_tokens": 4257,
+  "usd": 0.002468,
+  "llm_calls": 1,
+  "seconds": 17.61,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

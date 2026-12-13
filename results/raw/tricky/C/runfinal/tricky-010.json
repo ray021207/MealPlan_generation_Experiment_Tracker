@@ -1,0 +1,263 @@
+{
+ "case": "tricky-010",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan with about 20 g carbohydrate per meal and roughly 430 to 470 kcal per meal, matching your targets. Milk and dairy are excluded because of your milk allergy. Nutrient values are estimates, and this is a research prototype, not medical advice. Please review the plan with your care team or a registered dietitian, especially for medicines and the carbohydrate goal.",
+   "targets_used": {
+    "calories_per_day": 1400,
+    "carbs_per_meal_g": 20
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 180
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 28
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Chop the pepper and mushrooms and slice the spinach.",
+        "Warm the olive oil in a pan and cook the pepper and mushrooms for 3 minutes.",
+        "Add the spinach and beaten eggs, season with salt and pepper, and stir until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 448.1,
+        "carbs_g": 19.2,
+        "protein_g": 29.0,
+        "fat_g": 28.5,
+        "sat_fat_g": 7.3,
+        "fiber_g": 4.1,
+        "sugar_g": 4.9,
+        "sodium_mg": 612.6
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 452,
+        "carbs_g": 20,
+        "protein_g": 26,
+        "fat_g": 27,
+        "fiber_g": 4.5,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 448.1,
+        "carbs_g": 19.2,
+        "protein_g": 29.0,
+        "fat_g": 28.5,
+        "sat_fat_g": 7.3,
+        "fiber_g": 4.1,
+        "sugar_g": 4.9,
+        "sodium_mg": 612.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and quinoa romaine salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 60
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool slightly.",
+        "Chop the romaine, cucumber and tomato and place in a bowl with the quinoa.",
+        "Flake the cooked salmon over the top.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 425.7,
+        "carbs_g": 20.7,
+        "protein_g": 31.0,
+        "fat_g": 24.4,
+        "sat_fat_g": 4.2,
+        "fiber_g": 4.2,
+        "sugar_g": 4.6,
+        "sodium_mg": 87.7
+       },
+       "citations": [
+        "recipe-l11",
+        "recipe-l07",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 430,
+        "carbs_g": 20,
+        "protein_g": 28,
+        "fat_g": 23,
+        "fiber_g": 4,
+        "sodium_mg": 80
+       },
+       "computed_nutrients": {
+        "kcal": 425.7,
+        "carbs_g": 20.7,
+        "protein_g": 31.0,
+        "fat_g": 24.4,
+        "sat_fat_g": 4.2,
+        "fiber_g": 4.2,
+        "sugar_g": 4.6,
+        "sodium_mg": 87.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with a small portion of brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 20
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Slice the chicken, broccoli, pepper and mushrooms.",
+        "Heat the canola oil and stir-fry the garlic and ginger for 30 seconds.",
+        "Add the chicken and cook through, then add the vegetables and stir-fry for 4 minutes.",
+        "Add the low-sodium soy sauce and serve with the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 422.2,
+        "carbs_g": 20.8,
+        "protein_g": 52.9,
+        "fat_g": 14.4,
+        "sat_fat_g": 2.3,
+        "fiber_g": 6.0,
+        "sugar_g": 5.9,
+        "sodium_mg": 519.2
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 431,
+        "carbs_g": 20,
+        "protein_g": 48,
+        "fat_g": 15,
+        "fiber_g": 5.5,
+        "sodium_mg": 600
+       },
+       "computed_nutrients": {
+        "kcal": 422.2,
+        "carbs_g": 20.8,
+        "protein_g": 52.9,
+        "fat_g": 14.4,
+        "sat_fat_g": 2.3,
+        "fiber_g": 6.0,
+        "sugar_g": 5.9,
+        "sodium_mg": 519.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 20171,
+  "output_tokens": 7187,
+  "usd": 0.005611,
+  "llm_calls": 2,
+  "seconds": 30.21,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

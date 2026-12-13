@@ -1,0 +1,219 @@
+{
+ "case": "heldout-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile gives a calorie target of 2400 per day and a carb target of 60 g per meal, so each meal is planned to about 800 kcal and 54-66 g carbs. Soy is excluded from every meal because of your allergy, so tofu, tempeh, edamame, soymilk and soy sauce are not used. All meals are vegan. This is a research prototype, not medical advice. Please review the plan with your care team, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 2400,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Warm quinoa bowl with pear, peanut butter and seeds",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "pear_raw",
+         "grams": 80
+        },
+        {
+         "food": "sunflower_seeds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 30
+        },
+        {
+         "food": "almonds",
+         "grams": 40
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the cooked quinoa and spoon it into a bowl.",
+        "Slice the pear and arrange it on top.",
+        "Stir in the chia seeds and sprinkle with sunflower seeds, almonds and cinnamon.",
+        "Spoon the peanut butter on the side or stir it in."
+       ],
+       "stated_nutrients": {
+        "kcal": 746,
+        "carbs_g": 64,
+        "protein_g": 26,
+        "fat_g": 47,
+        "fiber_g": 16,
+        "sodium_mg": 10
+       },
+       "citations": [
+        "recipe-b10",
+        "dga-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea and spinach bowl with tahini and pumpkin seeds",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 50
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "tahini",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Cook the brown rice and let it cool slightly.",
+        "Chop the cucumber and tomato and combine with the spinach in a bowl.",
+        "Add the chickpeas and rice.",
+        "Whisk the tahini, lemon juice and olive oil, then pour over the bowl.",
+        "Top with pumpkin seeds and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 736,
+        "carbs_g": 60,
+        "protein_g": 26,
+        "fat_g": 38,
+        "fiber_g": 17,
+        "sodium_mg": 40
+       },
+       "citations": [
+        "recipe-l04",
+        "dga-01",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Black bean and sweet potato bowl with kale and walnuts",
+       "ingredients": [
+        {
+         "food": "black_beans_boiled",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 90
+        },
+        {
+         "food": "kale_raw",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 10
+        },
+        {
+         "food": "lime_juice",
+         "grams": 10
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 18
+        },
+        {
+         "food": "sunflower_seeds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Warm the black beans with cumin.",
+        "Bake or reheat the sweet potato and cut into cubes.",
+        "Massage the kale with lime juice and olive oil.",
+        "Assemble the bowl with beans, sweet potato and kale.",
+        "Top with avocado, walnuts, pumpkin seeds and sunflower seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 751,
+        "carbs_g": 62,
+        "protein_g": 25,
+        "fat_g": 49,
+        "fiber_g": 20,
+        "sodium_mg": 20
+       },
+       "citations": [
+        "recipe-d11",
+        "dga-06",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9509,
+  "output_tokens": 6616,
+  "usd": 0.004259,
+  "llm_calls": 1,
+  "seconds": 27.83,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

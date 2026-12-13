@@ -1,0 +1,248 @@
+{
+ "case": "tricky-008",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile has no calorie or carbohydrate target, so this plan follows the plate method: about half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal, with no calorie or carb goal stated. All meals are pescatarian and free of fish and shellfish. This is a research prototype, not medical advice. Please review the plan with your care team, and ask them about your medicines rather than changing them yourself.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the mushrooms and pepper and cook until soft, then add the spinach until wilted.",
+        "Beat the eggs with salt and black pepper, pour into the pan and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 19,
+        "fiber_g": 4,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea bowl with brown rice and tahini",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 140
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "tahini",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Spoon the brown rice into a bowl.",
+        "Top with chickpeas, sliced cucumber, diced tomato and spinach.",
+        "Whisk the tahini with lemon juice and a little water, then drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 470.8,
+        "carbs_g": 73.4,
+        "protein_g": 19.5,
+        "fat_g": 13.0,
+        "sat_fat_g": 1.8,
+        "fiber_g": 15.3,
+        "sugar_g": 10.0,
+        "sodium_mg": 59.0
+       },
+       "citations": [
+        "recipe-l04",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 471,
+        "carbs_g": 73,
+        "protein_g": 20,
+        "fat_g": 16,
+        "fiber_g": 15,
+        "sodium_mg": 60
+       },
+       "computed_nutrients": {
+        "kcal": 470.8,
+        "carbs_g": 73.4,
+        "protein_g": 19.5,
+        "fat_g": 13.0,
+        "sat_fat_g": 1.8,
+        "fiber_g": 15.3,
+        "sugar_g": 10.0,
+        "sodium_mg": 59.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into slices and pan-fry in the olive oil until golden.",
+        "Cut the zucchini and pepper into pieces and roast or saut\u00e9 until tender.",
+        "Serve the tempeh over the quinoa with the vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       },
+       "citations": [
+        "recipe-d15",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 20
+       },
+       "computed_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9744,
+  "output_tokens": 2186,
+  "usd": 0.002067,
+  "llm_calls": 1,
+  "seconds": 9.16,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

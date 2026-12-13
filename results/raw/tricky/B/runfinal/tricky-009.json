@@ -1,0 +1,203 @@
+{
+ "case": "tricky-009",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan uses the plate method because no calorie or carbohydrate target was given, so no numeric goals are stated. It avoids all of your listed allergens (soy, peanut, tree nut, wheat, sesame) and is fully vegan. Total protein for the day is roughly 55 g, which is below the 1.2 to 1.6 g per kg guideline range for your weight; you could add a protein food such as extra lentils or beans. This is a research prototype, not medical advice. I can't advise on your metformin; please ask your care team about your medicines and your meal goals.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Warm quinoa bowl with pear and sunflower seeds",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "pear_raw",
+         "grams": 100
+        },
+        {
+         "food": "sunflower_seeds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the cooked quinoa in a small pot.",
+        "Slice the pear into thin pieces.",
+        "Spoon the quinoa into a bowl and top with pear, sunflower seeds and chia seeds.",
+        "Finish with a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 351,
+        "carbs_g": 53,
+        "protein_g": 11,
+        "fat_g": 12,
+        "fiber_g": 11,
+        "sodium_mg": 8
+       },
+       "citations": [
+        "recipe-b10",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pot and soften the chopped onion, carrots and celery.",
+        "Add the cumin, tomatoes and lentils with 2 cups of water and simmer for 15 minutes.",
+        "Stir in the spinach until wilted and season with salt."
+       ],
+       "stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 9,
+        "fiber_g": 20,
+        "sodium_mg": 220
+       },
+       "citations": [
+        "recipe-l02",
+        "dga-01",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lentil and cauliflower curry with brown rice",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 160
+        },
+        {
+         "food": "cauliflower_boiled",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 2
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Heat the canola oil and cook the chopped onion, garlic and ginger until soft.",
+        "Add the cumin, tomatoes, cauliflower and lentils and simmer for 10 minutes.",
+        "Stir in the spinach until wilted.",
+        "Serve over the cooked brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 468,
+        "carbs_g": 75,
+        "protein_g": 23,
+        "fat_g": 10,
+        "fiber_g": 21,
+        "sodium_mg": 40
+       },
+       "citations": [
+        "recipe-d04",
+        "dga-13",
+        "dga-05",
+        "dga-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9403,
+  "output_tokens": 2700,
+  "usd": 0.00229,
+  "llm_calls": 1,
+  "seconds": 10.8,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

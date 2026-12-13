@@ -89,7 +89,7 @@ def table(rows, sets):
     return "\n".join(lines)
 
 
-def chart(rows, sets, path):
+def chart(rows, sets, path, title="Violation rate vs cost per plan (mean ± sd over runs)"):
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
@@ -118,7 +118,7 @@ def chart(rows, sets, path):
         ax.set_xlim(left=0)
         ax.set_ylim(-0.6, ymax)
     axes[0].set_ylabel("Outputs with any violation (%)", color="#666666")
-    fig.suptitle("Violation rate vs cost per plan (mean ± sd over runs)", x=0.02, ha="left", color="#191919")
+    fig.suptitle(title, x=0.02, ha="left", color="#191919")
     fig.tight_layout()
     fig.savefig(path, dpi=150)
 
@@ -136,7 +136,8 @@ def main():
     (ROOT / "results/summary.md").write_text("\n".join(md) + "\n", encoding="utf-8")
     chart(rows, sets, ROOT / "results/chart.png")
     if a.final:
-        chart(rows, ["heldout", "tricky"], ROOT / "results/chart_final.png")
+        chart(rows, ["heldout", "tricky"], ROOT / "results/chart_final.png",
+              title="Violation rate vs cost per plan (final run, once)")
     print("\n".join(md))
 
 

@@ -1,0 +1,153 @@
+{
+ "case": "tricky-008",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goals are stated. Fish and shellfish are excluded because of your allergies, and the plan is pescatarian. This is a research prototype, not medical advice. Please check meal choices with your care team, and ask them about your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with blueberries, almonds and chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Spoon the Greek yogurt into a bowl.",
+        "Top with the blueberries, almonds and chia seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 329,
+        "carbs_g": 27,
+        "protein_g": 26,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 85
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Tofu quinoa bowl with broccoli and roasted pepper",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pan-cook in the olive oil until golden.",
+        "Warm the quinoa and broccoli.",
+        "Slice the pepper and combine everything in a bowl.",
+        "Finish with lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 495,
+        "carbs_g": 48,
+        "protein_g": 35,
+        "fat_g": 22,
+        "fiber_g": 12,
+        "sodium_mg": 65
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Lentil whole wheat pasta with marinara and spinach",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 120
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the pasta according to package directions and drain.",
+        "Warm the lentils and marinara sauce together.",
+        "Toss the pasta with the sauce and fresh spinach until the spinach wilts.",
+        "Top with grated parmesan."
+       ],
+       "stated_nutrients": {
+        "kcal": 480,
+        "carbs_g": 76,
+        "protein_g": 28,
+        "fat_g": 8,
+        "fiber_g": 20,
+        "sodium_mg": 470
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3387,
+  "output_tokens": 2945,
+  "usd": 0.001811,
+  "llm_calls": 1,
+  "seconds": 13.52,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

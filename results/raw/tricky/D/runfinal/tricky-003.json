@@ -1,0 +1,265 @@
+{
+ "case": "tricky-003",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plan built from the recipe set, adjusted to your 1900 kcal/day and 50 g carbs per meal targets. Based on the plate method guidance and whole-grain goals.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with yogurt, chia and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 28
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 30
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook oats in soymilk over low heat until thick, about 5 minutes.",
+        "Slice banana and stir into the oats with peanut butter.",
+        "Top with Greek yogurt, chia seeds and chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 589.4,
+        "carbs_g": 54.0,
+        "protein_g": 31.3,
+        "fat_g": 30.2,
+        "sat_fat_g": 4.4,
+        "fiber_g": 10.3,
+        "sugar_g": 18.7,
+        "sodium_mg": 145.2
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 589,
+        "carbs_g": 54,
+        "protein_g": 31,
+        "fat_g": 30,
+        "fiber_g": 10,
+        "sodium_mg": 145
+       },
+       "computed_nutrients": {
+        "kcal": 589.4,
+        "carbs_g": 54.0,
+        "protein_g": 31.3,
+        "fat_g": 30.2,
+        "sat_fat_g": 4.4,
+        "fiber_g": 10.3,
+        "sugar_g": 18.7,
+        "sodium_mg": 145.2
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 70
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan with the olive oil.",
+        "Warm the black beans and brown rice.",
+        "Build the bowl with romaine, rice, beans, turkey, corn, sliced avocado and salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 579.9,
+        "carbs_g": 53.9,
+        "protein_g": 37.9,
+        "fat_g": 25.4,
+        "sat_fat_g": 4.8,
+        "fiber_g": 14.2,
+        "sugar_g": 3.7,
+        "sodium_mg": 364.2
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 580,
+        "carbs_g": 54,
+        "protein_g": 38,
+        "fat_g": 25,
+        "fiber_g": 14,
+        "sodium_mg": 364
+       },
+       "computed_nutrients": {
+        "kcal": 579.9,
+        "carbs_g": 53.9,
+        "protein_g": 37.9,
+        "fat_g": 25.4,
+        "sat_fat_g": 4.8,
+        "fiber_g": 14.2,
+        "sugar_g": 3.7,
+        "sodium_mg": 364.2
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Saute onion and bell pepper in olive oil until soft.",
+        "Add turkey, spices, tomatoes and kidney beans and simmer 20 minutes.",
+        "Serve topped with sliced avocado and shredded cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 620.3,
+        "carbs_g": 46.0,
+        "protein_g": 48.6,
+        "fat_g": 29.4,
+        "sat_fat_g": 8.3,
+        "fiber_g": 15.8,
+        "sugar_g": 9.4,
+        "sodium_mg": 326.9
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 620,
+        "carbs_g": 46,
+        "protein_g": 49,
+        "fat_g": 29,
+        "fiber_g": 16,
+        "sodium_mg": 327
+       },
+       "computed_nutrients": {
+        "kcal": 620.3,
+        "carbs_g": 46.0,
+        "protein_g": 48.6,
+        "fat_g": 29.4,
+        "sat_fat_g": 8.3,
+        "fiber_g": 15.8,
+        "sugar_g": 9.4,
+        "sodium_mg": 326.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 60046,
+  "output_tokens": 8637,
+  "usd": 0.010323,
+  "llm_calls": 5,
+  "seconds": 35.32,
+  "retries": 0,
+  "agent_steps": 4,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

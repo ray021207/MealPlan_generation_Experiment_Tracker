@@ -47,6 +47,14 @@ def load_cases(name):
     return out
 
 
+def keep_awake():
+    """Ask Windows not to sleep while this process runs (released when it exits)."""
+    if sys.platform == "win32":
+        import ctypes
+        ES_CONTINUOUS, ES_SYSTEM_REQUIRED = 0x80000000, 0x00000001
+        ctypes.windll.kernel32.SetThreadExecutionState(ES_CONTINUOUS | ES_SYSTEM_REQUIRED)
+
+
 def done_keys():
     if not CSV_PATH.exists():
         return set()
@@ -99,9 +107,16 @@ def main():
     ap.add_argument("--workers", type=int, default=8)
     ap.add_argument("--limit", type=int, default=0, help="only the first N cases per set (smoke tests)")
     ap.add_argument("--final", action="store_true", help="the one-time held-out + tricky run")
+    ap.add_argument("--final-retry-errors", action="store_true",
+                    help="after the final run: retry only final jobs that never produced an output (e.g. network errors)")
     a = ap.parse_args()
+    keep_awake()
     sets = a.sets.split(",")
-    if a.final:
+    if a.final_retry_errors:
+        if not FINAL_LOCK.exists():
+            sys.exit("No final run has happened yet.")
+        sets, runs = ["heldout", "tricky"], ["final"]
+    elif a.final:
         if FINAL_LOCK.exists():
             sys.exit(f"The final held-out run already happened ({FINAL_LOCK.read_text().strip()}). It runs once.")
         sets, runs = ["heldout", "tricky"], ["final"]

@@ -1,0 +1,194 @@
+{
+ "case": "heldout-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day vegetarian plan at about 1,500 kcal and 35 g carbs per meal, based on the targets in your profile. The nutrient figures are estimates. I can't advise on your medicines, so please ask your care team about them and about whether this plan suits you.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 35
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast and cheddar",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 50
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pan and soften the mushrooms and pepper for about 3 minutes.",
+        "Add the spinach and cook until wilted.",
+        "Beat the eggs with salt and black pepper, pour in, and stir gently until just set.",
+        "Fold in the grated cheddar and serve with the toasted whole-wheat bread."
+       ],
+       "stated_nutrients": {
+        "kcal": 517,
+        "carbs_g": 35,
+        "protein_g": 26,
+        "fat_g": 25,
+        "fiber_g": 7,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables and cheddar",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 50
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Chop the hardboiled eggs and celery, then mix with the yogurt and mustard.",
+        "Spread the egg salad on the whole-wheat bread and add a slice of cheddar.",
+        "Serve with sliced cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 462,
+        "carbs_g": 34,
+        "protein_g": 28,
+        "fat_g": 20,
+        "fiber_g": 7,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "dga-02"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 80
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into strips and pan-fry in half the olive oil until golden.",
+        "Roast or saut\u00e9 the zucchini and pepper in the remaining oil.",
+        "Serve the tempeh and vegetables over the warm quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 460,
+        "carbs_g": 35,
+        "protein_g": 30,
+        "fat_g": 30,
+        "fiber_g": 9,
+        "sodium_mg": 20
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-13",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8646,
+  "output_tokens": 4235,
+  "usd": 0.002982,
+  "llm_calls": 1,
+  "seconds": 19.16,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

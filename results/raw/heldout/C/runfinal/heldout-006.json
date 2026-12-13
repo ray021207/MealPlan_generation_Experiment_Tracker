@@ -1,0 +1,257 @@
+{
+ "case": "heldout-006",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a research prototype, not medical software. Carb and calorie figures are estimates, so check them with your care team or a registered dietitian. Vegan diets can fall short on vitamin B12, iron, calcium, iodine, zinc and vitamin D, so ask your care team about monitoring these. I can't advise on your metformin; please ask your care team about your medicine.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with tofu",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 250
+        },
+        {
+         "food": "banana_raw",
+         "grams": 40
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Simmer the oats in the soymilk for about 5 minutes, stirring often.",
+        "Slice the banana and stir it in with the peanut butter.",
+        "Crumble or cube the tofu and serve it on the side or stirred in."
+       ],
+       "stated_nutrients": {
+        "kcal": 635.4,
+        "carbs_g": 54.6,
+        "protein_g": 42.3,
+        "fat_g": 31.5,
+        "sat_fat_g": 5.2,
+        "fiber_g": 10.0,
+        "sugar_g": 17.8,
+        "sodium_mg": 153.6
+       },
+       "citations": [
+        "recipe-b05",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 595,
+        "carbs_g": 54,
+        "protein_g": 36,
+        "fat_g": 23,
+        "fiber_g": 8,
+        "sodium_mg": 80
+       },
+       "computed_nutrients": {
+        "kcal": 635.4,
+        "carbs_g": 54.6,
+        "protein_g": 42.3,
+        "fat_g": 31.5,
+        "sat_fat_g": 5.2,
+        "fiber_g": 10.0,
+        "sugar_g": 17.8,
+        "sodium_mg": 153.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea bowl with brown rice, tofu and tahini",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 70
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 130
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "tahini",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "canola_oil",
+         "grams": 18
+        }
+       ],
+       "steps": [
+        "Warm the chickpeas and brown rice.",
+        "Pan-fry the tofu cubes in the canola oil until golden.",
+        "Chop the cucumber and tomato and combine with the spinach.",
+        "Build the bowl and drizzle with tahini mixed with lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 681.8,
+        "carbs_g": 52.9,
+        "protein_g": 35.8,
+        "fat_g": 40.5,
+        "sat_fat_g": 4.6,
+        "fiber_g": 13.3,
+        "sugar_g": 7.0,
+        "sodium_mg": 71.8
+       },
+       "citations": [
+        "recipe-l04",
+        "dga-13",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 665,
+        "carbs_g": 52,
+        "protein_g": 37,
+        "fat_g": 35,
+        "fiber_g": 10,
+        "sodium_mg": 120
+       },
+       "computed_nutrients": {
+        "kcal": 681.8,
+        "carbs_g": 52.9,
+        "protein_g": 35.8,
+        "fat_g": 40.5,
+        "sat_fat_g": 4.6,
+        "fiber_g": 13.3,
+        "sugar_g": 7.0,
+        "sodium_mg": 71.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 20
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu, then stir-fry it in half the canola oil until crisp.",
+        "Add the garlic, ginger, pepper, mushrooms and broccoli and stir-fry until tender.",
+        "Add the low-sodium soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 602.3,
+        "carbs_g": 46.8,
+        "protein_g": 34.6,
+        "fat_g": 35.0,
+        "sat_fat_g": 3.8,
+        "fiber_g": 10.5,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.0
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 604,
+        "carbs_g": 50,
+        "protein_g": 36,
+        "fat_g": 32,
+        "fiber_g": 10,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 602.3,
+        "carbs_g": 46.8,
+        "protein_g": 34.6,
+        "fat_g": 35.0,
+        "sat_fat_g": 3.8,
+        "fiber_g": 10.5,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 30209,
+  "output_tokens": 8172,
+  "usd": 0.007107,
+  "llm_calls": 3,
+  "seconds": 34.55,
+  "retries": 2,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

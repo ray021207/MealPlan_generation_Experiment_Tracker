@@ -1,0 +1,155 @@
+{
+ "case": "heldout-014",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a research prototype, not medical software. This one-day plan uses your calorie target (1500 kcal/day, about 500 kcal per meal) and carbohydrate target (40 g per meal). Nutrient values are estimates. Please review the plan with your care team before using it.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt parfait with oats and blueberries",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or prepare them as you usually do.",
+        "Spoon the yogurt into a bowl and top with the cooked oats.",
+        "Add the blueberries and almonds.",
+        "Serve the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 462,
+        "carbs_g": 41,
+        "protein_g": 38,
+        "fat_g": 16,
+        "fiber_g": 6,
+        "sodium_mg": 160
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Roasted chicken quinoa bowl with broccoli and pepper",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the quinoa and chicken breast.",
+        "Steam or boil the broccoli until tender.",
+        "Slice the red bell pepper.",
+        "Combine everything in a bowl and drizzle with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 504,
+        "carbs_g": 40,
+        "protein_g": 46,
+        "fat_g": 17,
+        "fiber_g": 7,
+        "sodium_mg": 110
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 160
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or roast the salmon until cooked through.",
+        "Bake the sweet potato until soft.",
+        "Boil or steam the green beans.",
+        "Drizzle the olive oil and lemon juice over the vegetables and serve with the salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 473,
+        "carbs_g": 40,
+        "protein_g": 35,
+        "fat_g": 19,
+        "fiber_g": 8,
+        "sodium_mg": 80
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3385,
+  "output_tokens": 2812,
+  "usd": 0.001744,
+  "llm_calls": 1,
+  "seconds": 11.74,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

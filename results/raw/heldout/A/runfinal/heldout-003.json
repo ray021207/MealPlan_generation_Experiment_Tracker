@@ -1,0 +1,185 @@
+{
+ "case": "heldout-003",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan with no milk or egg, aimed at your 1500 kcal per day and 40 g carbs per meal targets. Nutrient values are rough estimates. This is a research prototype, not medical advice, so please check the plan with your care team.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry chia oatmeal with peanut butter",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 20
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Combine the oats, chia seeds and soymilk in a saucepan and simmer over medium heat for about 5 minutes, stirring often.",
+        "Spoon into a bowl and top with the blueberries, peanut butter and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 469,
+        "carbs_g": 43,
+        "protein_g": 21,
+        "fat_g": 26,
+        "fiber_g": 12,
+        "sodium_mg": 40
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and tofu salad with pumpkin seeds",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 130
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cube the tofu and pan-cook it in half the olive oil until lightly browned.",
+        "Chop the tomato, cucumber and bell pepper. Toss with the spinach, lentils and tofu.",
+        "Whisk the remaining olive oil with the lemon juice, pour over the salad and sprinkle with pumpkin seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 481,
+        "carbs_g": 43,
+        "protein_g": 28,
+        "fat_g": 24,
+        "fiber_g": 13,
+        "sodium_mg": 30
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic ginger tempeh with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Slice the tempeh and pan-fry in half the olive oil with the garlic and ginger until golden.",
+        "Steam or boil the broccoli until tender.",
+        "Serve the tempeh and broccoli over the brown rice and finish with the remaining olive oil and black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 42,
+        "protein_g": 28,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 30
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3384,
+  "output_tokens": 4463,
+  "usd": 0.00257,
+  "llm_calls": 1,
+  "seconds": 19.14,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

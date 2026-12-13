@@ -1,0 +1,172 @@
+{
+ "case": "heldout-028",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan uses the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goal is set. Egg and shellfish are excluded in every form, and the plan follows a pescatarian diet. Nutrient values are rough estimates. Please check them with your care team or a dietitian.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or add them dry to the bowl, following package directions.",
+        "Spoon the yogurt over the oats.",
+        "Top with blueberries, chopped almonds and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 413,
+        "carbs_g": 54,
+        "protein_g": 25,
+        "fat_g": 12,
+        "fiber_g": 9,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon salmon with quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Cook the quinoa according to package directions.",
+        "Steam or boil the broccoli until tender.",
+        "Warm the salmon in a pan with the olive oil and minced garlic, then finish with lemon juice.",
+        "Serve the salmon over the quinoa with the broccoli on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 511,
+        "carbs_g": 40,
+        "protein_g": 39,
+        "fat_g": 22,
+        "fiber_g": 6,
+        "sodium_mg": 113
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and pepper stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the brown rice according to package directions.",
+        "Press and cube the tofu, then pan-fry in canola oil until golden.",
+        "Add sliced red pepper, minced garlic and grated ginger and stir-fry for 3 to 4 minutes.",
+        "Add the tofu back with low-sodium soy sauce, toss, and serve over the rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 420,
+        "carbs_g": 45,
+        "protein_g": 27,
+        "fat_g": 18,
+        "fiber_g": 6,
+        "sodium_mg": 330
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3376,
+  "output_tokens": 2566,
+  "usd": 0.001621,
+  "llm_calls": 1,
+  "seconds": 10.25,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

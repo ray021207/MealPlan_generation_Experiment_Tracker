@@ -1,0 +1,172 @@
+{
+ "case": "heldout-023",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day pescatarian plan with no fish, following the plate method because no calorie or carbohydrate targets were given in your profile, so no calorie or carb goals are stated. Fish is excluded because of your listed allergy. The nutrient figures are rough estimates. Please check portions and any changes with your care team, and ask them about your medicines, since I can't advise on those.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat bowl with yogurt, walnuts and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or add them dry to a bowl, according to your preference.",
+        "Top with the yogurt, blueberries, walnuts, chia seeds and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 433,
+        "carbs_g": 51,
+        "protein_g": 25,
+        "fat_g": 16,
+        "fiber_g": 10,
+        "sodium_mg": 75
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa salad with greens and vegetables",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 90
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Combine the lentils and quinoa in a bowl.",
+        "Chop the pepper and cucumber and add them with the spinach.",
+        "Dress with the olive oil and lemon juice, then toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 402,
+        "carbs_g": 59,
+        "protein_g": 20,
+        "fat_g": 13,
+        "fiber_g": 17,
+        "sodium_mg": 63
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Ginger garlic tofu with broccoli and brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 90
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu.",
+        "Heat the canola oil and cook the tofu until golden, then set aside.",
+        "Stir-fry the garlic and ginger briefly, add the broccoli and a splash of water, and cook until tender.",
+        "Return the tofu, add the soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 309,
+        "carbs_g": 33,
+        "protein_g": 26,
+        "fat_g": 13,
+        "fiber_g": 6,
+        "sodium_mg": 552
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3402,
+  "output_tokens": 2740,
+  "usd": 0.00171,
+  "llm_calls": 1,
+  "seconds": 10.75,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

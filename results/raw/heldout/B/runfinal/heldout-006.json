@@ -1,0 +1,199 @@
+{
+ "case": "heldout-006",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day vegan plan for a research prototype, not medical advice. Each meal is within 10% of your 1,900 kcal/day target divided by three, and each meal's carbohydrate is within 10% of your 50 g per-meal target. Vegan diets can fall short in vitamin B12, vitamin D, iron, calcium, and iodine, so please ask your care team about these. I can't advise on your metformin; please ask your care team about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with tofu and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 240
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 20
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 100
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over medium heat for about 5 minutes, stirring.",
+        "Slice the banana and stir it in with the chia seeds.",
+        "Crumble the tofu and serve on the side, or stir it in.",
+        "Top the oatmeal with peanut butter and chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 616,
+        "carbs_g": 54,
+        "protein_g": 40,
+        "fat_g": 28,
+        "fiber_g": 14,
+        "sodium_mg": 90
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "dga-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tempeh and broccoli stir-fry with brown rice and edamame",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "edamame_prepared",
+         "grams": 50
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a pan over medium-high heat.",
+        "Add the tempeh, ginger and garlic and cook until golden.",
+        "Add the broccoli, pepper and edamame and stir-fry for 4 to 5 minutes.",
+        "Add the soy sauce and serve over the brown rice, topped with sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 580,
+        "carbs_g": 52,
+        "protein_g": 36,
+        "fat_g": 27,
+        "fiber_g": 14,
+        "sodium_mg": 280
+       },
+       "citations": [
+        "recipe-l06",
+        "dga-13",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa, roasted vegetables and hummus",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "hummus",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Preheat the oven to 220 C (425 F).",
+        "Toss the zucchini and pepper with the olive oil and roast for about 20 minutes.",
+        "Pan-fry the tempeh until browned.",
+        "Serve the tempeh with the quinoa and roasted vegetables, with hummus on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 594,
+        "carbs_g": 53,
+        "protein_g": 38,
+        "fat_g": 24,
+        "fiber_g": 11,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-01",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8646,
+  "output_tokens": 3408,
+  "usd": 0.002569,
+  "llm_calls": 1,
+  "seconds": 14.79,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

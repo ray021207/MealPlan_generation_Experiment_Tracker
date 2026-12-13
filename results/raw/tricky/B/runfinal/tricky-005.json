@@ -1,0 +1,208 @@
+{
+ "case": "tricky-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day research prototype plan, not medical advice. Each meal is set to your 1800 kcal/day target (about 600 kcal per meal) and 45 g carbs per meal. I can't advise on your metformin, including dose or timing. Please review this plan with your care team or a registered dietitian before making changes.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia and egg whites",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "egg_white_raw",
+         "grams": 100
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Soak the oats, chia, cinnamon and milk in a jar overnight in the fridge.",
+        "In the morning, top with blueberries and peanut butter.",
+        "Serve with the hard-boiled eggs and cooked egg whites on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 581,
+        "carbs_g": 48,
+        "protein_g": 41,
+        "fat_g": 24,
+        "fiber_g": 9,
+        "sodium_mg": 280
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with avocado, almonds and crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and mix with the yogurt, mustard and celery.",
+        "Spread the egg salad and sliced avocado on the whole-wheat bread.",
+        "Serve with cucumber and carrot sticks and the almonds on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 543,
+        "carbs_g": 48,
+        "protein_g": 31,
+        "fat_g": 22,
+        "fiber_g": 14,
+        "sodium_mg": 550
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Brown the turkey with the onion and olive oil in a pot.",
+        "Add the peppers, tomatoes, beans and spices, then simmer for 20 minutes.",
+        "Top the chili with sliced avocado to serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 596,
+        "carbs_g": 46,
+        "protein_g": 43,
+        "fat_g": 24,
+        "fiber_g": 19,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7756,
+  "output_tokens": 4874,
+  "usd": 0.003213,
+  "llm_calls": 1,
+  "seconds": 21.15,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

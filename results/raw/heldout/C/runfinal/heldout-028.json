@@ -1,0 +1,228 @@
+{
+ "case": "heldout-028",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built on the plate method, since no calorie or carbohydrate targets were given, so no numeric goals are stated. It avoids egg and shellfish and follows a pescatarian pattern. Choices favor fiber-rich whole grains, nonstarchy vegetables and lean fish, with limited saturated fat. This is a research prototype and not medical advice. For medicines, or for a personalized meal plan that fits your medicines and goals, please talk with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt with raspberries and walnuts",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Spoon the Greek yogurt into a bowl.",
+        "Top with the raspberries.",
+        "Sprinkle the walnuts and cinnamon over the top and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 260.2,
+        "carbs_g": 19.6,
+        "protein_g": 23.7,
+        "fat_g": 11.1,
+        "sat_fat_g": 1.2,
+        "fiber_g": 6.7,
+        "sugar_g": 10.4,
+        "sodium_mg": 73.2
+       },
+       "citations": [
+        "recipe-b03",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 260,
+        "carbs_g": 20,
+        "protein_g": 24,
+        "fat_g": 10,
+        "fiber_g": 7,
+        "sodium_mg": 60
+       },
+       "computed_nutrients": {
+        "kcal": 260.2,
+        "carbs_g": 19.6,
+        "protein_g": 23.7,
+        "fat_g": 11.1,
+        "sat_fat_g": 1.2,
+        "fiber_g": 6.7,
+        "sugar_g": 10.4,
+        "sodium_mg": 73.2
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Arrange the spinach in a bowl.",
+        "Add the sliced salmon and cubed baked sweet potato.",
+        "Whisk the olive oil and balsamic vinegar and drizzle over the salad."
+       ],
+       "stated_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       },
+       "citations": [
+        "recipe-l11",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 378,
+        "carbs_g": 28,
+        "protein_g": 26,
+        "fat_g": 18,
+        "fiber_g": 5,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato and bulgur",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 140
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Flake the cooked cod and place it on a plate with the bulgur.",
+        "Add the zucchini and chopped tomato.",
+        "Dress with olive oil, lemon juice and oregano and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 371.2,
+        "carbs_g": 33.7,
+        "protein_g": 38.5,
+        "fat_g": 10.2,
+        "sat_fat_g": 1.5,
+        "fiber_g": 8.9,
+        "sugar_g": 4.6,
+        "sodium_mg": 124.3
+       },
+       "citations": [
+        "recipe-d07",
+        "dga-06",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 371,
+        "carbs_g": 34,
+        "protein_g": 38,
+        "fat_g": 9,
+        "fiber_g": 9,
+        "sodium_mg": 120
+       },
+       "computed_nutrients": {
+        "kcal": 371.2,
+        "carbs_g": 33.7,
+        "protein_g": 38.5,
+        "fat_g": 10.2,
+        "sat_fat_g": 1.5,
+        "fiber_g": 8.9,
+        "sugar_g": 4.6,
+        "sodium_mg": 124.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9178,
+  "output_tokens": 2085,
+  "usd": 0.00196,
+  "llm_calls": 1,
+  "seconds": 8.71,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

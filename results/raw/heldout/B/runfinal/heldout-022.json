@@ -1,0 +1,171 @@
+{
+ "case": "heldout-022",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built on the plate method, since no calorie or carb targets were given in your profile. Each meal follows the half-vegetables, quarter-protein, quarter-high-fiber-carb pattern where the recipe allows. This is a research prototype, not medical advice, so please review it with your care team or a registered dietitian before making changes to your eating plan.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Warm quinoa bowl with pear and sunflower seeds",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "pear_raw",
+         "grams": 100
+        },
+        {
+         "food": "sunflower_seeds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook or warm the quinoa and place it in a bowl.",
+        "Slice the pear and arrange it on top of the quinoa.",
+        "Sprinkle the sunflower seeds, chia seeds and cinnamon over the bowl and serve warm."
+       ],
+       "stated_nutrients": {
+        "kcal": 351,
+        "carbs_g": 53,
+        "protein_g": 11,
+        "fat_g": 16,
+        "fiber_g": 11,
+        "sodium_mg": 5
+       },
+       "citations": [
+        "recipe-b10",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Warm the cooked turkey and black beans in a pan over medium heat.",
+        "Heat the brown rice and corn kernels and place them in a bowl.",
+        "Top with the turkey and beans, then add shredded romaine and salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 464,
+        "carbs_g": 56,
+        "protein_g": 38,
+        "fat_g": 10,
+        "fiber_g": 12,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-09",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or warm the salmon until heated through.",
+        "Warm the brown rice and steam or heat the broccoli.",
+        "Drizzle the olive oil and lemon juice over the broccoli and serve with the salmon and rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 506,
+        "carbs_g": 45,
+        "protein_g": 34,
+        "fat_g": 17,
+        "fiber_g": 7,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "recipe-d01",
+        "niddk_healthy_living-03",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8838,
+  "output_tokens": 2006,
+  "usd": 0.001887,
+  "llm_calls": 1,
+  "seconds": 8.52,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

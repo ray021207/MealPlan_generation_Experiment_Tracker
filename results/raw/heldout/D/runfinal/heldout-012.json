@@ -1,0 +1,242 @@
+{
+ "case": "heldout-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of meals using the plate method, since no calorie or carb targets were given. Choices are lower in sodium, with no added salt. Linagliptin is not covered here; please ask your care team about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Savory buckwheat bowl with egg and kale",
+       "ingredients": [
+        {
+         "food": "buckwheat_groats_cooked",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        },
+        {
+         "food": "kale_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Cook the buckwheat groats and let them cool slightly.",
+        "Chop the kale and tomato and slice the hard-boiled egg.",
+        "Toss the buckwheat with the kale, tomato and olive oil, then top with the egg."
+       ],
+       "stated_nutrients": {
+        "kcal": 281.0,
+        "carbs_g": 34.1,
+        "protein_g": 12.8,
+        "fat_g": 11.8,
+        "sat_fat_g": 2.6,
+        "fiber_g": 6.0,
+        "sugar_g": 3.8,
+        "sodium_mg": 87.0
+       },
+       "citations": [
+        "recipe-b07",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 281,
+        "carbs_g": 34,
+        "protein_g": 13,
+        "fat_g": 11,
+        "fiber_g": 6,
+        "sodium_mg": 87
+       },
+       "computed_nutrients": {
+        "kcal": 281.0,
+        "carbs_g": 34.1,
+        "protein_g": 12.8,
+        "fat_g": 11.8,
+        "sat_fat_g": 2.6,
+        "fiber_g": 6.0,
+        "sugar_g": 3.8,
+        "sodium_mg": 87.0
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cut the baked sweet potato into cubes.",
+        "Flake the salmon over a bed of spinach.",
+        "Add the sweet potato, then dress with olive oil and balsamic vinegar."
+       ],
+       "stated_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       },
+       "citations": [
+        "recipe-l11",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 378,
+        "carbs_g": 28,
+        "protein_g": 26,
+        "fat_g": 17,
+        "fiber_g": 5,
+        "sodium_mg": 146
+       },
+       "computed_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a pan.",
+        "Stir-fry the garlic and ginger briefly, then add the mushrooms, pepper and broccoli.",
+        "Add the sliced chicken and the low-sodium soy sauce, and cook through.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 52,
+        "protein_g": 47,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 502
+       },
+       "computed_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 25464,
+  "output_tokens": 3101,
+  "usd": 0.004097,
+  "llm_calls": 3,
+  "seconds": 16.73,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

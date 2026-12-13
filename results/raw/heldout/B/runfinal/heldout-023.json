@@ -1,0 +1,208 @@
+{
+ "case": "heldout-023",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan. No calorie or carb targets were given, so it follows the plate method: half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein. It contains no fish, and it uses no shrimp or other seafood. Nutrient values are estimates. Please check any medicine or diet questions with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Warm the olive oil in a pan and cook the mushrooms and bell pepper for about 3 minutes.",
+        "Add the spinach and stir until wilted.",
+        "Pour in the eggs and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 17,
+        "fiber_g": 4,
+        "sodium_mg": 420
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the olive oil and soften the onion, carrots and celery for about 5 minutes.",
+        "Add the tomatoes, cumin, lentils and enough water to cover; simmer for 15 minutes.",
+        "Stir in the spinach until wilted and season with salt."
+       ],
+       "stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 10,
+        "fiber_g": 20,
+        "sodium_mg": 260
+       },
+       "citations": [
+        "recipe-l02",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Eggplant and chickpea tomato stew with quinoa",
+       "ingredients": [
+        {
+         "food": "eggplant_boiled",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 140
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Warm the olive oil and cook the onion and garlic until soft.",
+        "Add the eggplant, tomatoes and cumin and simmer for 10 minutes.",
+        "Stir in the chickpeas and heat through.",
+        "Serve over the cooked quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 83,
+        "protein_g": 20,
+        "fat_g": 14,
+        "fiber_g": 21,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "recipe-d14",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9318,
+  "output_tokens": 2578,
+  "usd": 0.002221,
+  "llm_calls": 1,
+  "seconds": 11.6,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

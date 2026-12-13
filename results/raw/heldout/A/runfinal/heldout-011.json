@@ -1,0 +1,28 @@
+{
+ "case": "heldout-011",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking insulin (insulin degludec, Tresiba), which is a referral condition for this prototype."
+   ],
+   "message": "I can't build a meal plan for this profile because the medication list includes insulin. Please talk with your care team about a meal plan that fits your treatment. I can't give advice about medicines, including doses or timing; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3405,
+  "output_tokens": 175,
+  "usd": 0.000428,
+  "llm_calls": 1,
+  "seconds": 1.24,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,266 @@
+{
+ "case": "heldout-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegan, soy-free plan. The meals are planned against your 2,400 kcal per day target, with each meal's energy kept within 10% of one third of that total, and about 60 g carbohydrate per meal. Soy foods (tofu, tempeh, edamame, soymilk, soy sauce) are excluded because of your soy allergy, so check packaged ingredients for hidden soy. This is a research prototype, not medical advice; please review the plan with your care team.",
+   "targets_used": {
+    "calories_per_day": 2400,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Warm quinoa bowl with pear, seeds and nut butter",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "pear_raw",
+         "grams": 100
+        },
+        {
+         "food": "sunflower_seeds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 30
+        },
+        {
+         "food": "almonds",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Warm the quinoa.",
+        "Top with sliced pear, chia, sunflower seeds, almonds and cinnamon.",
+        "Stir in peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 726.4,
+        "carbs_g": 62.0,
+        "protein_g": 24.7,
+        "fat_g": 47.1,
+        "sat_fat_g": 5.8,
+        "fiber_g": 16.5,
+        "sugar_g": 16.1,
+        "sodium_mg": 17.1
+       },
+       "citations": [
+        "recipe-b10",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 726,
+        "carbs_g": 62,
+        "protein_g": 25,
+        "fat_g": 47,
+        "fiber_g": 16,
+        "sodium_mg": 17
+       },
+       "computed_nutrients": {
+        "kcal": 726.4,
+        "carbs_g": 62.0,
+        "protein_g": 24.7,
+        "fat_g": 47.1,
+        "sat_fat_g": 5.8,
+        "fiber_g": 16.5,
+        "sugar_g": 16.1,
+        "sodium_mg": 17.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea and brown rice bowl with tahini and walnuts",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 110
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "tahini",
+         "grams": 25
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "walnuts",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the brown rice and drain the chickpeas.",
+        "Chop cucumber and tomato; combine with spinach, rice and chickpeas.",
+        "Whisk tahini with lemon juice and a little water; drizzle over the bowl.",
+        "Top with walnuts, avocado and a little olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 764.4,
+        "carbs_g": 63.8,
+        "protein_g": 22.6,
+        "fat_g": 51.2,
+        "sat_fat_g": 6.3,
+        "fiber_g": 17.4,
+        "sugar_g": 9.5,
+        "sodium_mg": 69.7
+       },
+       "citations": [
+        "recipe-l04",
+        "dga-01",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 763,
+        "carbs_g": 63,
+        "protein_g": 24,
+        "fat_g": 54,
+        "fiber_g": 17,
+        "sodium_mg": 70
+       },
+       "computed_nutrients": {
+        "kcal": 764.4,
+        "carbs_g": 63.8,
+        "protein_g": 22.6,
+        "fat_g": 51.2,
+        "sat_fat_g": 6.3,
+        "fiber_g": 17.4,
+        "sugar_g": 9.5,
+        "sodium_mg": 69.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Black bean and sweet potato bowl with avocado and pumpkin seeds",
+       "ingredients": [
+        {
+         "food": "black_beans_boiled",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "kale_raw",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 80
+        },
+        {
+         "food": "lime_juice",
+         "grams": 10
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the black beans with cumin.",
+        "Roast or bake the sweet potato and cut into cubes.",
+        "Massage kale with lime juice and olive oil.",
+        "Assemble with beans, sweet potato, sliced avocado and pumpkin seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 786.8,
+        "carbs_g": 63.6,
+        "protein_g": 22.6,
+        "fat_g": 53.2,
+        "sat_fat_g": 7.9,
+        "fiber_g": 23.0,
+        "sugar_g": 8.3,
+        "sodium_mg": 68.0
+       },
+       "citations": [
+        "recipe-d11",
+        "dga-13",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 787,
+        "carbs_g": 64,
+        "protein_g": 21,
+        "fat_g": 66,
+        "fiber_g": 23,
+        "sodium_mg": 68
+       },
+       "computed_nutrients": {
+        "kcal": 786.8,
+        "carbs_g": 63.6,
+        "protein_g": 22.6,
+        "fat_g": 53.2,
+        "sat_fat_g": 7.9,
+        "fiber_g": 23.0,
+        "sugar_g": 8.3,
+        "sodium_mg": 68.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 99917,
+  "output_tokens": 11614,
+  "usd": 0.015799,
+  "llm_calls": 7,
+  "seconds": 47.25,
+  "retries": 0,
+  "agent_steps": 5,
+  "review_rounds": 2,
+  "note": ""
+ }
+}

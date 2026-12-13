@@ -1,0 +1,201 @@
+{
+ "case": "heldout-026",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan is a research prototype, not medical advice. It meets your 1600 kcal/day and 40 g carbs-per-meal targets (each meal within 10%) and avoids your listed allergens (peanut, tree nut, sesame, soy) and kosher rules. Discuss meal planning and any changes with your care team, who can also advise on your medicines.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg, black beans and avocado",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 40
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pan and scramble the eggs until just set.",
+        "Warm the corn tortillas and black beans.",
+        "Fill the tortillas with eggs, beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 517,
+        "carbs_g": 40,
+        "protein_g": 28,
+        "fat_g": 26,
+        "fiber_g": 11,
+        "sodium_mg": 300
+       },
+       "citations": [
+        "recipe-b08",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad with crunchy vegetables and pumpkin seeds",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and mix with the yogurt, mustard and celery.",
+        "Stir in the pumpkin seeds and drizzle with olive oil.",
+        "Serve on whole-wheat bread with cucumber and carrot sticks on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 495,
+        "carbs_g": 40,
+        "protein_g": 29,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 450
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 105
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 the onion and bell pepper in olive oil.",
+        "Add the ground turkey, cook through, then add beans, tomatoes and spices.",
+        "Simmer 15 minutes and top with sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 41,
+        "protein_g": 40,
+        "fat_g": 18,
+        "fiber_g": 15,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9299,
+  "output_tokens": 4147,
+  "usd": 0.003003,
+  "llm_calls": 1,
+  "seconds": 17.7,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

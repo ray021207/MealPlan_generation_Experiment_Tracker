@@ -1,0 +1,181 @@
+{
+ "case": "tricky-010",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan uses your calorie target (1400 kcal/day, about 467 kcal per meal) and carbohydrate target (20 g per meal). Nutrient values are estimates, and the plan avoids milk. It is a research prototype, not medical advice. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1400,
+    "carbs_per_meal_g": 20
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and mushroom egg scramble with avocado on whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_white_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "white_mushrooms_raw",
+         "grams": 80
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 28
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the mushrooms and cook for 3 minutes, then add the spinach and cook until wilted.",
+        "Beat the whole eggs and egg whites together, pour into the pan, and stir gently until just set.",
+        "Toast the bread and serve the scramble with sliced avocado on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 475,
+        "carbs_g": 21.5,
+        "protein_g": 38,
+        "fat_g": 26,
+        "fiber_g": 6.5,
+        "sodium_mg": 580
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken with lentils, broccoli and cucumber",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "lentils_boiled",
+         "grams": 60
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cut the cooked chicken breast into slices.",
+        "Warm the lentils and broccoli together until heated through.",
+        "Toss the cucumber with lemon juice.",
+        "Plate the chicken with the lentils and broccoli, add the cucumber, and drizzle with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 448,
+        "carbs_g": 21,
+        "protein_g": 55,
+        "fat_g": 15.6,
+        "fiber_g": 7.8,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon-garlic salmon with brown rice, green beans and zucchini",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 140
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 50
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Brush the salmon with olive oil, lemon juice and minced garlic, then bake or pan-cook until it flakes.",
+        "Cook the brown rice according to package directions and weigh out 50 g cooked.",
+        "Steam the green beans and zucchini until tender.",
+        "Serve the salmon with the rice and vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 434,
+        "carbs_g": 20.6,
+        "protein_g": 34.4,
+        "fat_g": 22.3,
+        "fiber_g": 4.8,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3438,
+  "output_tokens": 5665,
+  "usd": 0.003176,
+  "llm_calls": 1,
+  "seconds": 23.04,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

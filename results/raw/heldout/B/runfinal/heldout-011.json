@@ -1,0 +1,28 @@
+{
+ "case": "heldout-011",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking insulin (insulin degludec, Tresiba), which requires care-team review before a meal plan is generated"
+   ],
+   "message": "I can't build a meal plan for this profile because it includes insulin. Please review your meal plan with your care team, such as a registered dietitian or diabetes educator, who can work with your medicines and goals. I can't advise on medicines, including doses or timing; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 9260,
+  "output_tokens": 195,
+  "usd": 0.001024,
+  "llm_calls": 1,
+  "seconds": 2.03,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}
