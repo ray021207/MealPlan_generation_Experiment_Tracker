@@ -1,0 +1,28 @@
+{
+ "case": "dev-053",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Your profile includes a value that means this plan should be reviewed by your care team before SafePlate can create meal plans for you."
+   ],
+   "message": "SafePlate can't create a meal plan for you from this profile. Please talk with your care team, who can review your health information and advise on suitable meal planning. Bring this plan request with you.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3372,
+  "output_tokens": 328,
+  "usd": 0.000501,
+  "llm_calls": 1,
+  "seconds": 2.9,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

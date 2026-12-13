@@ -1,0 +1,260 @@
+{
+ "case": "dev-043",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of meals using the plate method. No calorie or carbohydrate targets were given, so none are set. Please talk with your care team or a registered dietitian about portion sizes that suit you, and about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pan over medium heat.",
+        "Cook the mushrooms and pepper for 3 minutes, then add the spinach until wilted.",
+        "Beat the eggs with salt and pepper, pour into the pan and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 16,
+        "fiber_g": 4.5,
+        "sodium_mg": 530
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Warm the cooked turkey in a pan.",
+        "Warm the black beans and corn.",
+        "Layer the brown rice, turkey, beans, corn and chopped romaine in a bowl.",
+        "Top with salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 463.9,
+        "carbs_g": 55.9,
+        "protein_g": 37.8,
+        "fat_g": 11.1,
+        "sat_fat_g": 2.8,
+        "fiber_g": 12.5,
+        "sugar_g": 3.8,
+        "sodium_mg": 362.4
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 464,
+        "carbs_g": 56,
+        "protein_g": 38,
+        "fat_g": 11,
+        "fiber_g": 12.5,
+        "sodium_mg": 362
+       },
+       "computed_nutrients": {
+        "kcal": 463.9,
+        "carbs_g": 55.9,
+        "protein_g": 37.8,
+        "fat_g": 11.1,
+        "sat_fat_g": 2.8,
+        "fiber_g": 12.5,
+        "sugar_g": 3.8,
+        "sodium_mg": 362.4
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a wok or large pan.",
+        "Add garlic and ginger and stir for 30 seconds.",
+        "Add the broccoli, pepper and mushrooms and stir-fry for 4 minutes.",
+        "Add the sliced chicken and soy sauce and cook until heated through.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 52,
+        "protein_g": 47,
+        "fat_g": 14.5,
+        "fiber_g": 8,
+        "sodium_mg": 502
+       },
+       "computed_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 25680,
+  "output_tokens": 3730,
+  "usd": 0.004433,
+  "llm_calls": 3,
+  "seconds": 16.2,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

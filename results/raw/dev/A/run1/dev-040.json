@@ -1,0 +1,167 @@
+{
+ "case": "dev-040",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal, with no calorie or carb goal stated. SafePlate is a research prototype and not medical software. Please check the plan with your care team, and ask them about any medicine questions. Nutrient values are estimates.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and tomato egg breakfast with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Peel and slice the hard-boiled eggs.",
+        "Toast the whole wheat bread.",
+        "Warm the olive oil in a pan and wilt the spinach for about 1 minute.",
+        "Add the sliced tomato and serve with the eggs and toast."
+       ],
+       "stated_nutrients": {
+        "kcal": 372,
+        "carbs_g": 31,
+        "protein_g": 20,
+        "fat_g": 18,
+        "fiber_g": 6,
+        "sodium_mg": 420
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea and cucumber salad",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 120
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 50
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Chop the cucumber, bell pepper and romaine.",
+        "Combine with the chickpeas in a bowl.",
+        "Crumble the feta over the top.",
+        "Whisk the olive oil and lemon juice, pour over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 379,
+        "carbs_g": 43,
+        "protein_g": 15,
+        "fat_g": 18,
+        "fiber_g": 12,
+        "sodium_mg": 200
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon garlic salmon with quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the quinoa according to package directions.",
+        "Steam or boil the broccoli until tender.",
+        "Warm the olive oil with the minced garlic for 1 minute, then spoon over the salmon.",
+        "Serve the salmon with the quinoa and broccoli, finished with lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 513,
+        "carbs_g": 40,
+        "protein_g": 40,
+        "fat_g": 22,
+        "fiber_g": 6,
+        "sodium_mg": 125
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3377,
+  "output_tokens": 2563,
+  "usd": 0.001619,
+  "llm_calls": 1,
+  "seconds": 10.96,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

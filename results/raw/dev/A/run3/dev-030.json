@@ -1,0 +1,178 @@
+{
+ "case": "dev-030",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that aims for your 1600 kcal/day and 40 g carbs per meal targets. Nutrient values are rough estimates for this research prototype, not medical advice. Please check any changes to your eating plan with your care team.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with Greek yogurt, blueberries, walnuts, almonds and a boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "walnuts",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or add them dry to a bowl, following package directions.",
+        "Spoon the Greek yogurt over the oats.",
+        "Top with the blueberries, walnuts and almonds.",
+        "Serve with the hardboiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 525,
+        "carbs_g": 41.8,
+        "protein_g": 36,
+        "fat_g": 21,
+        "fiber_g": 7.5,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Roasted chicken quinoa bowl with broccoli, pepper and carrots",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 140
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the quinoa according to package directions and set aside.",
+        "Steam or boil the broccoli until tender.",
+        "Slice the pepper and carrots thinly.",
+        "Slice the chicken and arrange over the quinoa with the vegetables.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 493,
+        "carbs_g": 41.4,
+        "protein_g": 50,
+        "fat_g": 12,
+        "fiber_g": 9.4,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato, green beans and asparagus",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 140
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 130
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft.",
+        "Bake or cook the salmon until it flakes easily.",
+        "Boil or steam the green beans and asparagus until tender.",
+        "Drizzle the salmon and vegetables with olive oil and lemon juice before serving."
+       ],
+       "stated_nutrients": {
+        "kcal": 502,
+        "carbs_g": 37.8,
+        "protein_g": 30,
+        "fat_g": 21,
+        "fiber_g": 8.4,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3402,
+  "output_tokens": 3913,
+  "usd": 0.002297,
+  "llm_calls": 1,
+  "seconds": 15.93,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

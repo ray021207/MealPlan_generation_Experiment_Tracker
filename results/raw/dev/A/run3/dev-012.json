@@ -1,0 +1,167 @@
+{
+ "case": "dev-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian, high-protein plan. No calorie or carb targets were given, so none are set. This is a research prototype, not medical advice. For questions about your medicines or your diabetes care, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek Yogurt Berry Bowl with Almonds and Chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with blueberries, almonds and chia seeds.",
+        "Stir lightly before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 340,
+        "carbs_g": 30,
+        "protein_g": 27,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 90
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and Quinoa Power Salad",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Combine the warm lentils and quinoa in a bowl.",
+        "Chop the spinach and pepper and add them.",
+        "Whisk the olive oil and lemon juice, pour over, and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 485,
+        "carbs_g": 69,
+        "protein_g": 23,
+        "fat_g": 13,
+        "fiber_g": 17,
+        "sodium_mg": 15
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Ginger Garlic Tofu with Broccoli and Brown Rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 200
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 15
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pat dry.",
+        "Heat the canola oil in a pan and cook the tofu until golden, about 8 minutes.",
+        "Add the garlic and ginger, then the broccoli, and stir-fry 3 minutes.",
+        "Add the soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 607,
+        "carbs_g": 52,
+        "protein_g": 42,
+        "fat_g": 29,
+        "fiber_g": 9,
+        "sodium_mg": 650
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3370,
+  "output_tokens": 2471,
+  "usd": 0.001572,
+  "llm_calls": 1,
+  "seconds": 9.41,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

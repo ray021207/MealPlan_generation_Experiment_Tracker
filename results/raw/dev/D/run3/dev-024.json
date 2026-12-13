@@ -1,0 +1,265 @@
+{
+ "case": "dev-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day halal plan built to your 2000 kcal/day and 55 g carbs-per-meal targets. Each meal is adapted from the cited recipes and passes the automatic checks. This is a research prototype, not medical advice; please review it with your care team or a dietitian.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with egg and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook oats in soymilk over medium heat for about 5 minutes, stirring.",
+        "Stir in sliced banana and peanut butter.",
+        "Scramble or boil the egg and serve alongside with the almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 604.7,
+        "carbs_g": 55.0,
+        "protein_g": 30.8,
+        "fat_g": 30.7,
+        "sat_fat_g": 6.1,
+        "fiber_g": 8.7,
+        "sugar_g": 17.0,
+        "sodium_mg": 249.3
+       },
+       "citations": [
+        "recipe-b05",
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 615,
+        "carbs_g": 54,
+        "protein_g": 31,
+        "fat_g": 30,
+        "fiber_g": 9,
+        "sodium_mg": 250
+       },
+       "computed_nutrients": {
+        "kcal": 604.7,
+        "carbs_g": 55.0,
+        "protein_g": 30.8,
+        "fat_g": 30.7,
+        "sat_fat_g": 6.1,
+        "fiber_g": 8.7,
+        "sugar_g": 17.0,
+        "sodium_mg": 249.3
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with feta",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in olive oil in a pan.",
+        "Warm the black beans, rice and corn.",
+        "Build the bowl with romaine, rice, beans, turkey, corn, salsa and crumbled feta."
+       ],
+       "stated_nutrients": {
+        "kcal": 648.5,
+        "carbs_g": 57.0,
+        "protein_g": 50.3,
+        "fat_g": 25.7,
+        "sat_fat_g": 8.3,
+        "fiber_g": 12.5,
+        "sugar_g": 3.8,
+        "sodium_mg": 727.6
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 648,
+        "carbs_g": 57,
+        "protein_g": 50,
+        "fat_g": 26,
+        "fiber_g": 12,
+        "sodium_mg": 730
+       },
+       "computed_nutrients": {
+        "kcal": 648.5,
+        "carbs_g": 57.0,
+        "protein_g": 50.3,
+        "fat_g": 25.7,
+        "sat_fat_g": 8.3,
+        "fiber_g": 12.5,
+        "sugar_g": 3.8,
+        "sodium_mg": 727.6
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice and sunflower seeds",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        },
+        {
+         "food": "sunflower_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a wok and add garlic and ginger.",
+        "Add chicken and stir-fry until cooked through.",
+        "Add broccoli, pepper and mushrooms and stir-fry until tender.",
+        "Add low-sodium soy sauce and serve over brown rice, topped with sunflower seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 645.9,
+        "carbs_g": 53.5,
+        "protein_g": 58.3,
+        "fat_g": 22.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 8.8,
+        "sugar_g": 6.5,
+        "sodium_mg": 524.9
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-05",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 646,
+        "carbs_g": 54,
+        "protein_g": 56,
+        "fat_g": 20,
+        "fiber_g": 9,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 645.9,
+        "carbs_g": 53.5,
+        "protein_g": 58.3,
+        "fat_g": 22.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 8.8,
+        "sugar_g": 6.5,
+        "sodium_mg": 524.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 43144,
+  "output_tokens": 7386,
+  "usd": 0.008007,
+  "llm_calls": 4,
+  "seconds": 31.7,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

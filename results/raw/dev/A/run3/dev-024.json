@@ -1,0 +1,158 @@
+{
+ "case": "dev-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day halal plan built to your 2000 kcal/day and 55 g carbs-per-meal targets. Each meal is within 10% of both. These nutrient values are estimates, so check labels for exact amounts. This plan is not medical advice. For questions about your medicines or diabetes care, please talk with your care team.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with Greek yogurt, blueberries, walnuts and boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water according to package directions.",
+        "Top the oats with the yogurt, blueberries and chopped walnuts.",
+        "Serve with the sliced hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 609,
+        "carbs_g": 54.5,
+        "protein_g": 44,
+        "fat_g": 25,
+        "fiber_g": 8,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "Estimated from standard food composition values (USDA FoodData Central)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Brown rice bowl with roasted chicken and broccoli",
+       "ingredients": [
+        {
+         "food": "brown_rice_cooked",
+         "grams": 170
+        },
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Warm the cooked brown rice.",
+        "Slice the chicken and broccoli and add them with the sliced red pepper.",
+        "Drizzle with olive oil and toss to combine."
+       ],
+       "stated_nutrients": {
+        "kcal": 630,
+        "carbs_g": 52,
+        "protein_g": 57,
+        "fat_g": 23,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimated from standard food composition values (USDA FoodData Central)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Whole wheat pasta with salmon, marinara and spinach",
+       "ingredients": [
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 170
+        },
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 80
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the whole wheat pasta until tender and drain.",
+        "Warm the marinara sauce and fold in the spinach until wilted.",
+        "Toss the pasta with the sauce and olive oil, then top with the flaked salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 611,
+        "carbs_g": 52,
+        "protein_g": 61,
+        "fat_g": 27,
+        "fiber_g": 10,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "Estimated from standard food composition values (USDA FoodData Central)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3386,
+  "output_tokens": 3139,
+  "usd": 0.001908,
+  "llm_calls": 1,
+  "seconds": 13.64,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

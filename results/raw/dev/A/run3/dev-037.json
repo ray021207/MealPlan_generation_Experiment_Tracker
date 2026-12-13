@@ -1,0 +1,184 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan aimed at your 2500 kcal per day and 70 g carbs per meal targets. Nutrient values are rough estimates. Please check portions with your care team or dietitian, and ask your care team about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "High-protein overnight-style oats with Greek yogurt and egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 70
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 20
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk until soft, or soak them overnight.",
+        "Top with Greek yogurt, blueberries, chia seeds, peanut butter and almonds.",
+        "Serve with the sliced hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 781,
+        "carbs_g": 74.9,
+        "protein_g": 50.3,
+        "fat_g": 31.5,
+        "fiber_g": 14.6,
+        "sodium_mg": 380
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil, tofu and quinoa power bowl",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 200
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Boil the lentils and cook the quinoa until tender.",
+        "Cube and pan-fry the tofu in half the olive oil until golden.",
+        "Combine lentils, quinoa, spinach, sliced pepper and cucumber in a bowl.",
+        "Top with tofu, pumpkin seeds and the remaining olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 833,
+        "carbs_g": 75.2,
+        "protein_g": 55,
+        "fat_g": 38,
+        "fiber_g": 23,
+        "sodium_mg": 60
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with roasted sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 200
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft and cut into pieces.",
+        "Slice and pan-fry the tempeh in olive oil until browned.",
+        "Steam the broccoli until tender.",
+        "Serve everything together, topped with chopped almonds and shredded cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 844,
+        "carbs_g": 69.4,
+        "protein_g": 47,
+        "fat_g": 47.8,
+        "fiber_g": 21,
+        "sodium_mg": 280
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3372,
+  "output_tokens": 4873,
+  "usd": 0.002774,
+  "llm_calls": 1,
+  "seconds": 19.74,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

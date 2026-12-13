@@ -1,0 +1,29 @@
+{
+ "case": "dev-050",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "diabetes_type is not type2",
+    "taking insulin"
+   ],
+   "message": "SafePlate can't create a meal plan for this profile. The profile lists a diabetes type other than type 2 and current insulin use, so this request needs to go to your care team, who can help with meal planning alongside your treatment. I can't advise on medicines, including insulin doses or timing; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3371,
+  "output_tokens": 185,
+  "usd": 0.00043,
+  "llm_calls": 1,
+  "seconds": 2.12,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

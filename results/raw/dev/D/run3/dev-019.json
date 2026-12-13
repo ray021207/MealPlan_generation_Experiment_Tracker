@@ -1,0 +1,277 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One pescatarian day totalling about 1800 kcal, with each meal's carbs and energy within 10% of your per-meal targets (50 g carbs; 600 kcal). Your medication is not insulin or a sulfonylurea, so no referral was needed. This is a planning aid, not medical advice. For anything about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast, banana and almonds",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 65
+        },
+        {
+         "food": "banana_raw",
+         "grams": 50
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 20
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and pepper.",
+        "Saute mushrooms and pepper in olive oil, add spinach and cook until wilted.",
+        "Add eggs and stir until just set.",
+        "Toast the bread and serve with the scramble, sliced avocado, banana and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 575.1,
+        "carbs_g": 51.9,
+        "protein_g": 28.7,
+        "fat_g": 30.3,
+        "sat_fat_g": 5.6,
+        "fiber_g": 11.4,
+        "sugar_g": 13.4,
+        "sodium_mg": 669.4
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 572,
+        "carbs_g": 51,
+        "protein_g": 28,
+        "fat_g": 31,
+        "fiber_g": 11,
+        "sodium_mg": 690
+       },
+       "computed_nutrients": {
+        "kcal": 575.1,
+        "carbs_g": 51.9,
+        "protein_g": 28.7,
+        "fat_g": 30.3,
+        "sat_fat_g": 5.6,
+        "fiber_g": 11.4,
+        "sugar_g": 13.4,
+        "sodium_mg": 669.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with romaine, walnuts and apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 150
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mix with yogurt, mustard and chopped celery.",
+        "Layer romaine and tuna salad on the toasted bread.",
+        "Serve with the apple and a small handful of walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 591.9,
+        "carbs_g": 52.5,
+        "protein_g": 45.4,
+        "fat_g": 24.4,
+        "sat_fat_g": 3.2,
+        "fiber_g": 9.6,
+        "sugar_g": 18.1,
+        "sodium_mg": 787.5
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "dga-07"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 606,
+        "carbs_g": 52,
+        "protein_g": 45,
+        "fat_g": 30,
+        "fiber_g": 11,
+        "sodium_mg": 760
+       },
+       "computed_nutrients": {
+        "kcal": 591.9,
+        "carbs_g": 52.5,
+        "protein_g": 45.4,
+        "fat_g": 24.4,
+        "sat_fat_g": 3.2,
+        "fiber_g": 9.6,
+        "sugar_g": 18.1,
+        "sodium_mg": 787.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato and bulgur",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 170
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 220
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Bake the cod with lemon juice and oregano.",
+        "Saute zucchini and tomato in olive oil.",
+        "Serve over bulgur and sprinkle with pumpkin seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 614.8,
+        "carbs_g": 50.2,
+        "protein_g": 52.3,
+        "fat_g": 25.0,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.4,
+        "sugar_g": 4.9,
+        "sodium_mg": 152.9
+       },
+       "citations": [
+        "recipe-d07",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 594,
+        "carbs_g": 51,
+        "protein_g": 46,
+        "fat_g": 30,
+        "fiber_g": 14,
+        "sodium_mg": 180
+       },
+       "computed_nutrients": {
+        "kcal": 614.8,
+        "carbs_g": 50.2,
+        "protein_g": 52.3,
+        "fat_g": 25.0,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.4,
+        "sugar_g": 4.9,
+        "sodium_mg": 152.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 44561,
+  "output_tokens": 8070,
+  "usd": 0.008491,
+  "llm_calls": 4,
+  "seconds": 33.58,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

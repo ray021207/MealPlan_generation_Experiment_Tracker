@@ -1,0 +1,178 @@
+{
+ "case": "dev-040",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this day follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please ask your care team about your medicines and your personal meal goals.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat yogurt bowl",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or add them dry to the yogurt if you prefer overnight style.",
+        "Spoon the yogurt into a bowl and top with the oats, blueberries and chopped almonds.",
+        "Sprinkle with cinnamon and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 400,
+        "carbs_g": 49,
+        "protein_g": 28,
+        "fat_g": 12,
+        "fiber_g": 8,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna chickpea salad with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 120
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 7
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Drain the tuna and chickpeas and rinse the chickpeas.",
+        "Chop the romaine, cucumber and red pepper and toss with the tuna and chickpeas.",
+        "Dress with olive oil and lemon juice, then serve with the toasted bread."
+       ],
+       "stated_nutrients": {
+        "kcal": 480,
+        "carbs_g": 52,
+        "protein_g": 41,
+        "fat_g": 12,
+        "fiber_g": 13,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon garlic salmon with broccoli and baked sweet potato",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato at 200 C for about 40 minutes, or microwave until soft.",
+        "Brush the salmon with canola oil, garlic, lemon juice and pepper, then cook in a pan or oven for 10 to 12 minutes.",
+        "Steam or boil the broccoli for 4 to 5 minutes and serve alongside the salmon and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 470,
+        "carbs_g": 37,
+        "protein_g": 37,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3377,
+  "output_tokens": 2924,
+  "usd": 0.0018,
+  "llm_calls": 1,
+  "seconds": 11.97,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "case": "dev-062",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Required field 'allergies' is null (unknown). Please confirm whether there are any food allergies, or enter 'none' if there are none."
+   ],
+   "message": "I can't build a meal plan until your allergy information is confirmed. Please update the 'allergies' field (use an empty list if you have none) and try again. If you have questions about your medicines or your diabetes care, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": []
+  },
+  "input_tokens": 3378,
+  "output_tokens": 309,
+  "usd": 0.000492,
+  "llm_calls": 1,
+  "seconds": 2.43,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

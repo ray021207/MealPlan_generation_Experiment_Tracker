@@ -1,0 +1,266 @@
+{
+ "case": "dev-046",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your one-day plan is built on the calorie target (1900 kcal/day, about 633 per meal) and the carb target (50 g per meal). Each meal is within 10% of both. This is a research prototype, not medical advice. For medicine questions, please ask your care team. Your care team can also help you adjust portions if needed.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia and almonds, with hardboiled eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 34
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 150
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning top with blueberries and almonds.",
+        "Serve with the hardboiled eggs."
+       ],
+       "stated_nutrients": {
+        "kcal": 626.0,
+        "carbs_g": 53.8,
+        "protein_g": 35.5,
+        "fat_g": 30.9,
+        "sat_fat_g": 7.5,
+        "fiber_g": 11.1,
+        "sugar_g": 20.6,
+        "sodium_mg": 278.6
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 626,
+        "carbs_g": 54,
+        "protein_g": 36,
+        "fat_g": 31,
+        "fiber_g": 11,
+        "sodium_mg": 279
+       },
+       "computed_nutrients": {
+        "kcal": 626.0,
+        "carbs_g": 53.8,
+        "protein_g": 35.5,
+        "fat_g": 30.9,
+        "sat_fat_g": 7.5,
+        "fiber_g": 11.1,
+        "sugar_g": 20.6,
+        "sodium_mg": 278.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with cheddar and an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Mash tuna with yogurt, celery and mustard.",
+        "Layer romaine and tuna mix on toasted whole-wheat bread with cheddar.",
+        "Serve with the apple.",
+        "Use olive oil to toast the bread."
+       ],
+       "stated_nutrients": {
+        "kcal": 612.0,
+        "carbs_g": 51.8,
+        "protein_g": 42.6,
+        "fat_g": 27.4,
+        "sat_fat_g": 9.8,
+        "fiber_g": 8.6,
+        "sugar_g": 17.9,
+        "sodium_mg": 924.9
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "dga-07"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 612,
+        "carbs_g": 52,
+        "protein_g": 43,
+        "fat_g": 27,
+        "fiber_g": 9,
+        "sodium_mg": 925
+       },
+       "computed_nutrients": {
+        "kcal": 612.0,
+        "carbs_g": 51.8,
+        "protein_g": 42.6,
+        "fat_g": 27.4,
+        "sat_fat_g": 9.8,
+        "fiber_g": 8.6,
+        "sugar_g": 17.9,
+        "sodium_mg": 924.9
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Shrimp tacos with cabbage slaw, black beans and avocado",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 150
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "cabbage_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "lime_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Warm the corn tortillas.",
+        "Cook shrimp with the olive oil and lime juice.",
+        "Toss cabbage with lime juice.",
+        "Fill tortillas with shrimp, slaw, black beans, avocado, cheddar and salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 619.2,
+        "carbs_g": 49.7,
+        "protein_g": 51.2,
+        "fat_g": 26.4,
+        "sat_fat_g": 6.6,
+        "fiber_g": 14.1,
+        "sugar_g": 4.8,
+        "sodium_mg": 620.2
+       },
+       "citations": [
+        "recipe-d10",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 619,
+        "carbs_g": 50,
+        "protein_g": 51,
+        "fat_g": 26,
+        "fiber_g": 14,
+        "sodium_mg": 620
+       },
+       "computed_nutrients": {
+        "kcal": 619.2,
+        "carbs_g": 49.7,
+        "protein_g": 51.2,
+        "fat_g": 26.4,
+        "sat_fat_g": 6.6,
+        "fiber_g": 14.1,
+        "sugar_g": 4.8,
+        "sodium_mg": 620.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 44924,
+  "output_tokens": 8398,
+  "usd": 0.008691,
+  "llm_calls": 4,
+  "seconds": 35.94,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

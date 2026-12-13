@@ -1,0 +1,187 @@
+{
+ "case": "dev-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan uses the plate method: half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal. No calorie or carb goals are stated. This is a research prototype, not medical advice. Please review it with your care team or a registered dietitian, and ask them about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with a pinch of salt and black pepper.",
+        "Warm the olive oil in a pan and saut\u00e9 the mushrooms and bell pepper for about 3 minutes.",
+        "Add the spinach and cook until wilted.",
+        "Pour in the eggs and gently stir until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 17,
+        "fiber_g": 4,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and mash them with the Greek yogurt and mustard.",
+        "Stir in the diced celery.",
+        "Spread the egg salad on the whole-wheat bread.",
+        "Serve with cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 392,
+        "carbs_g": 42,
+        "protein_g": 26,
+        "fat_g": 14,
+        "fiber_g": 7,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "recipe-l09",
+        "dga-01",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into pieces and pan-fry or bake in 4 grams of the olive oil until golden.",
+        "Cut the zucchini and bell pepper and roast or saut\u00e9 them in the remaining olive oil.",
+        "Serve the tempeh and vegetables over the quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 30,
+        "fiber_g": 7,
+        "sodium_mg": 60
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-13",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8617,
+  "output_tokens": 2196,
+  "usd": 0.00196,
+  "llm_calls": 1,
+  "seconds": 9.07,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

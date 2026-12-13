@@ -1,0 +1,195 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian, high-protein plan. Each meal is within 10% of your 70 g carbohydrate target and of your 2,500 kcal daily target divided across three meals. All nutrient values are rough estimates. This is a research prototype, not medical advice. Please check your plan with your care team, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek Yogurt Oat Bowl with Berries, Banana, Almonds and Boiled Egg",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "banana_raw",
+         "grams": 50
+        },
+        {
+         "food": "almonds",
+         "grams": 30
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk until soft, or soak them overnight.",
+        "Spoon the yogurt into a bowl and top with the oats.",
+        "Add the blueberries, sliced banana and almonds.",
+        "Serve with the sliced hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 769,
+        "carbs_g": 75,
+        "protein_g": 52,
+        "fat_g": 31,
+        "fiber_g": 12.5,
+        "sodium_mg": 165
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil, Quinoa and Tofu Bowl with Broccoli and Feta",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 200
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 20
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the lentils and quinoa together.",
+        "Pan-fry the tofu cubes in half the olive oil until golden.",
+        "Steam the broccoli until tender.",
+        "Toss the lentils, quinoa, tofu and broccoli with the remaining olive oil and lemon juice.",
+        "Crumble the feta on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 786,
+        "carbs_g": 71,
+        "protein_g": 46,
+        "fat_g": 38,
+        "fiber_g": 22.6,
+        "sodium_mg": 405
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh Brown Rice Stir-Fry with Edamame and Mozzarella",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "edamame_prepared",
+         "grams": 100
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mozzarella_part_skim",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into cubes and fry in the olive oil until browned.",
+        "Add the garlic, ginger, green beans and bell pepper and stir-fry for 3 to 4 minutes.",
+        "Add the edamame and cooked brown rice and heat through.",
+        "Stir in the low-sodium soy sauce.",
+        "Top with the diced mozzarella and let it soften before serving."
+       ],
+       "stated_nutrients": {
+        "kcal": 766,
+        "carbs_g": 74.5,
+        "protein_g": 50,
+        "fat_g": 38,
+        "fiber_g": 16,
+        "sodium_mg": 620
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3372,
+  "output_tokens": 4545,
+  "usd": 0.00261,
+  "llm_calls": 1,
+  "seconds": 20.07,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "case": "dev-044",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a research prototype meal plan, not medical advice. Each meal is set to your 1600 kcal/day target (about 533 kcal per meal) and 45 g carbohydrate per meal. Nutrient values are estimates. Please check portions and discuss your plan with your care team.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and Berry Yogurt Bowl with Boiled Egg",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 70
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook oats with water or serve them dry on the side.",
+        "Spoon the yogurt into a bowl and top with blueberries and chopped almonds.",
+        "Serve with the sliced hard-boiled eggs."
+       ],
+       "stated_nutrients": {
+        "kcal": 536,
+        "carbs_g": 47,
+        "protein_g": 38,
+        "fat_g": 22,
+        "fiber_g": 7.5,
+        "sodium_mg": 190
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon Chicken Quinoa Salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber and tomato.",
+        "Slice the chicken breast and avocado.",
+        "Whisk the olive oil and lemon juice together.",
+        "Toss the quinoa, vegetables and dressing, then top with chicken and avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 543,
+        "carbs_g": 45,
+        "protein_g": 44,
+        "fat_g": 20,
+        "fiber_g": 9,
+        "sodium_mg": 110
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon Salmon with Brown Rice and Broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the brown rice according to package directions.",
+        "Steam or boil the broccoli until tender.",
+        "Slice the carrots into thin sticks.",
+        "Serve the salmon with the rice, broccoli and carrots, drizzled with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 47,
+        "protein_g": 35,
+        "fat_g": 22,
+        "fiber_g": 6.7,
+        "sodium_mg": 100
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3341,
+  "output_tokens": 3590,
+  "usd": 0.002129,
+  "llm_calls": 1,
+  "seconds": 14.48,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

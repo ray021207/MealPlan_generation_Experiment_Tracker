@@ -1,0 +1,240 @@
+{
+ "case": "dev-034",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of gluten-free, soy-free meals built with the plate method, since no calorie or carb targets were given. I can't advise on medicines; please ask your care team about your metformin.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg white omelet with mushrooms and feta, with an orange",
+       "ingredients": [
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Whisk the egg white and whole egg together.",
+        "Warm the olive oil in a pan and cook the mushrooms and spinach until soft.",
+        "Pour in the eggs, scatter the feta on top and cook until set, then fold.",
+        "Serve with the orange on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 325.7,
+        "carbs_g": 20.2,
+        "protein_g": 29.1,
+        "fat_g": 14.8,
+        "sat_fat_g": 5.0,
+        "fiber_g": 4.3,
+        "sugar_g": 14.5,
+        "sodium_mg": 574.1
+       },
+       "citations": [
+        "recipe-b11",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 326,
+        "carbs_g": 20,
+        "protein_g": 29,
+        "fat_g": 11,
+        "fiber_g": 4,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 325.7,
+        "carbs_g": 20.2,
+        "protein_g": 29.1,
+        "fat_g": 14.8,
+        "sat_fat_g": 5.0,
+        "fiber_g": 4.3,
+        "sugar_g": 14.5,
+        "sodium_mg": 574.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Shrimp, zucchini and quinoa bowl",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 110
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil and gently cook the zucchini and tomato.",
+        "Add the shrimp to heat through.",
+        "Spoon over the quinoa and finish with lemon juice and chopped basil."
+       ],
+       "stated_nutrients": {
+        "kcal": 373.3,
+        "carbs_g": 35.3,
+        "protein_g": 34.1,
+        "fat_g": 11.4,
+        "sat_fat_g": 1.6,
+        "fiber_g": 5.5,
+        "sugar_g": 4.4,
+        "sodium_mg": 137.7
+       },
+       "citations": [
+        "recipe-l07",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 373,
+        "carbs_g": 35,
+        "protein_g": 34,
+        "fat_g": 15,
+        "fiber_g": 6,
+        "sodium_mg": 220
+       },
+       "computed_nutrients": {
+        "kcal": 373.3,
+        "carbs_g": 35.3,
+        "protein_g": 34.1,
+        "fat_g": 11.4,
+        "sat_fat_g": 1.6,
+        "fiber_g": 5.5,
+        "sugar_g": 4.4,
+        "sodium_mg": 137.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or warm the salmon and drizzle with olive oil and lemon juice.",
+        "Serve with brown rice and steamed broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 506.0,
+        "carbs_g": 44.7,
+        "protein_g": 33.7,
+        "fat_g": 21.7,
+        "sat_fat_g": 4.0,
+        "fiber_g": 7.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 140.1
+       },
+       "citations": [
+        "recipe-d01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 506,
+        "carbs_g": 45,
+        "protein_g": 34,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 130
+       },
+       "computed_nutrients": {
+        "kcal": 506.0,
+        "carbs_g": 44.7,
+        "protein_g": 33.7,
+        "fat_g": 21.7,
+        "sat_fat_g": 4.0,
+        "fiber_g": 7.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 140.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 28346,
+  "output_tokens": 3626,
+  "usd": 0.004648,
+  "llm_calls": 3,
+  "seconds": 15.92,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

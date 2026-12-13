@@ -1,0 +1,186 @@
+{
+ "case": "dev-047",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and sets no calorie or carb goal. Because of your milk allergy, all dairy foods, including cheese, yogurt and cottage cheese, have been left out. Nutrient values are rough estimates. This is a research prototype, not medical advice. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and pepper egg scramble with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Chop the spinach and red pepper.",
+        "Warm the olive oil in a pan and cook the pepper for 2 minutes.",
+        "Add the chopped egg and the spinach and stir until just set.",
+        "Season with black pepper and a pinch of salt.",
+        "Serve with the toasted whole wheat bread."
+       ],
+       "stated_nutrients": {
+        "kcal": 332,
+        "carbs_g": 25,
+        "protein_g": 19,
+        "fat_g": 18,
+        "fiber_g": 5,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with broccoli and romaine",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Slice the chicken and place it over the quinoa.",
+        "Add the broccoli and chopped romaine.",
+        "Whisk the olive oil, lemon juice and black pepper and spoon over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 449,
+        "carbs_g": 33,
+        "protein_g": 46,
+        "fat_g": 16,
+        "fiber_g": 8,
+        "sodium_mg": 140
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and garlic green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 150
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "salt",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut it into wedges.",
+        "Steam or boil the green beans for about 5 minutes.",
+        "Warm the olive oil and garlic gently, then toss with the green beans.",
+        "Season the salmon with lemon juice and a pinch of salt and bake until it flakes.",
+        "Serve the salmon with the sweet potato and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 483,
+        "carbs_g": 42,
+        "protein_g": 36,
+        "fat_g": 20,
+        "fiber_g": 9,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3390,
+  "output_tokens": 2751,
+  "usd": 0.001715,
+  "llm_calls": 1,
+  "seconds": 11.15,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

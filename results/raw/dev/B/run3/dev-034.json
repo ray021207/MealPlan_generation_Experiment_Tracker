@@ -1,0 +1,177 @@
+{
+ "case": "dev-034",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan is a plate-method example, since no calorie or carb targets were given in your profile, so no calorie or carb goals are stated. It avoids wheat and soy, and it follows gluten-free. Oats and whole-grain wheat products are left out because they are not gluten-free-safe for you. This is a research prototype, not medical advice; please review it with your care team, who can also help with medicine questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg white omelet with mushrooms and feta, with an orange",
+       "ingredients": [
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Whisk the egg white and whole egg together.",
+        "Warm the olive oil in a pan and cook the mushrooms and spinach until soft.",
+        "Pour in the eggs, scatter the feta on top, and cook until set, then fold.",
+        "Serve with the orange on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 326,
+        "carbs_g": 20,
+        "protein_g": 29,
+        "fat_g": 10,
+        "fiber_g": 4,
+        "sodium_mg": 550
+       },
+       "citations": [
+        "recipe-b11",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Warm the cooked turkey and black beans together.",
+        "Spoon over the brown rice.",
+        "Top with romaine, corn, and salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 464,
+        "carbs_g": 56,
+        "protein_g": 38,
+        "fat_g": 13,
+        "fiber_g": 12,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Season the salmon with lemon juice and bake until cooked through.",
+        "Cook the brown rice and steam the broccoli.",
+        "Drizzle the broccoli and rice with olive oil and serve with the salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 506,
+        "carbs_g": 45,
+        "protein_g": 34,
+        "fat_g": 20,
+        "fiber_g": 7,
+        "sodium_mg": 140
+       },
+       "citations": [
+        "recipe-d01",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9188,
+  "output_tokens": 2090,
+  "usd": 0.001964,
+  "llm_calls": 1,
+  "seconds": 9.43,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

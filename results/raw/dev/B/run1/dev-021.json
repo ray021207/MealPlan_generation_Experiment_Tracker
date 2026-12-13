@@ -1,0 +1,211 @@
+{
+ "case": "dev-021",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a research prototype, not medical software. Meals are sized to your calorie target (about 800 kcal per meal) and carb target (about 65 g per meal). Medicines are outside what I can advise on, so please ask your care team about them and about how these meals fit your plan.",
+   "targets_used": {
+    "calories_per_day": 2400,
+    "carbs_per_meal_g": 65
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with hardboiled egg and Greek yogurt",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 250
+        },
+        {
+         "food": "banana_raw",
+         "grams": 80
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Slice the banana and stir it into the oats with the cinnamon.",
+        "Spoon on the peanut butter and serve with the Greek yogurt.",
+        "Serve the hardboiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 739,
+        "carbs_g": 66,
+        "protein_g": 52,
+        "fat_g": 31,
+        "fiber_g": 9,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean brown rice bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 150
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in the olive oil over medium heat and season with a little cumin or paprika.",
+        "Warm the black beans and corn.",
+        "Spread the brown rice in a bowl and top with the turkey, beans, corn and shredded romaine.",
+        "Add the salsa, sliced avocado and cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 814,
+        "carbs_g": 66,
+        "protein_g": 58,
+        "fat_g": 36,
+        "fiber_g": 17,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili in a corn tortilla",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 130
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 160
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 30
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 25
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and bell pepper until soft.",
+        "Add the turkey and cook until browned.",
+        "Stir in the kidney beans, tomatoes, chili powder and cumin, then simmer for 20 minutes.",
+        "Serve the chili topped with cheddar, alongside a warmed corn tortilla."
+       ],
+       "stated_nutrients": {
+        "kcal": 761,
+        "carbs_g": 68,
+        "protein_g": 58,
+        "fat_g": 29,
+        "fiber_g": 16,
+        "sodium_mg": 300
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7783,
+  "output_tokens": 4790,
+  "usd": 0.003173,
+  "llm_calls": 1,
+  "seconds": 20.58,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,160 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that meets your calorie target of 1600 kcal per day (about 533 per meal) and your carb target of 45 g per meal. Because of your milk allergy, no dairy is included, and no pork is used, in line with halal. These nutrient values are estimates, and this is a research prototype, not medical advice. Please check medication questions with your care team.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat, banana and egg breakfast with peanut butter",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "banana_raw",
+         "grams": 80
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 120
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or a plant-based drink that is not milk, then top with sliced banana.",
+        "Serve alongside the sliced hardboiled eggs.",
+        "Spread the peanut butter on the side or stir a spoon into the oats."
+       ],
+       "stated_nutrients": {
+        "kcal": 508,
+        "carbs_g": 47.3,
+        "protein_g": 25.5,
+        "fat_g": 25.3,
+        "fiber_g": 7.2,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central-style reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken quinoa bowl with broccoli and pepper",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 160
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the quinoa and place it in a bowl.",
+        "Slice the chicken and arrange it over the quinoa.",
+        "Add the steamed broccoli and sliced red pepper.",
+        "Drizzle with the olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 42.8,
+        "protein_g": 47.4,
+        "fat_g": 18.0,
+        "fiber_g": 6.6,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central-style reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 140
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 170
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft, then split it open.",
+        "Cook the salmon and season it with the garlic.",
+        "Steam the green beans until tender.",
+        "Serve the salmon with the sweet potato and green beans, drizzling the olive oil over the vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 42.2,
+        "protein_g": 39.5,
+        "fat_g": 22.9,
+        "fiber_g": 7.8,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central-style reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3392,
+  "output_tokens": 3527,
+  "usd": 0.002103,
+  "llm_calls": 1,
+  "seconds": 15.32,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

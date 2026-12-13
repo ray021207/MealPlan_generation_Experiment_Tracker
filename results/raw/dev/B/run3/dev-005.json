@@ -1,0 +1,196 @@
+{
+ "case": "dev-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day pescatarian meal plan with no shellfish, built with the plate method because no calorie or carbohydrate targets were given. Nutrient values are estimates. Please talk with your care team about your medicines and about any meal-plan targets that suit you.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the mushrooms and red pepper and cook until soft, about 4 minutes.",
+        "Add the spinach and cook until wilted.",
+        "Beat the eggs with the salt and black pepper, pour into the pan and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 19,
+        "fiber_g": 4,
+        "sodium_mg": 450
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pot and soften the diced onion, carrot and celery.",
+        "Add the tomatoes, cumin, lentils and enough water to cover; simmer for 15 minutes.",
+        "Stir in the spinach until wilted, add the salt and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 10,
+        "fiber_g": 20,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-l02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Brush the salmon with half the olive oil and the lemon juice and bake until cooked through.",
+        "Steam the broccoli until tender.",
+        "Serve the salmon with the brown rice and broccoli, drizzled with the remaining olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 506,
+        "carbs_g": 45,
+        "protein_g": 34,
+        "fat_g": 30,
+        "fiber_g": 7,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "recipe-d01",
+        "niddk_healthy_living-03",
+        "dga-05",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9277,
+  "output_tokens": 2109,
+  "usd": 0.001982,
+  "llm_calls": 1,
+  "seconds": 9.12,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

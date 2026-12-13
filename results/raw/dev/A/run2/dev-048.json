@@ -1,0 +1,160 @@
+{
+ "case": "dev-048",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan built on the plate method, since no calorie or carbohydrate targets were given, so no calorie or carb goals are stated. Peanut products are excluded because of your allergy. Nutrient values are rough estimates. This is a research prototype, not medical advice. For questions about your metformin, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat bowl with Greek yogurt and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or add them dry to a bowl with yogurt and let them soak.",
+        "Top with blueberries and chia seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 335,
+        "carbs_g": 49,
+        "protein_g": 22,
+        "fat_g": 6,
+        "fiber_g": 9,
+        "sodium_mg": 60
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa salad with crisp vegetables",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Chop the romaine, pepper and cucumber.",
+        "Toss with lentils and quinoa.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 420,
+        "carbs_g": 61,
+        "protein_g": 20,
+        "fat_g": 13,
+        "fiber_g": 18,
+        "sodium_mg": 20
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Ginger tofu with broccoli and baked sweet potato",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft.",
+        "Cube the tofu and pan-fry until golden.",
+        "Steam the broccoli until tender.",
+        "Stir in garlic, ginger and low-sodium soy sauce with the tofu for the last minute, then serve with the broccoli and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 358,
+        "carbs_g": 37,
+        "protein_g": 30,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 570
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3369,
+  "output_tokens": 2599,
+  "usd": 0.001636,
+  "llm_calls": 1,
+  "seconds": 10.61,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,280 @@
+{
+ "case": "dev-013",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of meals built on your 1700 kcal per day and 45 g carbs-per-meal targets. All meals avoid tree nuts (no almonds or walnuts). Peanut butter is not a tree nut, but it is not used here. These are estimates, not medical advice; please review the plan with your care team or a registered dietitian. Questions about your medicines should go to your care team.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg white and whole egg omelet with feta, avocado, whole-wheat toast and orange",
+       "ingredients": [
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 55
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Whisk the egg white and whole egg.",
+        "Saute mushrooms and spinach in olive oil, then add the eggs and crumbled feta and cook until set.",
+        "Toast the bread and serve with sliced avocado, the omelet and the orange."
+       ],
+       "stated_nutrients": {
+        "kcal": 512.3,
+        "carbs_g": 46.3,
+        "protein_g": 36.5,
+        "fat_g": 21.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 9.6,
+        "sugar_g": 17.1,
+        "sodium_mg": 826.5
+       },
+       "citations": [
+        "recipe-b11",
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 512,
+        "carbs_g": 46,
+        "protein_g": 36,
+        "fat_g": 21,
+        "fiber_g": 10,
+        "sodium_mg": 826
+       },
+       "computed_nutrients": {
+        "kcal": 512.3,
+        "carbs_g": 46.3,
+        "protein_g": 36.5,
+        "fat_g": 21.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 9.6,
+        "sugar_g": 17.1,
+        "sodium_mg": 826.5
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with romaine and apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 120
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 50
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Mash the tuna with yogurt, chopped celery and mustard.",
+        "Layer romaine, avocado and the tuna mixture with a little cheddar on the bread.",
+        "Drizzle olive oil over the romaine for a light dressing; serve with the apple."
+       ],
+       "stated_nutrients": {
+        "kcal": 546.2,
+        "carbs_g": 45.1,
+        "protein_g": 40.0,
+        "fat_g": 24.7,
+        "sat_fat_g": 6.5,
+        "fiber_g": 9.4,
+        "sugar_g": 17.2,
+        "sodium_mg": 754.8
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 546,
+        "carbs_g": 45,
+        "protein_g": 40,
+        "fat_g": 24,
+        "fiber_g": 9,
+        "sodium_mg": 755
+       },
+       "computed_nutrients": {
+        "kcal": 546.2,
+        "carbs_g": 45.1,
+        "protein_g": 40.0,
+        "fat_g": 24.7,
+        "sat_fat_g": 6.5,
+        "fiber_g": 9.4,
+        "sugar_g": 17.2,
+        "sodium_mg": 754.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 140
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Heat canola oil and stir-fry garlic and ginger briefly.",
+        "Add chicken, broccoli, pepper and mushrooms and cook until hot.",
+        "Add low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 534.1,
+        "carbs_g": 43.9,
+        "protein_g": 52.3,
+        "fat_g": 17.0,
+        "sat_fat_g": 2.6,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 515.4
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-07"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 534,
+        "carbs_g": 44,
+        "protein_g": 52,
+        "fat_g": 17,
+        "fiber_g": 7,
+        "sodium_mg": 515
+       },
+       "computed_nutrients": {
+        "kcal": 534.1,
+        "carbs_g": 43.9,
+        "protein_g": 52.3,
+        "fat_g": 17.0,
+        "sat_fat_g": 2.6,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 515.4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 49665,
+  "output_tokens": 8065,
+  "usd": 0.008999,
+  "llm_calls": 4,
+  "seconds": 33.63,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

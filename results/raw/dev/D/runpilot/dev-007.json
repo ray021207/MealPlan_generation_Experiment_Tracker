@@ -1,0 +1,258 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plan using the plate method, set to your targets: 1600 kcal per day (about 533 kcal per meal, each meal within 10% of that) and 45 g carbs per meal. The three meals total about 1493 kcal, which is within the per-meal range. The meals are adapted combinations, so they cite guidance only and do not claim to match a recipe's amounts. Milk is excluded and the plan is halal (no pork). Please ask your care team about your medicines, metformin and empagliflozin, and how they fit with your meals.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg and black beans",
+       "ingredients": [
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Warm the corn tortilla.",
+        "Cook the egg in olive oil until set.",
+        "Fill the tortilla with egg, black beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 497.1,
+        "carbs_g": 44.6,
+        "protein_g": 24.8,
+        "fat_g": 25.6,
+        "sat_fat_g": 5.8,
+        "fiber_g": 12.4,
+        "sugar_g": 2.6,
+        "sodium_mg": 411.3
+       },
+       "citations": [
+        "niddk_healthy_living-03",
+        "dga-05",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 497,
+        "carbs_g": 45,
+        "protein_g": 25,
+        "fat_g": 26,
+        "fiber_g": 12,
+        "sodium_mg": 411
+       },
+       "computed_nutrients": {
+        "kcal": 497.1,
+        "carbs_g": 44.6,
+        "protein_g": 24.8,
+        "fat_g": 25.6,
+        "sat_fat_g": 5.8,
+        "fiber_g": 12.4,
+        "sugar_g": 2.6,
+        "sodium_mg": 411.3
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 40
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan with a little olive oil.",
+        "Warm the black beans and brown rice.",
+        "Layer rice, beans, turkey, corn and chopped romaine in a bowl.",
+        "Top with salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 482.8,
+        "carbs_g": 45.4,
+        "protein_g": 36.9,
+        "fat_g": 18.6,
+        "sat_fat_g": 3.8,
+        "fiber_g": 13.0,
+        "sugar_g": 3.5,
+        "sodium_mg": 362.2
+       },
+       "citations": [
+        "niddk_healthy_living-03",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 483,
+        "carbs_g": 45,
+        "protein_g": 37,
+        "fat_g": 19,
+        "fiber_g": 13,
+        "sodium_mg": 362
+       },
+       "computed_nutrients": {
+        "kcal": 482.8,
+        "carbs_g": 45.4,
+        "protein_g": 36.9,
+        "fat_g": 18.6,
+        "sat_fat_g": 3.8,
+        "fiber_g": 13.0,
+        "sugar_g": 3.5,
+        "sodium_mg": 362.2
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a pan.",
+        "Stir-fry garlic and ginger, then add chicken, broccoli, pepper and mushrooms.",
+        "Add low-sodium soy sauce and toss.",
+        "Serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 513.4,
+        "carbs_g": 46.4,
+        "protein_g": 46.4,
+        "fat_g": 16.3,
+        "sat_fat_g": 2.4,
+        "fiber_g": 7.6,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.0
+       },
+       "citations": [
+        "niddk_healthy_living-01",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 513,
+        "carbs_g": 46,
+        "protein_g": 46,
+        "fat_g": 16,
+        "fiber_g": 8,
+        "sodium_mg": 501
+       },
+       "computed_nutrients": {
+        "kcal": 513.4,
+        "carbs_g": 46.4,
+        "protein_g": 46.4,
+        "fat_g": 16.3,
+        "sat_fat_g": 2.4,
+        "fiber_g": 7.6,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 50427,
+  "output_tokens": 8759,
+  "usd": 0.009422,
+  "llm_calls": 5,
+  "seconds": 38.85,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 2,
+  "note": ""
+ }
+}

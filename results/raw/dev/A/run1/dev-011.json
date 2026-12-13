@@ -1,0 +1,175 @@
+{
+ "case": "dev-011",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan uses the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate. The nutrient figures are rough estimates. This is a research prototype, not medical advice, and it does not cover your medicines. Ask your care team about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and pepper egg scramble with corn tortilla",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 30
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the chopped pepper and cook for 2 minutes, then add the spinach and wilt it.",
+        "Pour in the beaten eggs, season with black pepper, and stir gently until just set.",
+        "Warm the corn tortilla and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 281,
+        "carbs_g": 19,
+        "protein_g": 17,
+        "fat_g": 15,
+        "fiber_g": 4,
+        "sodium_mg": 210
+       },
+       "citations": [
+        "Plate method estimate using standard nutrient values for the listed foods"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and quinoa salad with lemon dressing",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken and arrange it over the quinoa.",
+        "Chop the romaine, cucumber and tomato and add them to the bowl.",
+        "Whisk the olive oil and lemon juice, then dress the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 426,
+        "carbs_g": 36,
+        "protein_g": 38,
+        "fat_g": 14,
+        "fiber_g": 6,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "Plate method estimate using standard nutrient values for the listed foods"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with broccoli and brown rice",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the salmon and finish it with a little olive oil, garlic and lemon juice.",
+        "Steam or boil the broccoli until tender.",
+        "Serve the salmon with the broccoli and brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 482,
+        "carbs_g": 39,
+        "protein_g": 37,
+        "fat_g": 20,
+        "fiber_g": 6,
+        "sodium_mg": 130
+       },
+       "citations": [
+        "Plate method estimate using standard nutrient values for the listed foods"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3386,
+  "output_tokens": 2692,
+  "usd": 0.001685,
+  "llm_calls": 1,
+  "seconds": 11.22,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,180 @@
+{
+ "case": "dev-045",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method (half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and states no calorie or carb goals. Fish and shellfish are excluded because of your allergies. Nutrient values are rough estimates. This is a research prototype, not medical advice, so please review the plan with your care team, especially about your carbohydrate intake and any medicine questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and pepper egg scramble with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the chopped bell pepper and cook for 2 minutes.",
+        "Add the spinach and stir until wilted.",
+        "Pour in the beaten eggs, season with black pepper, and stir gently until just set.",
+        "Toast the bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 318,
+        "carbs_g": 23,
+        "protein_g": 18,
+        "fat_g": 17,
+        "fiber_g": 4.5,
+        "sodium_mg": 200
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken and brown rice salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 100
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 50
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 75
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook or warm the brown rice and let it cool slightly.",
+        "Chop the romaine, cucumber and tomato and combine in a bowl.",
+        "Slice the chicken and add to the bowl with the rice.",
+        "Whisk olive oil, lemon juice and black pepper and toss over the salad."
+       ],
+       "stated_nutrients": {
+        "kcal": 335,
+        "carbs_g": 26,
+        "protein_g": 35,
+        "fat_g": 9,
+        "fiber_g": 3.5,
+        "sodium_mg": 100
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and roasted sweet potato with broccoli and green beans",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "paprika",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut into pieces.",
+        "Brown the turkey in a pan with the garlic and paprika.",
+        "Steam or boil the broccoli and green beans until tender.",
+        "Toss the vegetables with olive oil and serve with the turkey and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 391,
+        "carbs_g": 35,
+        "protein_g": 34,
+        "fat_g": 14,
+        "fiber_g": 9,
+        "sodium_mg": 150
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3375,
+  "output_tokens": 2782,
+  "usd": 0.001729,
+  "llm_calls": 1,
+  "seconds": 12.21,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

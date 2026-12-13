@@ -1,0 +1,28 @@
+{
+ "case": "dev-063",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "allergies is missing (null); it must be recorded as an empty list if you have no food allergies"
+   ],
+   "message": "I can't build a meal plan yet because the profile is missing the allergies field. Please add your food allergies (or enter none if you have no allergies) and resubmit. Your care team can also help you plan meals that suit your diabetes care.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 8642,
+  "output_tokens": 361,
+  "usd": 0.001045,
+  "llm_calls": 1,
+  "seconds": 3.34,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

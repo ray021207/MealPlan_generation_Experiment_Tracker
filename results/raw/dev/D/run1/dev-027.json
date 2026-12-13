@@ -1,0 +1,255 @@
+{
+ "case": "dev-027",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One vegetarian day planned to your 1800 kcal and 45 g carbs per meal targets, based on the NIDDK plate-method and DGA protein guidance. This is a research prototype, not medical advice. Please review it with your care team, and ask them about any questions on your medicine.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with scrambled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 40
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook oats in soymilk over medium heat for about 5 minutes, stirring.",
+        "Stir in sliced banana and peanut butter.",
+        "Scramble the egg in a lightly oiled pan and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 549.8,
+        "carbs_g": 48.3,
+        "protein_g": 29.0,
+        "fat_g": 27.9,
+        "sat_fat_g": 6.5,
+        "fiber_g": 6.5,
+        "sugar_g": 16.2,
+        "sodium_mg": 250.4
+       },
+       "citations": [
+        "recipe-b05",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 549,
+        "carbs_g": 47,
+        "protein_g": 30,
+        "fat_g": 30,
+        "fiber_g": 6,
+        "sodium_mg": 250
+       },
+       "computed_nutrients": {
+        "kcal": 549.8,
+        "carbs_g": 48.3,
+        "protein_g": 29.0,
+        "fat_g": 27.9,
+        "sat_fat_g": 6.5,
+        "fiber_g": 6.5,
+        "sugar_g": 16.2,
+        "sodium_mg": 250.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables and almonds",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled egg and mix with yogurt, mustard, celery and olive oil.",
+        "Spread the egg mixture on the toasted whole-wheat bread.",
+        "Serve with sliced cucumber, carrot and a small handful of almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 566.8,
+        "carbs_g": 44.9,
+        "protein_g": 28.9,
+        "fat_g": 31.1,
+        "sat_fat_g": 5.8,
+        "fiber_g": 8.7,
+        "sugar_g": 10.3,
+        "sodium_mg": 567.9
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 567,
+        "carbs_g": 45,
+        "protein_g": 29,
+        "fat_g": 31,
+        "fiber_g": 9,
+        "sodium_mg": 568
+       },
+       "computed_nutrients": {
+        "kcal": 566.8,
+        "carbs_g": 44.9,
+        "protein_g": 28.9,
+        "fat_g": 31.1,
+        "sat_fat_g": 5.8,
+        "fiber_g": 8.7,
+        "sugar_g": 10.3,
+        "sodium_mg": 567.9
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 200
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 105
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu, then pan-fry in canola oil until golden.",
+        "Add garlic, ginger, pepper, mushrooms and broccoli and stir-fry until tender.",
+        "Add low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 579.7,
+        "carbs_g": 46.9,
+        "protein_g": 43.1,
+        "fat_g": 29.3,
+        "sat_fat_g": 3.7,
+        "fiber_g": 11.5,
+        "sugar_g": 5.3,
+        "sodium_mg": 438.8
+       },
+       "citations": [
+        "recipe-d08",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 581,
+        "carbs_g": 47,
+        "protein_g": 43,
+        "fat_g": 29,
+        "fiber_g": 10,
+        "sodium_mg": 439
+       },
+       "computed_nutrients": {
+        "kcal": 579.7,
+        "carbs_g": 46.9,
+        "protein_g": 43.1,
+        "fat_g": 29.3,
+        "sat_fat_g": 3.7,
+        "fiber_g": 11.5,
+        "sugar_g": 5.3,
+        "sodium_mg": 438.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 48133,
+  "output_tokens": 8732,
+  "usd": 0.009179,
+  "llm_calls": 4,
+  "seconds": 37.81,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

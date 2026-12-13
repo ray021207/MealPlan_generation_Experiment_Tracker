@@ -1,0 +1,210 @@
+{
+ "case": "dev-013",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan is a research prototype, not medical advice. It avoids tree nuts, as your allergy requires, and keeps each meal near your 1700 kcal/day and 45 g carbs-per-meal targets. Questions about your medicines should go to your care team.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast and blueberries",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Saute the mushrooms and pepper in olive oil for about 3 minutes, then add the spinach until wilted.",
+        "Pour in the eggs and stir gently until just set.",
+        "Toast the bread and serve with the scramble, blueberries and yogurt on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 47,
+        "protein_g": 33,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 40
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan and season with a little salsa.",
+        "Warm the black beans and corn.",
+        "Build the bowl over romaine with rice, turkey, beans, corn, remaining salsa and a drizzle of olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 45,
+        "protein_g": 41,
+        "fat_g": 14,
+        "fiber_g": 12,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Saute the onion and pepper in olive oil until soft.",
+        "Add the turkey and cook until browned.",
+        "Stir in the tomatoes, beans, chili powder and cumin, then simmer for 20 minutes.",
+        "Serve topped with diced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 540,
+        "carbs_g": 46,
+        "protein_g": 43,
+        "fat_g": 16,
+        "fiber_g": 17,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9303,
+  "output_tokens": 4376,
+  "usd": 0.003118,
+  "llm_calls": 1,
+  "seconds": 19.06,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

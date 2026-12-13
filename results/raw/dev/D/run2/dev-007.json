@@ -1,0 +1,251 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day plan built to your calorie and carb targets, avoiding milk and dairy and following halal rules. Please check with your care team before changing your meals or medicines.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg, black beans and avocado",
+       "ingredients": [
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "egg_white_raw",
+         "grams": 100
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Warm the corn tortillas in a dry pan.",
+        "Scramble the whole eggs and egg whites in a pan until just set.",
+        "Warm the black beans.",
+        "Fill tortillas with eggs, beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 492.3,
+        "carbs_g": 46.0,
+        "protein_g": 33.4,
+        "fat_g": 20.3,
+        "sat_fat_g": 4.7,
+        "fiber_g": 13.1,
+        "sugar_g": 3.3,
+        "sodium_mg": 549.5
+       },
+       "citations": [
+        "recipe-b08",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 488,
+        "carbs_g": 46,
+        "protein_g": 34,
+        "fat_g": 21,
+        "fiber_g": 13,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 492.3,
+        "carbs_g": 46.0,
+        "protein_g": 33.4,
+        "fat_g": 20.3,
+        "sat_fat_g": 4.7,
+        "fiber_g": 13.1,
+        "sugar_g": 3.3,
+        "sodium_mg": 549.5
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or reheat the sweet potato and cut into cubes.",
+        "Flake the cooked salmon.",
+        "Toss spinach with olive oil, balsamic vinegar and sliced avocado.",
+        "Top with sweet potato and salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 568.9,
+        "carbs_g": 43.4,
+        "protein_g": 27.8,
+        "fat_g": 32.2,
+        "sat_fat_g": 5.2,
+        "fiber_g": 9.1,
+        "sugar_g": 13.6,
+        "sodium_mg": 170.0
+       },
+       "citations": [
+        "recipe-l11",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 569,
+        "carbs_g": 43,
+        "protein_g": 28,
+        "fat_g": 32,
+        "fiber_g": 9,
+        "sodium_mg": 170
+       },
+       "computed_nutrients": {
+        "kcal": 568.9,
+        "carbs_g": 43.4,
+        "protein_g": 27.8,
+        "fat_g": 32.2,
+        "sat_fat_g": 5.2,
+        "fiber_g": 9.1,
+        "sugar_g": 13.6,
+        "sodium_mg": 170.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Slice chicken, broccoli, pepper and mushrooms.",
+        "Heat canola oil, add garlic and ginger, then the chicken.",
+        "Add vegetables and stir-fry until tender-crisp.",
+        "Add low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 495.7,
+        "carbs_g": 46.4,
+        "protein_g": 46.4,
+        "fat_g": 14.3,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.6,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.0
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 496,
+        "carbs_g": 46,
+        "protein_g": 46,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 501
+       },
+       "computed_nutrients": {
+        "kcal": 495.7,
+        "carbs_g": 46.4,
+        "protein_g": 46.4,
+        "fat_g": 14.3,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.6,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 47298,
+  "output_tokens": 7320,
+  "usd": 0.00839,
+  "llm_calls": 4,
+  "seconds": 32.72,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

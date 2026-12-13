@@ -1,0 +1,152 @@
+{
+ "case": "dev-008",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day kosher meal plan built with the plate method, since no calorie or carbohydrate targets were given. Each meal has no pork, no shellfish, and no meat or poultry served with dairy. The nutrient figures are rough estimates. This is a research prototype, not medical advice, so please check portions and goals with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry walnut oats with Greek yogurt",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in water until soft, about 5 minutes.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add the blueberries and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 424,
+        "carbs_g": 52.5,
+        "protein_g": 25,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 56
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Roasted chicken quinoa bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken and arrange it over the quinoa.",
+        "Add the steamed broccoli and sliced red pepper.",
+        "Drizzle with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 526,
+        "carbs_g": 45,
+        "protein_g": 47.4,
+        "fat_g": 17.8,
+        "fiber_g": 7.6,
+        "sodium_mg": 130
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon salmon with brown rice and greens",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the salmon until it flakes easily.",
+        "Serve with the brown rice, green beans and a spinach salad.",
+        "Finish with lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 482,
+        "carbs_g": 44,
+        "protein_g": 37,
+        "fat_g": 17.7,
+        "fiber_g": 6.4,
+        "sodium_mg": 138
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3357,
+  "output_tokens": 2202,
+  "usd": 0.001437,
+  "llm_calls": 1,
+  "seconds": 8.88,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

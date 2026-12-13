@@ -1,0 +1,169 @@
+{
+ "case": "dev-038",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built on the plate method, since no calorie or carbohydrate targets were given, so no calorie or carb goals are stated. Peanut has been left out because of your allergy. This is a research prototype, not medical advice. Check any changes to your eating plan with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat yogurt bowl with chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or let them soak in the yogurt overnight.",
+        "Stir the oats into the yogurt and top with blueberries, chia seeds and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 363,
+        "carbs_g": 50,
+        "protein_g": 27,
+        "fat_g": 7,
+        "fiber_g": 9,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "Estimated from standard food composition values (e.g., USDA FoodData Central)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Slice the chicken and chop the pepper and cucumber.",
+        "Combine the quinoa, spinach, pepper and cucumber in a bowl.",
+        "Top with chicken, then dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 446,
+        "carbs_g": 33,
+        "protein_g": 44,
+        "fat_g": 15,
+        "fiber_g": 7,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimated from standard food composition values (e.g., USDA FoodData Central)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the salmon in a pan with a little olive oil and minced garlic until just cooked through.",
+        "Steam the broccoli until tender.",
+        "Serve the salmon with the brown rice and broccoli, finished with lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 469,
+        "carbs_g": 36,
+        "protein_g": 35,
+        "fat_g": 20,
+        "fiber_g": 6,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "Estimated from standard food composition values (e.g., USDA FoodData Central)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3399,
+  "output_tokens": 2741,
+  "usd": 0.00171,
+  "llm_calls": 1,
+  "seconds": 11.51,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

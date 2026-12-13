@@ -1,0 +1,180 @@
+{
+ "case": "dev-016",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goals are stated. This is a research prototype, not medical advice. Please talk with your care team about your eating goals and any questions about your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with berries, oats and chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook or soak the oats so they are soft, or mix them with the yogurt and let them sit overnight.",
+        "Spoon the yogurt into a bowl and stir in the oats.",
+        "Top with blueberries, chia seeds and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 363,
+        "carbs_g": 50,
+        "protein_g": 27,
+        "fat_g": 7,
+        "fiber_g": 10,
+        "sodium_mg": 70
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and chickpea salad with lemon dressing",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber, tomato and red pepper and place them in a bowl.",
+        "Slice the roasted chicken and add it with the chickpeas.",
+        "Whisk the olive oil, lemon juice and black pepper, pour over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 482,
+        "carbs_g": 37,
+        "protein_g": 46,
+        "fat_g": 17,
+        "fiber_g": 11,
+        "sodium_mg": 120
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with broccoli, zucchini and brown rice",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Season the cooked salmon with garlic, lemon juice and a small pinch of salt.",
+        "Steam or boil the broccoli and zucchini until tender.",
+        "Warm the brown rice and serve it with the salmon and vegetables, drizzled with the olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 519,
+        "carbs_g": 42,
+        "protein_g": 38,
+        "fat_g": 23,
+        "fiber_g": 8,
+        "sodium_mg": 350
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3373,
+  "output_tokens": 2613,
+  "usd": 0.001644,
+  "llm_calls": 1,
+  "seconds": 11.36,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

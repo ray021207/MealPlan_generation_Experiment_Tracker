@@ -1,0 +1,168 @@
+{
+ "case": "dev-006",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal, with no calorie or carb goals stated. Nutrient values are rough estimates. This is a research prototype and not medical advice. Please talk with your care team about your meal targets and any changes to your diet.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl with chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or stir them into the yogurt, following package directions.",
+        "Stir in the chia seeds and cinnamon.",
+        "Top with the blueberries."
+       ],
+       "stated_nutrients": {
+        "kcal": 321,
+        "carbs_g": 46,
+        "protein_g": 22,
+        "fat_g": 7,
+        "fiber_g": 9,
+        "sodium_mg": 65
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, quinoa and roasted vegetable bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 110
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the chicken and quinoa.",
+        "Steam or use the boiled broccoli.",
+        "Combine the spinach and sliced tomato in a bowl.",
+        "Add the chicken, quinoa and broccoli.",
+        "Dress with the olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 408,
+        "carbs_g": 34,
+        "protein_g": 39,
+        "fat_g": 12,
+        "fiber_g": 8,
+        "sodium_mg": 157
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the salmon and sweet potato until heated through.",
+        "Boil or steam the green beans.",
+        "Warm the canola oil in a pan and cook the minced garlic briefly.",
+        "Toss the green beans in the garlic oil and add lemon juice.",
+        "Serve with the salmon and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 444,
+        "carbs_g": 34,
+        "protein_g": 35,
+        "fat_g": 18,
+        "fiber_g": 7,
+        "sodium_mg": 156
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3391,
+  "output_tokens": 2489,
+  "usd": 0.001584,
+  "llm_calls": 1,
+  "seconds": 10.66,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

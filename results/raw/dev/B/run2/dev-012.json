@@ -1,0 +1,175 @@
+{
+ "case": "dev-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb targets were given, so this plan uses the plate method: half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal. No calorie or carb goal is stated. Meals are vegetarian and lean toward high protein as requested. This is a research prototype, not medical advice; discuss your meal plan with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt with raspberries and walnuts",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Spoon the Greek yogurt into a bowl.",
+        "Top with raspberries and walnuts.",
+        "Sprinkle with cinnamon and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 260,
+        "carbs_g": 20,
+        "protein_g": 24,
+        "fat_g": 11,
+        "fiber_g": 7,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "recipe-b03",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-02"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Mash the hardboiled eggs with Greek yogurt and mustard.",
+        "Stir in the chopped celery.",
+        "Spread the egg salad on the whole-wheat bread.",
+        "Serve with cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 392,
+        "carbs_g": 42,
+        "protein_g": 26,
+        "fat_g": 14,
+        "fiber_g": 7,
+        "sodium_mg": 550
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-02",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and set aside.",
+        "Slice the tempeh and pan-fry or bake it in the olive oil until lightly browned.",
+        "Add zucchini and red bell pepper and cook until tender.",
+        "Serve the tempeh and vegetables over the quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 30,
+        "fiber_g": 7,
+        "sodium_mg": 30
+       },
+       "citations": [
+        "recipe-d15",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-05",
+        "dga-13"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8617,
+  "output_tokens": 2268,
+  "usd": 0.001996,
+  "llm_calls": 1,
+  "seconds": 9.72,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

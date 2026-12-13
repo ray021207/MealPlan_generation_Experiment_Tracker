@@ -1,0 +1,165 @@
+{
+ "case": "dev-025",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were provided, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goals are stated. The plan is kosher: no pork or shellfish, and no meat or poultry served with dairy. Nutrient values are rough estimates. This is a research prototype, not medical advice. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and tomato egg scramble with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pan over medium heat.",
+        "Add the spinach and tomato and cook until the spinach wilts.",
+        "Beat the eggs, pour them into the pan, and stir gently until just set.",
+        "Toast the whole wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 311,
+        "carbs_g": 23,
+        "protein_g": 18,
+        "fat_g": 16,
+        "fiber_g": 5,
+        "sodium_mg": 380
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken with brown rice, broccoli and carrots",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 110
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the roasted chicken breast and warm it gently.",
+        "Steam or boil the broccoli until tender.",
+        "Cook or warm the brown rice.",
+        "Toss the chicken, broccoli and rice with olive oil and lemon juice.",
+        "Serve with the raw carrot sticks on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 436,
+        "carbs_g": 46,
+        "protein_g": 42,
+        "fat_g": 11,
+        "fiber_g": 8,
+        "sodium_mg": 177
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with quinoa and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 150
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the salmon in a pan with the olive oil and minced garlic until flaky.",
+        "Boil the green beans until tender.",
+        "Warm the quinoa.",
+        "Slice the red bell pepper and add it raw to the plate.",
+        "Serve the salmon with the quinoa, green beans and pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 507,
+        "carbs_g": 42,
+        "protein_g": 39,
+        "fat_g": 22,
+        "fiber_g": 8,
+        "sodium_mg": 77
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3374,
+  "output_tokens": 2790,
+  "usd": 0.001732,
+  "llm_calls": 1,
+  "seconds": 11.54,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

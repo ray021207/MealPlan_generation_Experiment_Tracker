@@ -1,0 +1,167 @@
+{
+ "case": "dev-004",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your 2200 kcal/day and 60 g carbs per meal targets. Nutrient values are rough estimates from standard food composition data, so weigh portions where you can. This plan is not medical advice. Please talk to your care team about medicines and about how this plan fits your overall care.",
+   "targets_used": {
+    "calories_per_day": 2200,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat, yogurt and walnut bowl with boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 60
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "walnuts",
+         "grams": 25
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats in the milk over low heat for about 5 minutes until creamy.",
+        "Spoon the oats into a bowl and top with the yogurt and chopped walnuts.",
+        "Serve with the sliced hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 739,
+        "carbs_g": 60,
+        "protein_g": 49,
+        "fat_g": 34,
+        "fiber_g": 8,
+        "sodium_mg": 280
+       },
+       "citations": [
+        "Estimated from standard food composition values (USDA FoodData Central)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, brown rice and black bean bowl with broccoli and avocado",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the brown rice and black beans together.",
+        "Slice the chicken and arrange it over the rice and beans with the steamed broccoli.",
+        "Add sliced avocado and drizzle with the olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 701,
+        "carbs_g": 62.5,
+        "protein_g": 62,
+        "fat_g": 23,
+        "fiber_g": 16,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "Estimated from standard food composition values (USDA FoodData Central)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato, green beans and almond-tomato salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 180
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 200
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the salmon until it flakes easily.",
+        "Bake the sweet potato until soft and serve alongside.",
+        "Steam the green beans and toss with the olive oil.",
+        "Chop the tomato and sprinkle with chopped almonds to serve with the salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 782,
+        "carbs_g": 57,
+        "protein_g": 50,
+        "fat_g": 41,
+        "fiber_g": 12.5,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "Estimated from standard food composition values (USDA FoodData Central)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3387,
+  "output_tokens": 4713,
+  "usd": 0.002695,
+  "llm_calls": 1,
+  "seconds": 19.69,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

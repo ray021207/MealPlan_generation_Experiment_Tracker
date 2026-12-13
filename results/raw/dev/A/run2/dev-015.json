@@ -1,0 +1,191 @@
+{
+ "case": "dev-015",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan uses the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal, with no calorie or carb goal stated. All meals are vegan. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please talk with your care team about your meal goals and medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Cumin tofu scramble with spinach, pepper and whole wheat toast",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a bowl.",
+        "Heat the olive oil in a pan and cook the diced pepper for 3 minutes.",
+        "Add the tofu, cumin and salt and cook for 5 minutes, stirring.",
+        "Stir in the spinach until wilted.",
+        "Toast the bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 356,
+        "carbs_g": 29,
+        "protein_g": 28,
+        "fat_g": 17,
+        "fiber_g": 5,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "Estimates based on USDA FoodData Central values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa bowl with cucumber, tomato and lemon",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cilantro_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Spoon the lentils and quinoa into a bowl.",
+        "Dice the cucumber and tomato and add them on top.",
+        "Whisk the lemon juice and olive oil and pour over the bowl.",
+        "Finish with chopped cilantro."
+       ],
+       "stated_nutrients": {
+        "kcal": 418,
+        "carbs_g": 62,
+        "protein_g": 20,
+        "fat_g": 11,
+        "fiber_g": 15,
+        "sodium_mg": 20
+       },
+       "citations": [
+        "Estimates based on USDA FoodData Central values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chickpea and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 15
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cook the brown rice according to package directions.",
+        "Heat the canola oil and cook the garlic and ginger for 1 minute.",
+        "Add the pepper and broccoli and stir-fry for 4 minutes.",
+        "Add the chickpeas and low-sodium soy sauce and cook for 3 minutes.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 562,
+        "carbs_g": 91,
+        "protein_g": 22,
+        "fat_g": 14,
+        "fiber_g": 19,
+        "sodium_mg": 950
+       },
+       "citations": [
+        "Estimates based on USDA FoodData Central values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3357,
+  "output_tokens": 2777,
+  "usd": 0.001724,
+  "llm_calls": 1,
+  "seconds": 10.74,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

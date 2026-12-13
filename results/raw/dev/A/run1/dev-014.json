@@ -1,0 +1,180 @@
+{
+ "case": "dev-014",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and states no calorie or carb goal. Salt is left out in line with your low-sodium preference. This is a research prototype, not medical advice; please check the plan with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat Greek yogurt bowl",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water in a pan or microwave until soft, then let them cool slightly.",
+        "Spoon the yogurt into a bowl and top with the oats.",
+        "Add the blueberries and walnuts, then dust with cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 412,
+        "carbs_g": 47,
+        "protein_g": 28,
+        "fat_g": 14,
+        "fiber_g": 7,
+        "sodium_mg": 90
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Slice the chicken into strips.",
+        "Chop the pepper and cucumber and place them with the spinach in a bowl.",
+        "Add the warm quinoa and chicken on top.",
+        "Whisk the olive oil, lemon juice and black pepper, pour over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 493,
+        "carbs_g": 42,
+        "protein_g": 46,
+        "fat_g": 16,
+        "fiber_g": 6,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut it into pieces.",
+        "Steam or boil the broccoli until tender.",
+        "Warm the olive oil in a pan, add the minced garlic briefly, then add the salmon and cook until it flakes.",
+        "Serve the salmon with the sweet potato and broccoli, finished with lemon juice and black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 494,
+        "carbs_g": 40,
+        "protein_g": 35,
+        "fat_g": 22,
+        "fiber_g": 8,
+        "sodium_mg": 190
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3409,
+  "output_tokens": 2897,
+  "usd": 0.001789,
+  "llm_calls": 1,
+  "seconds": 12.0,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

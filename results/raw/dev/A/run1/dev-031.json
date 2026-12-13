@@ -1,0 +1,194 @@
+{
+ "case": "dev-031",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate at each meal. It excludes eggs and dairy milk products because of your listed allergies, and it is vegetarian. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please check meal choices and any medicine questions with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with spinach, mushrooms and whole wheat toast",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "paprika",
+         "grams": 1
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.5
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a bowl and season with paprika, black pepper and a pinch of salt.",
+        "Warm the olive oil in a pan over medium heat and cook the sliced mushrooms for 3 minutes.",
+        "Add the spinach and tofu and cook for 3 to 4 minutes until the spinach wilts and the tofu is hot.",
+        "Toast the bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 263,
+        "carbs_g": 25,
+        "protein_g": 18,
+        "fat_g": 12.5,
+        "fiber_g": 6.3,
+        "sodium_mg": 276
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa bowl with crisp salad",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Spoon the lentils and quinoa into a bowl.",
+        "Chop the romaine, cucumber and carrots and arrange over the grains.",
+        "Whisk the olive oil, lemon juice and black pepper and drizzle over the top."
+       ],
+       "stated_nutrients": {
+        "kcal": 421,
+        "carbs_g": 62,
+        "protein_g": 16.7,
+        "fat_g": 13.3,
+        "fiber_g": 16,
+        "sodium_mg": 54
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Chickpea and broccoli brown rice skillet",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Heat the olive oil in a pan and cook the chopped onion and garlic for 2 minutes.",
+        "Add the sliced red pepper and cook for 3 minutes.",
+        "Stir in the chickpeas, cumin and salt and cook for 3 minutes.",
+        "Add the broccoli and warm through, then serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 417,
+        "carbs_g": 72,
+        "protein_g": 15.5,
+        "fat_g": 9.3,
+        "fiber_g": 15.5,
+        "sodium_mg": 49
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3373,
+  "output_tokens": 3303,
+  "usd": 0.001989,
+  "llm_calls": 1,
+  "seconds": 12.68,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

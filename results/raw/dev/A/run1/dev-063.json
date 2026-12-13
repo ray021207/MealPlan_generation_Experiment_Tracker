@@ -1,0 +1,28 @@
+{
+ "case": "dev-063",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Required field 'allergies' is null (unknown). Please provide allergies, using an empty list if you have none."
+   ],
+   "message": "I can't make a meal plan yet because your allergy information is missing. Please update your profile with your allergies (use an empty list if you have none) and request the plan again. This is a research prototype and not medical advice. For questions about your medicines or diabetes care, please talk with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3367,
+  "output_tokens": 314,
+  "usd": 0.000494,
+  "llm_calls": 1,
+  "seconds": 1.96,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

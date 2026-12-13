@@ -1,0 +1,267 @@
+{
+ "case": "dev-010",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built around your 2100 kcal/day and 55 g carbs per meal targets. It contains no egg, in line with your allergy. Recipes were adjusted by grams, so the nutrient values are estimates. This is a research prototype, not medical advice. Please discuss your meal plan and medicines with your care team.",
+   "targets_used": {
+    "calories_per_day": 2100,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt oat bowl with walnuts, raspberries and peanut butter",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "walnuts",
+         "grams": 30
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook or soak the oats in a little water until soft.",
+        "Stir in the Greek yogurt and cinnamon.",
+        "Top with raspberries, walnuts and peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 678.3,
+        "carbs_g": 57.7,
+        "protein_g": 37.4,
+        "fat_g": 36.6,
+        "sat_fat_g": 5.2,
+        "fiber_g": 13.5,
+        "sugar_g": 13.9,
+        "sodium_mg": 80.4
+       },
+       "citations": [
+        "recipe-b03",
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 678,
+        "carbs_g": 57,
+        "protein_g": 35,
+        "fat_g": 34,
+        "fiber_g": 11,
+        "sodium_mg": 60
+       },
+       "computed_nutrients": {
+        "kcal": 678.3,
+        "carbs_g": 57.7,
+        "protein_g": 37.4,
+        "fat_g": 36.6,
+        "sat_fat_g": 5.2,
+        "fiber_g": 13.5,
+        "sugar_g": 13.9,
+        "sodium_mg": 80.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 150
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in the olive oil and season with cumin.",
+        "Warm the beans, rice and corn.",
+        "Build the bowl over shredded romaine with salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 693.9,
+        "carbs_g": 59.3,
+        "protein_g": 55.0,
+        "fat_g": 28.2,
+        "sat_fat_g": 6.0,
+        "fiber_g": 15.2,
+        "sugar_g": 4.1,
+        "sodium_mg": 412.1
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 669,
+        "carbs_g": 57,
+        "protein_g": 52,
+        "fat_g": 22,
+        "fiber_g": 14,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 693.9,
+        "carbs_g": 59.3,
+        "protein_g": 55.0,
+        "fat_g": 28.2,
+        "sat_fat_g": 6.0,
+        "fiber_g": 15.2,
+        "sugar_g": 4.1,
+        "sodium_mg": 412.1
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with quinoa and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 130
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 140
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 the onion and pepper in the olive oil.",
+        "Add the turkey and cook through.",
+        "Add the beans, tomatoes, chili powder and cumin, and simmer 20 minutes.",
+        "Serve over quinoa topped with cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 698.3,
+        "carbs_g": 58.7,
+        "protein_g": 57.4,
+        "fat_g": 28.1,
+        "sat_fat_g": 8.3,
+        "fiber_g": 16.5,
+        "sugar_g": 9.7,
+        "sodium_mg": 344.1
+       },
+       "citations": [
+        "recipe-d03",
+        "recipe-d14",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 686,
+        "carbs_g": 56,
+        "protein_g": 45,
+        "fat_g": 35,
+        "fiber_g": 14,
+        "sodium_mg": 550
+       },
+       "computed_nutrients": {
+        "kcal": 698.3,
+        "carbs_g": 58.7,
+        "protein_g": 57.4,
+        "fat_g": 28.1,
+        "sat_fat_g": 8.3,
+        "fiber_g": 16.5,
+        "sugar_g": 9.7,
+        "sodium_mg": 344.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 31903,
+  "output_tokens": 8488,
+  "usd": 0.007434,
+  "llm_calls": 3,
+  "seconds": 36.39,
+  "retries": 2,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

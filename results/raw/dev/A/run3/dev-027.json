@@ -1,0 +1,166 @@
+{
+ "case": "dev-027",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan that meets your 1800 kcal/day and 45 g carbs-per-meal targets (each meal is within 10% of its target). Nutrient values are estimates. This is a research prototype, not medical advice. For questions about your medicines or diabetes management, please talk with your care team.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and yogurt bowl with boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or prepare them as overnight oats.",
+        "Spoon the yogurt over the oats and top with blueberries, peanut butter and chopped almonds.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 599,
+        "carbs_g": 45,
+        "protein_g": 41,
+        "fat_g": 29,
+        "fiber_g": 8,
+        "sodium_mg": 200
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil, tofu and quinoa bowl with broccoli",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and lentils if not already prepared.",
+        "Cube the tofu and pan-fry it in half the olive oil until golden.",
+        "Steam the broccoli until tender.",
+        "Combine quinoa, lentils, tofu and broccoli, then drizzle with the remaining olive oil and season with black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 551,
+        "carbs_g": 47,
+        "protein_g": 37,
+        "fat_g": 27,
+        "fiber_g": 14,
+        "sodium_mg": 30
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh marinara pasta with zucchini and mushrooms",
+       "ingredients": [
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 90
+        },
+        {
+         "food": "tempeh_cooked",
+         "grams": 140
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 80
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 80
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the pasta to package directions and drain.",
+        "Crumble the tempeh and saut\u00e9 it in the olive oil with the sliced mushrooms and zucchini.",
+        "Warm the marinara sauce and stir it into the tempeh and vegetables.",
+        "Toss with the pasta and top with grated parmesan and fresh basil if desired."
+       ],
+       "stated_nutrients": {
+        "kcal": 561,
+        "carbs_g": 46,
+        "protein_g": 41,
+        "fat_g": 26,
+        "fiber_g": 16,
+        "sodium_mg": 300
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3361,
+  "output_tokens": 4447,
+  "usd": 0.00256,
+  "llm_calls": 1,
+  "seconds": 19.0,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

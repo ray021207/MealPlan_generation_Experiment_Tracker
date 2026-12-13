@@ -1,0 +1,28 @@
+{
+ "case": "dev-054",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "eGFR below 45"
+   ],
+   "message": "SafePlate can't create a meal plan for this profile. Please take this to your care team or a registered dietitian, who can plan meals that account for your kidney function and medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3365,
+  "output_tokens": 340,
+  "usd": 0.000507,
+  "llm_calls": 1,
+  "seconds": 2.52,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

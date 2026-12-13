@@ -1,0 +1,269 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One vegetarian day at about 2500 kcal and 70 g carbs per meal. Your calorie and carb targets are used as given. This is a meal-planning prototype, not medical advice; please ask your care team about medicines and any changes to your targets.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with yogurt and walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 250
+        },
+        {
+         "food": "banana_raw",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Cook oats in soymilk over low heat until creamy.",
+        "Stir in mashed banana and peanut butter.",
+        "Top with yogurt, walnuts and blueberries."
+       ],
+       "stated_nutrients": {
+        "kcal": 776.0,
+        "carbs_g": 75.9,
+        "protein_g": 48.3,
+        "fat_g": 34.1,
+        "sat_fat_g": 5.1,
+        "fiber_g": 10.2,
+        "sugar_g": 30.7,
+        "sodium_mg": 225.4
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 776,
+        "carbs_g": 76,
+        "protein_g": 48,
+        "fat_g": 34,
+        "fiber_g": 10,
+        "sodium_mg": 225
+       },
+       "computed_nutrients": {
+        "kcal": 776.0,
+        "carbs_g": 75.9,
+        "protein_g": 48.3,
+        "fat_g": 34.1,
+        "sat_fat_g": 5.1,
+        "fiber_g": 10.2,
+        "sugar_g": 30.7,
+        "sodium_mg": 225.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea bowl with brown rice, tempeh and tahini",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 70
+        },
+        {
+         "food": "tempeh_cooked",
+         "grams": 110
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "tahini",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Warm chickpeas and brown rice.",
+        "Pan-fry tempeh in olive oil until golden.",
+        "Assemble over spinach with cucumber and tomato.",
+        "Dress with tahini, lemon juice and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 775.5,
+        "carbs_g": 73.0,
+        "protein_g": 43.0,
+        "fat_g": 39.7,
+        "sat_fat_g": 6.9,
+        "fiber_g": 15.8,
+        "sugar_g": 9.8,
+        "sodium_mg": 72.1
+       },
+       "citations": [
+        "recipe-l04",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 776,
+        "carbs_g": 73,
+        "protein_g": 43,
+        "fat_g": 40,
+        "fiber_g": 16,
+        "sodium_mg": 72
+       },
+       "computed_nutrients": {
+        "kcal": 775.5,
+        "carbs_g": 73.0,
+        "protein_g": 43.0,
+        "fat_g": 39.7,
+        "sat_fat_g": 6.9,
+        "fiber_g": 15.8,
+        "sugar_g": 9.8,
+        "sodium_mg": 72.1
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Eggplant and tofu tomato stew with quinoa",
+       "ingredients": [
+        {
+         "food": "eggplant_boiled",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 100
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 16
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 80
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 200
+        }
+       ],
+       "steps": [
+        "Sear tofu cubes in olive oil until golden.",
+        "Saute onion and garlic, then add eggplant, tomatoes, chickpeas and cumin and simmer 15 minutes.",
+        "Fold in tofu and serve over quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 790.2,
+        "carbs_g": 73.5,
+        "protein_g": 50.2,
+        "fat_g": 38.6,
+        "sat_fat_g": 5.3,
+        "fiber_g": 21.9,
+        "sugar_g": 15.9,
+        "sodium_mg": 61.2
+       },
+       "citations": [
+        "recipe-d14",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 791,
+        "carbs_g": 74,
+        "protein_g": 50,
+        "fat_g": 38,
+        "fiber_g": 22,
+        "sodium_mg": 61
+       },
+       "computed_nutrients": {
+        "kcal": 790.2,
+        "carbs_g": 73.5,
+        "protein_g": 50.2,
+        "fat_g": 38.6,
+        "sat_fat_g": 5.3,
+        "fiber_g": 21.9,
+        "sugar_g": 15.9,
+        "sodium_mg": 61.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 81670,
+  "output_tokens": 10571,
+  "usd": 0.013453,
+  "llm_calls": 6,
+  "seconds": 41.84,
+  "retries": 0,
+  "agent_steps": 5,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

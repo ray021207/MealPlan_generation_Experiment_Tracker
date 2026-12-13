@@ -1,0 +1,253 @@
+{
+ "case": "dev-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of pescatarian, shellfish-free meals built on the plate method, since no calorie or carb target was given. No shellfish is used. Please check with your care team before changing your meal plan or medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Warm the olive oil in a pan and cook the mushrooms and pepper for about 3 minutes.",
+        "Add the spinach and cook until wilted.",
+        "Pour in the eggs and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 17,
+        "fiber_g": 4,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Soften the onion, carrot and celery in olive oil.",
+        "Add the lentils, tomatoes, cumin and water, and simmer until the vegetables are tender.",
+        "Stir in the spinach until wilted and season with salt."
+       ],
+       "stated_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 310.3
+       },
+       "citations": [
+        "recipe-l02",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 9,
+        "fiber_g": 20,
+        "sodium_mg": 250
+       },
+       "computed_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 310.3
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Brush the salmon with olive oil and lemon juice and bake until cooked through.",
+        "Serve with warm brown rice and steamed broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 506.0,
+        "carbs_g": 44.7,
+        "protein_g": 33.7,
+        "fat_g": 21.7,
+        "sat_fat_g": 4.0,
+        "fiber_g": 7.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 140.1
+       },
+       "citations": [
+        "recipe-d01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 506,
+        "carbs_g": 45,
+        "protein_g": 34,
+        "fat_g": 21,
+        "fiber_g": 7,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 506.0,
+        "carbs_g": 44.7,
+        "protein_g": 33.7,
+        "fat_g": 21.7,
+        "sat_fat_g": 4.0,
+        "fiber_g": 7.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 140.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 29084,
+  "output_tokens": 3732,
+  "usd": 0.004774,
+  "llm_calls": 3,
+  "seconds": 16.01,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

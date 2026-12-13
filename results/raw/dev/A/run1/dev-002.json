@@ -1,0 +1,151 @@
+{
+ "case": "dev-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day plan with about 2000 kcal per day and about 60 g carbohydrate per meal, as set in your profile. The nutrient values are rough estimates, and this is a research prototype, not medical advice. Please review the plan with your care team, especially before changing your eating pattern.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and yogurt bowl with almonds and egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 65
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "almonds",
+         "grams": 30
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or prepare them as you usually do.",
+        "Spoon the yogurt into a bowl and stir in the cooked oats.",
+        "Top with chopped almonds.",
+        "Serve the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 623,
+        "carbs_g": 56,
+        "protein_g": 41,
+        "fat_g": 26,
+        "fiber_g": 10,
+        "sodium_mg": 90
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, brown rice and black bean bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 180
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the cooked brown rice and black beans.",
+        "Slice the roasted chicken and steam or heat the broccoli.",
+        "Arrange the rice, beans, chicken and broccoli in a bowl.",
+        "Drizzle with the olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 602,
+        "carbs_g": 63,
+        "protein_g": 57,
+        "fat_g": 18,
+        "fiber_g": 11,
+        "sodium_mg": 120
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Salmon with quinoa, sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Warm the salmon, quinoa and sweet potato.",
+        "Steam or heat the green beans until tender.",
+        "Plate the salmon with the quinoa, sweet potato and green beans.",
+        "Drizzle with the olive oil before serving."
+       ],
+       "stated_nutrients": {
+        "kcal": 645,
+        "carbs_g": 58,
+        "protein_g": 36,
+        "fat_g": 28,
+        "fiber_g": 9,
+        "sodium_mg": 130
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3378,
+  "output_tokens": 3663,
+  "usd": 0.002169,
+  "llm_calls": 1,
+  "seconds": 16.45,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

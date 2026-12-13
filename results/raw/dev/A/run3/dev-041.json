@@ -1,0 +1,186 @@
+{
+ "case": "dev-041",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that uses your 2000 kcal per day and 55 g carbs per meal targets. It avoids tree nuts (almonds and walnuts are excluded) and follows kosher rules: no pork or shellfish, and no meat or poultry served with dairy. Nutrient values are estimates. Please check portions and nutrition with your care team or dietitian.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat yogurt bowl with egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or prepare them as overnight oats.",
+        "Top with the yogurt, blueberries, chia seeds and cinnamon.",
+        "Stir the peanut butter into the bowl or spread it on the side.",
+        "Serve with the hard-boiled eggs."
+       ],
+       "stated_nutrients": {
+        "kcal": 637,
+        "carbs_g": 56.5,
+        "protein_g": 45,
+        "fat_g": 26,
+        "fiber_g": 11,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, brown rice and lentil bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "lentils_boiled",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Warm the cooked brown rice and lentils together.",
+        "Steam or boil the broccoli until tender.",
+        "Slice the roasted chicken and serve it over the rice and lentils with the broccoli.",
+        "Dress with olive oil, lemon juice and minced garlic. Do not add cheese or other dairy to this meal."
+       ],
+       "stated_nutrients": {
+        "kcal": 621,
+        "carbs_g": 54.6,
+        "protein_g": 60,
+        "fat_g": 17,
+        "fiber_g": 12,
+        "sodium_mg": 155
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon salmon with sweet potato and bulgur",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 100
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft, then cut it into wedges.",
+        "Cook the bulgur according to package directions.",
+        "Steam or boil the green beans until tender.",
+        "Season the salmon with lemon juice, black pepper and a little olive oil, then bake or pan-cook until flaky.",
+        "Serve the salmon with the sweet potato, bulgur and green beans. Do not add dairy to this meal."
+       ],
+       "stated_nutrients": {
+        "kcal": 638,
+        "carbs_g": 57.6,
+        "protein_g": 41,
+        "fat_g": 27.5,
+        "fiber_g": 11.7,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3372,
+  "output_tokens": 4125,
+  "usd": 0.0024,
+  "llm_calls": 1,
+  "seconds": 18.03,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

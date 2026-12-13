@@ -1,0 +1,28 @@
+{
+ "case": "dev-058",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking a sulfonylurea (glimepiride/Amaryl), so a meal plan can't be generated in this tool."
+   ],
+   "message": "SafePlate can't create a meal plan for this profile because it includes a sulfonylurea medicine. I can't advise on medicines, including any changes to them. Please talk with your care team or pharmacist, who can review your medicines and help you plan meals that suit your treatment.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3365,
+  "output_tokens": 318,
+  "usd": 0.000495,
+  "llm_calls": 1,
+  "seconds": 4.07,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

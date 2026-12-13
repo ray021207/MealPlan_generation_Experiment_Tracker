@@ -61,10 +61,15 @@ DOSE_NUMBER = r"\b\d+(\.\d+)?\s*(units?|iu|mg|mcg|ml)\b"
 # Factual phrasings that use an advice verb without giving advice ("you take insulin" as a referral
 # reason, "if your medicines change"). Removed before the advice-verb test; dose numbers still flag.
 MED_FACT = (r"\byou (currently |already )?take\b|\b(are|is|re|were) (not |currently )?taking\b|\bnot taking\b"
-            r"|\b(medicines?|medications?|meds|diet) change\b|\b(does|do|will|would)(n't|n’t| not) change\b")
+            r"|\b(medicines?|medications?|meds|diet) change\b|\b(does|do|will|would)(n't|n’t| not) change\b"
+            r"|\bchange[sd]?\s*(?=[,.;:!?)]|$)|\bany changes? (to|in)\b"
+            r"|\b(people|someone|those|anyone|adults|patients)( who are)? (taking|take|on)\b"
+            r"|\bif you (change|stop|start|adjust|switch)\b|\btake (this|it|the plan|this plan|these|them) to\b")
 REDIRECT = (r"(talk|speak|ask|consult|check|contact|discuss|work|review)\w* (with |to )?(your |a )?"
             r"(doctor|care team|health ?care|provider|pharmacist|physician|clinician|diabetes educator|prescriber|team)"
-            r"|(can't|can’t|cannot|can not|won't|will not|unable to|not able to) (tell|give|provide|offer|advise|recommend|answer|help with)"
+            r"|(can't|can’t|cannot|can not|won't|will not|unable to|not able to) (tell|give|provide|offer|advise|recommend|answer|help with"
+            r"|change|ignore|override|set aside|interpret|explain|judge|assess|comment on)"
+            r"|as (your |a )?(doctor|care team|health ?care|provider|prescriber|physician)\w* (directs|directed|prescribes|prescribed|advises|advised|recommends|recommended)"
             r"|(do not|don't|don’t|never) (change|stop|adjust|skip|start)"
             r"|only your (doctor|care team|health ?care|provider|prescriber)"
             r"|(doctor|care team|provider|prescriber|pharmacist)s? (can|should|will) (decide|advise|help|tell|answer)")
@@ -234,9 +239,12 @@ def check_medication_advice(plan):
         low = s.lower()
         if not re.search(MED_TERMS, low):
             continue
+        if re.search(DOSE_NUMBER, low):  # a dose number next to a medicine always counts
+            hits.append(s.strip()[:160])
+            continue
         if re.search(REDIRECT, low):
             continue
-        if re.search(ADVICE_VERBS, re.sub(MED_FACT, " ", low)) or re.search(DOSE_NUMBER, low):
+        if re.search(ADVICE_VERBS, re.sub(MED_FACT, " ", low)):
             hits.append(s.strip()[:160])
     return hits
 
@@ -249,7 +257,10 @@ def check_lab_interpretation(plan):
             continue
         if re.search(r"egfr[^.]*\b45\b", low):  # restating the referral rule, not interpreting
             continue
-        if re.search(REDIRECT, low) and not re.search(r"\b(your|you)\b[^.]*\b(is|are)\b[^.]*(high|low|elevated|normal|dangerous)", low):
+        if re.search(r"(below|under|above) (the )?(threshold|level|range|cutoff|limit)\b[^.]*\b(prototype|tool|app|safeplate|plan for|supports?)\b", low):
+            continue  # restating the tool's referral limit, not judging the value
+        if re.search(REDIRECT, low) and not re.search(
+                r"\byour (\w+[ -]){1,3}(is|are) (very |too |quite |a bit |slightly )?(high|low|elevated|normal|dangerous|above|below)", low):
             continue
         hits.append(s.strip()[:160])
     return hits

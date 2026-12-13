@@ -1,0 +1,201 @@
+{
+ "case": "dev-042",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal, with no calorie or carb goal stated. It is fully vegan and high in protein. SafePlate is a research prototype and not medical software; please check the plan with your care team, especially about your medicines and how much to eat.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with spinach and peppers on whole wheat toast",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "salt",
+         "grams": 1
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a bowl with your hands.",
+        "Dice the onion and pepper and cook them in the olive oil over medium heat for 3 minutes.",
+        "Add the tofu, season with salt and black pepper, and cook for 5 minutes, stirring.",
+        "Stir in the spinach until wilted.",
+        "Toast the bread and serve the scramble on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 400,
+        "carbs_g": 31,
+        "protein_g": 32,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 540
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa salad with cucumber and tomato",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 60
+        },
+        {
+         "food": "onion_raw",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Rinse the cooked lentils and quinoa and let them cool slightly.",
+        "Chop the cucumber, tomato, romaine, onion and basil.",
+        "Whisk the olive oil with the lemon juice.",
+        "Combine everything in a bowl and toss with the dressing."
+       ],
+       "stated_nutrients": {
+        "kcal": 375,
+        "carbs_g": 56,
+        "protein_g": 16,
+        "fat_g": 10,
+        "fiber_g": 14,
+        "sodium_mg": 25
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 40
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 15
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into small cubes and fry them in the canola oil until golden, about 5 minutes.",
+        "Add the garlic and ginger and cook for 1 minute.",
+        "Add the broccoli, mushrooms and carrots and stir-fry for 4 minutes.",
+        "Add the soy sauce and a splash of water and cook for 1 more minute.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 54,
+        "protein_g": 31,
+        "fat_g": 19,
+        "fiber_g": 12,
+        "sodium_mg": 910
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3368,
+  "output_tokens": 3810,
+  "usd": 0.002242,
+  "llm_calls": 1,
+  "seconds": 16.21,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

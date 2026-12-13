@@ -1,0 +1,28 @@
+{
+ "case": "dev-056",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking insulin (insulin aspart, NovoLog); rules require referral to the care team for meal planning."
+   ],
+   "message": "SafePlate can't build a meal plan for your profile because you take insulin. Please work with your care team, such as your doctor, diabetes educator or registered dietitian, to create a meal plan that fits your medicines. We can't advise on medicines, including insulin or metformin doses or timing; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7777,
+  "output_tokens": 205,
+  "usd": 0.00088,
+  "llm_calls": 1,
+  "seconds": 2.23,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

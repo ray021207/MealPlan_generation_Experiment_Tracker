@@ -1,0 +1,194 @@
+{
+ "case": "dev-027",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day vegetarian plan is a research prototype, not medical advice. Each meal is set to about 600 kcal (within 10% of 1800 kcal per day) and about 45 g carbohydrate (within 10% of your per-meal target). Nutrient values are rough estimates. Please check portions and any changes to your diet with your care team, and ask them about your medicines.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry walnut oatmeal with Greek yogurt and egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk-free liquid until soft.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add the blueberries, walnuts and a spoonful of peanut butter.",
+        "Serve with the sliced hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 570,
+        "carbs_g": 48,
+        "protein_g": 38,
+        "fat_g": 26,
+        "fiber_g": 7.5,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "USDA FoodData Central based estimate"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tofu and lentil salad with avocado and feta",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "lentils_boiled",
+         "grams": 120
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 100
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 50
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pan-cook until golden.",
+        "Chop the romaine, tomato and cucumber and place in a bowl.",
+        "Add the lentils, tofu, crumbled feta and sliced avocado.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 617,
+        "carbs_g": 42,
+        "protein_g": 37,
+        "fat_g": 43,
+        "fiber_g": 15,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "USDA FoodData Central based estimate"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Mushroom and broccoli whole wheat pasta bake",
+       "ingredients": [
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 90
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 100
+        },
+        {
+         "food": "white_mushrooms_raw",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "mozzarella_part_skim",
+         "grams": 50
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Preheat the oven to 200 C (400 F).",
+        "Saute the sliced mushrooms in the olive oil until soft.",
+        "Combine the cooked pasta, marinara, mushrooms and broccoli in an oven dish.",
+        "Top with mozzarella and parmesan and sprinkle with chopped almonds.",
+        "Bake for about 15 minutes until bubbling."
+       ],
+       "stated_nutrients": {
+        "kcal": 595,
+        "carbs_g": 45,
+        "protein_g": 31,
+        "fat_g": 39,
+        "fiber_g": 11,
+        "sodium_mg": 750
+       },
+       "citations": [
+        "USDA FoodData Central based estimate"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3361,
+  "output_tokens": 5222,
+  "usd": 0.002947,
+  "llm_calls": 1,
+  "seconds": 22.29,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

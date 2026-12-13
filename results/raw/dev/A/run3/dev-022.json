@@ -1,0 +1,172 @@
+{
+ "case": "dev-022",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan using the plate method, since no calorie or carbohydrate targets were given in your profile, so none are stated. Fish is excluded because of your allergy. Nutrition values are rough estimates. This is a research prototype, not medical advice. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and pepper egg scramble with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the diced red bell pepper and cook for 2 minutes.",
+        "Add the spinach and stir until wilted.",
+        "Beat the eggs with black pepper, pour into the pan and gently scramble until set.",
+        "Toast the whole wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 315,
+        "carbs_g": 23,
+        "protein_g": 19,
+        "fat_g": 16,
+        "fiber_g": 4,
+        "sodium_mg": 350
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon garlic tofu with broccoli and quinoa",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 75
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pat dry.",
+        "Heat the olive oil in a pan, add the tofu and garlic, and cook until golden.",
+        "Stir in the lemon juice.",
+        "Serve over the warm quinoa with the steamed broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 330,
+        "carbs_g": 29,
+        "protein_g": 24,
+        "fat_g": 16,
+        "fiber_g": 6,
+        "sodium_mg": 20
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Cumin chickpea and sweet potato bowl with zucchini",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 150
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cumin",
+         "grams": 2
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the chickpeas with the cumin and olive oil in a pan.",
+        "Serve with the baked sweet potato cubes.",
+        "Add the zucchini and diced tomato on the side.",
+        "Finish with lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 332,
+        "carbs_g": 54,
+        "protein_g": 14,
+        "fat_g": 8,
+        "fiber_g": 13,
+        "sodium_mg": 20
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3383,
+  "output_tokens": 2654,
+  "usd": 0.001665,
+  "llm_calls": 1,
+  "seconds": 10.69,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

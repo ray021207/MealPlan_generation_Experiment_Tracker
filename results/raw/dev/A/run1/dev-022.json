@@ -1,0 +1,168 @@
+{
+ "case": "dev-022",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were provided, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate at each meal. No calorie or carb goal is set. The plan is vegetarian and contains no fish. The nutrient values are rough estimates for this research prototype, not medical advice. Please talk with your care team about your overall eating plan and any questions about your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt parfait with blueberries, walnuts and chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the blueberries, walnuts and chia seeds.",
+        "Stir lightly and eat."
+       ],
+       "stated_nutrients": {
+        "kcal": 288,
+        "carbs_g": 24,
+        "protein_g": 24,
+        "fat_g": 12,
+        "fiber_g": 5,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa salad with cucumber and pepper",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "lentils_boiled",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Combine the cooked quinoa and lentils in a bowl.",
+        "Chop the cucumber and pepper and add them.",
+        "Whisk the olive oil with the lemon juice, pour over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 415,
+        "carbs_g": 58,
+        "protein_g": 16,
+        "fat_g": 13,
+        "fiber_g": 12,
+        "sodium_mg": 20
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pat dry.",
+        "Heat the canola oil in a pan and cook the tofu until golden, then set aside.",
+        "Stir-fry the garlic, ginger and broccoli for 3 to 4 minutes.",
+        "Return the tofu, add the low-sodium soy sauce and toss.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 488,
+        "carbs_g": 47,
+        "protein_g": 33,
+        "fat_g": 23,
+        "fiber_g": 8,
+        "sodium_mg": 560
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3383,
+  "output_tokens": 2911,
+  "usd": 0.001794,
+  "llm_calls": 1,
+  "seconds": 11.34,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "case": "dev-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein, and a quarter high-fiber carbohydrate at each meal. Nutrient values are rough estimates. This is a research prototype, not medical advice. Ask your care team about your medicines and any goals for carbohydrates or calories.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with blueberries, oats and walnuts",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the blueberries, oats and chopped walnuts.",
+        "Serve cold."
+       ],
+       "stated_nutrients": {
+        "kcal": 414,
+        "carbs_g": 48,
+        "protein_g": 28,
+        "fat_g": 13,
+        "fiber_g": 7,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon salmon and quinoa salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Flake the cooked salmon over a bed of spinach.",
+        "Add the quinoa, sliced pepper and cucumber.",
+        "Whisk the olive oil and lemon juice, then drizzle over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 545,
+        "carbs_g": 40,
+        "protein_g": 37,
+        "fat_g": 25,
+        "fiber_g": 5,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic lemon cod with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the cooked cod gently in a pan with the olive oil and minced garlic.",
+        "Finish with lemon juice.",
+        "Serve with the brown rice and steamed broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 432,
+        "carbs_g": 45,
+        "protein_g": 43,
+        "fat_g": 9,
+        "fiber_g": 7,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3392,
+  "output_tokens": 2376,
+  "usd": 0.001527,
+  "llm_calls": 1,
+  "seconds": 9.36,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

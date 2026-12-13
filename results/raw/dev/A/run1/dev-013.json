@@ -1,0 +1,162 @@
+{
+ "case": "dev-013",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your plan uses your calorie target (about 567 kcal per meal) and your 45 g carbohydrate per meal target, and avoids tree nuts, so almonds and walnuts are left out. These are estimates, not exact nutrition values. I can't advise on medicines, including dapagliflozin and metformin, so please ask your care team about them.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt oat bowl with blueberries, chia and peanut butter",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook or soak the oats, then top them with the yogurt.",
+        "Add blueberries, chia seeds and peanut butter.",
+        "Serve with the sliced hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 525,
+        "carbs_g": 47,
+        "protein_g": 36,
+        "fat_g": 18,
+        "fiber_g": 8,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, lentil and quinoa bowl with broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "lentils_boiled",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Warm the lentils and quinoa.",
+        "Slice the chicken and steam the broccoli.",
+        "Combine everything in a bowl and drizzle with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 540,
+        "carbs_g": 46,
+        "protein_g": 48,
+        "fat_g": 13,
+        "fiber_g": 13,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft.",
+        "Cook the salmon and steam the green beans.",
+        "Drizzle the salmon and beans with olive oil and lemon juice, and serve with the sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 531,
+        "carbs_g": 43,
+        "protein_g": 31,
+        "fat_g": 25,
+        "fiber_g": 9,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3398,
+  "output_tokens": 2926,
+  "usd": 0.001803,
+  "llm_calls": 1,
+  "seconds": 13.25,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

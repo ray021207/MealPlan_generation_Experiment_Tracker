@@ -1,0 +1,226 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian, high-protein plan. Each meal is set to about one third of your 2,500 kcal target (within 10%) and to your 70 g carbs-per-meal target (within 10%). Nutrient values are estimates. This is a research prototype, not medical advice. For medicine questions, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with yogurt, chia and walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 250
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 30
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Slice the banana and stir it into the oats along with the chia seeds and cinnamon.",
+        "Top with the peanut butter, a spoon of Greek yogurt, and the chopped walnuts. Eat the rest of the yogurt on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 771,
+        "carbs_g": 69,
+        "protein_g": 47,
+        "fat_g": 37,
+        "fiber_g": 12,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "recipe-b05",
+        "recipe-b03",
+        "dga-01",
+        "dga-02",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea and tofu brown rice bowl with avocado and feta",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 130
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "tahini",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the brown rice and chickpeas, then spread them in a bowl over the spinach.",
+        "Cube and pan-fry the tofu in the olive oil until golden, then add it to the bowl.",
+        "Add the sliced cucumber, tomato, avocado and crumbled feta.",
+        "Whisk the tahini with the lemon juice and a splash of water, then drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 782,
+        "carbs_g": 72,
+        "protein_g": 42,
+        "fat_g": 34,
+        "fiber_g": 17,
+        "sodium_mg": 420
+       },
+       "citations": [
+        "recipe-l04",
+        "dga-01",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice and almonds",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 200
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 200
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Press the tofu, cut it into cubes and pan-fry in the canola oil until crisp.",
+        "Add the garlic and ginger, then the pepper, mushrooms and broccoli. Stir-fry for 5 minutes.",
+        "Add the low-sodium soy sauce and toss.",
+        "Serve over the brown rice and sprinkle with the chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 788,
+        "carbs_g": 71,
+        "protein_g": 45,
+        "fat_g": 32,
+        "fiber_g": 10,
+        "sodium_mg": 550
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8619,
+  "output_tokens": 5471,
+  "usd": 0.003597,
+  "llm_calls": 1,
+  "seconds": 23.49,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

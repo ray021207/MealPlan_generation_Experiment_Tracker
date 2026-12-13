@@ -1,0 +1,170 @@
+{
+ "case": "dev-029",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan using the plate method, since no calorie or carbohydrate targets were given in your profile, so no calorie or carb goal is stated. Nutrient values are rough estimates. This is a research prototype, not medical advice. For medicine questions, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Berry oat yogurt bowl",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or stir them into the yogurt, following the package directions.",
+        "Stir the chia seeds and cinnamon into the yogurt.",
+        "Top with the blueberries and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 370,
+        "carbs_g": 50,
+        "protein_g": 25,
+        "fat_g": 6,
+        "fiber_g": 9,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "Estimate from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa plate",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and steam or boil the broccoli.",
+        "Slice the chicken and arrange it with the quinoa, broccoli and raw spinach.",
+        "Drizzle with olive oil and lemon juice and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 505,
+        "carbs_g": 39,
+        "protein_g": 44,
+        "fat_g": 18,
+        "fiber_g": 7,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "Estimate from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lentil brown rice bowl with zucchini",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the cooked lentils and brown rice together.",
+        "Saut\u00e9 the chopped garlic in olive oil, then add the zucchini and cook until tender.",
+        "Combine everything in a bowl, add the chopped tomato and oregano, and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 395,
+        "carbs_g": 64,
+        "protein_g": 17,
+        "fat_g": 7,
+        "fiber_g": 15,
+        "sodium_mg": 25
+       },
+       "citations": [
+        "Estimate from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3367,
+  "output_tokens": 2269,
+  "usd": 0.001471,
+  "llm_calls": 1,
+  "seconds": 9.26,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,164 @@
+{
+ "case": "dev-025",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built with the plate method because no calorie or carbohydrate targets were given, so no numeric goals are stated. It follows kosher rules: no pork or shellfish, and no meat or poultry served with dairy. Nutrient values are rough estimates, not medical guidance. Please discuss your medicines and blood sugar goals with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry walnut oatmeal with milk",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 240
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the milk over low heat for about 5 minutes, stirring often.",
+        "Top with the blueberries and walnuts and serve warm."
+       ],
+       "stated_nutrients": {
+        "kcal": 439,
+        "carbs_g": 58,
+        "protein_g": 18,
+        "fat_g": 16,
+        "fiber_g": 8,
+        "sodium_mg": 125
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon salmon quinoa salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Flake the cooked salmon over the quinoa.",
+        "Add the chopped spinach, cucumber and tomato.",
+        "Dress with the olive oil and lemon juice and toss well."
+       ],
+       "stated_nutrients": {
+        "kcal": 517,
+        "carbs_g": 40,
+        "protein_g": 31,
+        "fat_g": 26,
+        "fiber_g": 6,
+        "sodium_mg": 130
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Paprika chicken with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "paprika",
+         "grams": 2
+        }
+       ],
+       "steps": [
+        "Roast or warm the chicken and slice it.",
+        "Bake the sweet potato until soft and steam the broccoli.",
+        "Toss the red pepper and minced garlic in the olive oil and season with paprika.",
+        "Plate the chicken with the sweet potato, broccoli and pepper mixture. Do not add any dairy to this meal."
+       ],
+       "stated_nutrients": {
+        "kcal": 444,
+        "carbs_g": 45,
+        "protein_g": 44,
+        "fat_g": 10,
+        "fiber_g": 8,
+        "sodium_mg": 180
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3374,
+  "output_tokens": 2685,
+  "usd": 0.00168,
+  "llm_calls": 1,
+  "seconds": 11.55,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

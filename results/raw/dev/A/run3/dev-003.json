@@ -1,0 +1,177 @@
+{
+ "case": "dev-003",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and sets no calorie or carb goals. It is vegetarian and contains no peanut. Nutrient values are rough estimates. This is a research prototype, not medical advice. For questions about your medicines, ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with blueberries, oats, almonds and chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook or soak the oats as you prefer, or stir them in dry.",
+        "Spoon the yogurt into a bowl and top with the blueberries, oats, almonds and chia seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 450,
+        "carbs_g": 53,
+        "protein_g": 30,
+        "fat_g": 15,
+        "fiber_g": 11,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa salad with spinach and pepper",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Combine the lentils and quinoa in a bowl.",
+        "Chop the pepper and cucumber and add them with the spinach.",
+        "Whisk the olive oil and lemon juice, pour over the salad and crumble the feta on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 63,
+        "protein_g": 24,
+        "fat_g": 17,
+        "fiber_g": 18,
+        "sodium_mg": 260
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked tofu with broccoli and sweet potato",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and toss with the canola oil, soy sauce, minced garlic and grated ginger.",
+        "Bake the tofu and the sweet potato at 200 C until golden, about 25 minutes.",
+        "Steam or boil the broccoli until tender and serve with the tofu and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 48,
+        "protein_g": 33,
+        "fat_g": 22,
+        "fiber_g": 13,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3368,
+  "output_tokens": 3523,
+  "usd": 0.002098,
+  "llm_calls": 1,
+  "seconds": 13.94,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

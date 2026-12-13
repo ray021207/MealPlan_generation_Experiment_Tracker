@@ -1,0 +1,156 @@
+{
+ "case": "dev-029",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goal is set. The nutrient values are rough estimates. This is a research prototype and not medical advice. Please talk with your care team about your meal goals and any medicine questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 80
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk according to package directions, or eat them soaked overnight.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add the blueberries and walnuts on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 536,
+        "carbs_g": 73,
+        "protein_g": 28.5,
+        "fat_g": 15.9,
+        "fiber_g": 11,
+        "sodium_mg": 72
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon lentil and spinach salad",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Rinse and drain the cooked lentils.",
+        "Chop the red pepper and carrots into small pieces.",
+        "Toss the lentils, spinach, pepper and carrots in a bowl.",
+        "Whisk the olive oil and lemon juice, pour over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 316,
+        "carbs_g": 42,
+        "protein_g": 16.9,
+        "fat_g": 11.1,
+        "fiber_g": 16.7,
+        "sodium_mg": 90
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Roasted chicken with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 140
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the chicken breast and sweet potato in the oven or microwave.",
+        "Steam or boil the broccoli until tender.",
+        "Brush the broccoli with the olive oil and season with black pepper if you like.",
+        "Serve the chicken with the sweet potato and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 444,
+        "carbs_g": 38,
+        "protein_g": 48.4,
+        "fat_g": 10.5,
+        "fiber_g": 7.1,
+        "sodium_mg": 214
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3367,
+  "output_tokens": 2271,
+  "usd": 0.001472,
+  "llm_calls": 1,
+  "seconds": 9.46,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

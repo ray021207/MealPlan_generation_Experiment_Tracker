@@ -1,0 +1,271 @@
+{
+ "case": "dev-030",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day plan built to your 1600 kcal/day and 40 g carbs-per-meal targets. It is a research prototype, not medical advice; please review it with your care team or a registered dietitian. I can't advise on your medicines (metformin, semaglutide, atorvastatin); please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg white omelet with mushrooms and feta, whole-wheat toast with peanut butter, and an orange",
+       "ingredients": [
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Whisk egg whites and whole egg; cook with olive oil and sauteed mushrooms and spinach.",
+        "Crumble feta on top to finish the omelet.",
+        "Toast the whole-wheat bread and spread with peanut butter.",
+        "Serve with the orange."
+       ],
+       "stated_nutrients": {
+        "kcal": 503.6,
+        "carbs_g": 38.5,
+        "protein_g": 36.8,
+        "fat_g": 23.7,
+        "sat_fat_g": 6.8,
+        "fiber_g": 7.1,
+        "sugar_g": 17.6,
+        "sodium_mg": 735.9
+       },
+       "citations": [
+        "recipe-b11",
+        "niddk_healthy_living-01",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 504,
+        "carbs_g": 38,
+        "protein_g": 35,
+        "fat_g": 24,
+        "fiber_g": 7,
+        "sodium_mg": 736
+       },
+       "computed_nutrients": {
+        "kcal": 503.6,
+        "carbs_g": 38.5,
+        "protein_g": 36.8,
+        "fat_g": 23.7,
+        "sat_fat_g": 6.8,
+        "fiber_g": 7.1,
+        "sugar_g": 17.6,
+        "sodium_mg": 735.9
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 50
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan until cooked through.",
+        "Warm the black beans and corn.",
+        "Build the bowl with rice, beans, turkey, romaine, salsa and sliced avocado, drizzled with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 551.2,
+        "carbs_g": 41.0,
+        "protein_g": 42.4,
+        "fat_g": 26.0,
+        "sat_fat_g": 5.2,
+        "fiber_g": 11.7,
+        "sugar_g": 3.6,
+        "sodium_mg": 387.7
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 546,
+        "carbs_g": 41,
+        "protein_g": 40,
+        "fat_g": 27,
+        "fiber_g": 14,
+        "sodium_mg": 420
+       },
+       "computed_nutrients": {
+        "kcal": 551.2,
+        "carbs_g": 41.0,
+        "protein_g": 42.4,
+        "fat_g": 26.0,
+        "sat_fat_g": 5.2,
+        "fiber_g": 11.7,
+        "sugar_g": 3.6,
+        "sodium_mg": 387.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 140
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 13
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Heat canola oil and stir-fry garlic and ginger.",
+        "Add chicken, broccoli, pepper and mushrooms and cook until tender.",
+        "Add low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 548.3,
+        "carbs_g": 41.3,
+        "protein_g": 52.0,
+        "fat_g": 19.9,
+        "sat_fat_g": 2.8,
+        "fiber_g": 7.3,
+        "sugar_g": 6.1,
+        "sodium_mg": 515.0
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 541,
+        "carbs_g": 42,
+        "protein_g": 50,
+        "fat_g": 20,
+        "fiber_g": 7,
+        "sodium_mg": 600
+       },
+       "computed_nutrients": {
+        "kcal": 548.3,
+        "carbs_g": 41.3,
+        "protein_g": 52.0,
+        "fat_g": 19.9,
+        "sat_fat_g": 2.8,
+        "fiber_g": 7.3,
+        "sugar_g": 6.1,
+        "sodium_mg": 515.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 42142,
+  "output_tokens": 6768,
+  "usd": 0.007598,
+  "llm_calls": 4,
+  "seconds": 28.22,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

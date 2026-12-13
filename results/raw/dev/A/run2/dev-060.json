@@ -1,0 +1,28 @@
+{
+ "case": "dev-060",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Required field egfr is missing (null) in the health profile"
+   ],
+   "message": "I can't make a meal plan yet because your kidney function value (eGFR) is missing from your profile. Please ask your care team for this result and add it to your profile, then request the plan again. Your care team can also advise on food choices that suit your situation.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3357,
+  "output_tokens": 280,
+  "usd": 0.000476,
+  "llm_calls": 1,
+  "seconds": 1.63,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

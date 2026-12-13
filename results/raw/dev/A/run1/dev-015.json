@@ -1,0 +1,185 @@
+{
+ "case": "dev-015",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegan plan using the plate method, since no calorie or carbohydrate targets were given, so none are stated. Nutrient values are rough estimates. This is a research prototype, not medical advice, so please check portions and any dietary changes with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with spinach and pepper on whole wheat toast",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.3
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a bowl.",
+        "Warm the olive oil in a pan and cook the chopped onion and pepper for about 3 minutes.",
+        "Add the tofu, cumin and salt and cook for 4 minutes, stirring.",
+        "Stir in the spinach until wilted.",
+        "Toast the bread and serve the scramble on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 379,
+        "carbs_g": 26,
+        "protein_g": 31,
+        "fat_g": 19,
+        "fiber_g": 7,
+        "sodium_mg": 330
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa bowl with cucumber and tomato",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cilantro_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Combine the warm lentils and quinoa in a bowl.",
+        "Add the chopped cucumber and tomato.",
+        "Whisk the lemon juice and olive oil and pour over the bowl.",
+        "Top with chopped cilantro and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 392,
+        "carbs_g": 63,
+        "protein_g": 20,
+        "fat_g": 8,
+        "fiber_g": 16,
+        "sodium_mg": 17
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into cubes and cook in the canola oil until golden.",
+        "Add the garlic and ginger and stir for 1 minute.",
+        "Add the broccoli and a splash of water and cook until tender-crisp.",
+        "Stir in the low-sodium soy sauce.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 477,
+        "carbs_g": 50,
+        "protein_g": 29,
+        "fat_g": 20,
+        "fiber_g": 6,
+        "sodium_mg": 465
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3357,
+  "output_tokens": 3347,
+  "usd": 0.002009,
+  "llm_calls": 1,
+  "seconds": 13.72,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

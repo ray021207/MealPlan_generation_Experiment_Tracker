@@ -1,0 +1,165 @@
+{
+ "case": "dev-016",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate target was given in your profile, so this one-day plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. The nutrient values are rough estimates. This is a research prototype, not medical advice, so please check portions and any changes with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with oats, blueberries and walnuts",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or unsweetened liquid, or soak them overnight.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add the blueberries, walnuts and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 414,
+        "carbs_g": 47,
+        "protein_g": 28,
+        "fat_g": 13,
+        "fiber_g": 7,
+        "sodium_mg": 80
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and quinoa salad with spinach and vegetables",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Slice the chicken and set aside.",
+        "Chop the pepper and cucumber and combine with the spinach and cooked quinoa.",
+        "Whisk the olive oil and lemon juice, toss with the salad, and top with the chicken."
+       ],
+       "stated_nutrients": {
+        "kcal": 562,
+        "carbs_g": 42,
+        "protein_g": 53,
+        "fat_g": 18,
+        "fiber_g": 5,
+        "sodium_mg": 120
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or roast the sweet potato until tender.",
+        "Steam or boil the broccoli until just tender.",
+        "Brush the salmon with olive oil, garlic and lemon juice, then cook until it flakes easily.",
+        "Serve the salmon with the sweet potato and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 552,
+        "carbs_g": 44,
+        "protein_g": 40,
+        "fat_g": 25,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3373,
+  "output_tokens": 2250,
+  "usd": 0.001462,
+  "llm_calls": 1,
+  "seconds": 9.38,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

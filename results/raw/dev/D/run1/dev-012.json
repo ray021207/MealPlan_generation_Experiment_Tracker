@@ -1,0 +1,248 @@
+{
+ "case": "dev-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One vegetarian day, high protein, built on the plate method since no calorie or carb targets were given. Limit added salt and choose low-sodium sauces. I can't give advice on your metformin; please ask your care team about your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt with raspberries and walnuts",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Spoon the Greek yogurt into a bowl.",
+        "Top with raspberries and walnuts.",
+        "Sprinkle with cinnamon and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 260.2,
+        "carbs_g": 19.6,
+        "protein_g": 23.7,
+        "fat_g": 11.1,
+        "sat_fat_g": 1.2,
+        "fiber_g": 6.7,
+        "sugar_g": 10.4,
+        "sodium_mg": 73.2
+       },
+       "citations": [
+        "recipe-b03",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 260,
+        "carbs_g": 20,
+        "protein_g": 24,
+        "fat_g": 10,
+        "fiber_g": 7,
+        "sodium_mg": 80
+       },
+       "computed_nutrients": {
+        "kcal": 260.2,
+        "carbs_g": 19.6,
+        "protein_g": 23.7,
+        "fat_g": 11.1,
+        "sat_fat_g": 1.2,
+        "fiber_g": 6.7,
+        "sugar_g": 10.4,
+        "sodium_mg": 73.2
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and celery.",
+        "Mix eggs, Greek yogurt, mustard and celery.",
+        "Spread the egg salad on the whole-wheat bread.",
+        "Serve with cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 391.5,
+        "carbs_g": 41.6,
+        "protein_g": 25.8,
+        "fat_g": 13.6,
+        "sat_fat_g": 3.9,
+        "fiber_g": 6.8,
+        "sugar_g": 9.6,
+        "sodium_mg": 567.5
+       },
+       "citations": [
+        "recipe-l09",
+        "dga-01",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 392,
+        "carbs_g": 42,
+        "protein_g": 26,
+        "fat_g": 14,
+        "fiber_g": 7,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 391.5,
+        "carbs_g": 41.6,
+        "protein_g": 25.8,
+        "fat_g": 13.6,
+        "sat_fat_g": 3.9,
+        "fiber_g": 6.8,
+        "sugar_g": 9.6,
+        "sodium_mg": 567.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pan-fry in canola oil until golden.",
+        "Add garlic, ginger, pepper and mushrooms and stir-fry.",
+        "Add broccoli and low-sodium soy sauce and cook until tender.",
+        "Serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520.8,
+        "carbs_g": 51.9,
+        "protein_g": 35.1,
+        "fat_g": 23.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 10.8,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.8
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-13",
+        "dga-09",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 52,
+        "protein_g": 35,
+        "fat_g": 19,
+        "fiber_g": 11,
+        "sodium_mg": 600
+       },
+       "computed_nutrients": {
+        "kcal": 520.8,
+        "carbs_g": 51.9,
+        "protein_g": 35.1,
+        "fat_g": 23.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 10.8,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 28188,
+  "output_tokens": 4170,
+  "usd": 0.004904,
+  "llm_calls": 3,
+  "seconds": 18.23,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

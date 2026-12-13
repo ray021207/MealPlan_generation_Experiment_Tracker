@@ -1,0 +1,252 @@
+{
+ "case": "dev-013",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Day plan built around your 1700 kcal and 45 g carbs-per-meal targets. No tree nuts are included. Peanut butter is used because it is a legume, not a tree nut. This plan is not medical advice. Please check any changes with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, peanut butter and boiled eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "Top with blueberries and peanut butter.",
+        "Serve with the boiled eggs."
+       ],
+       "stated_nutrients": {
+        "kcal": 527.7,
+        "carbs_g": 48.5,
+        "protein_g": 28.7,
+        "fat_g": 25.5,
+        "sat_fat_g": 6.8,
+        "fiber_g": 9.2,
+        "sugar_g": 19.4,
+        "sodium_mg": 218.6
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 48.5,
+        "protein_g": 28.7,
+        "fat_g": 25.5,
+        "fiber_g": 9.2,
+        "sodium_mg": 219
+       },
+       "computed_nutrients": {
+        "kcal": 527.7,
+        "carbs_g": 48.5,
+        "protein_g": 28.7,
+        "fat_g": 25.5,
+        "sat_fat_g": 6.8,
+        "fiber_g": 9.2,
+        "sugar_g": 19.4,
+        "sodium_mg": 218.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 70
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 70
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan without added fat.",
+        "Warm the beans, rice and corn and combine in a bowl.",
+        "Top with turkey, chopped romaine, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 528.8,
+        "carbs_g": 47.7,
+        "protein_g": 43.6,
+        "fat_g": 19.8,
+        "sat_fat_g": 4.4,
+        "fiber_g": 12.2,
+        "sugar_g": 3.7,
+        "sodium_mg": 387.8
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 529,
+        "carbs_g": 47.7,
+        "protein_g": 43.6,
+        "fat_g": 19.8,
+        "fiber_g": 12.2,
+        "sodium_mg": 388
+       },
+       "computed_nutrients": {
+        "kcal": 528.8,
+        "carbs_g": 47.7,
+        "protein_g": 43.6,
+        "fat_g": 19.8,
+        "sat_fat_g": 4.4,
+        "fiber_g": 12.2,
+        "sugar_g": 3.7,
+        "sodium_mg": 387.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pot with the chopped onion and pepper.",
+        "Add beans, tomatoes, chili powder and cumin and simmer 20 minutes.",
+        "Stir in olive oil before serving."
+       ],
+       "stated_nutrients": {
+        "kcal": 518.2,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 21.3,
+        "sat_fat_g": 4.3,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.3
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 518,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 21.3,
+        "fiber_g": 13.8,
+        "sodium_mg": 194
+       },
+       "computed_nutrients": {
+        "kcal": 518.2,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 21.3,
+        "sat_fat_g": 4.3,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 29829,
+  "output_tokens": 5190,
+  "usd": 0.005578,
+  "llm_calls": 3,
+  "seconds": 22.45,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

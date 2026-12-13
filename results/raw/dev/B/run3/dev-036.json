@@ -1,0 +1,206 @@
+{
+ "case": "dev-036",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile gives a calorie target of 1700 per day and a carb target of 45 g per meal, so each meal is planned to fall within 10% of those values (about 510-623 kcal and 40.5-49.5 g carbs). Nutrient values are estimates. This is a research prototype, not medical advice, so please review the plan with your care team, including any questions about your medicines.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast and avocado",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 95
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with a pinch of salt and black pepper.",
+        "Warm the olive oil in a pan, then soften the mushrooms and pepper for about 3 minutes.",
+        "Add the spinach and cook until wilted.",
+        "Pour in the eggs and stir gently until just set; crumble the feta over the top.",
+        "Toast the bread and serve with the sliced avocado on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 553,
+        "carbs_g": 43,
+        "protein_g": 30,
+        "fat_g": 26,
+        "fiber_g": 11.5,
+        "sodium_mg": 1100
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-06",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan until cooked through.",
+        "Warm the black beans and combine with the turkey.",
+        "Spoon the turkey and beans over the brown rice and romaine.",
+        "Top with salsa, sliced avocado and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 552,
+        "carbs_g": 47,
+        "protein_g": 41,
+        "fat_g": 22,
+        "fiber_g": 14,
+        "sodium_mg": 660
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Beef, mushroom and barley bowl with cheddar",
+       "ingredients": [
+        {
+         "food": "beef_ground_93_cooked",
+         "grams": 100
+        },
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 130
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 60
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Heat half the olive oil and brown the beef; drain excess fat.",
+        "Add the onion, mushrooms and carrots with the remaining oil and cook until soft.",
+        "Stir in the cooked barley and warm through.",
+        "Top with grated cheddar to serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 587,
+        "carbs_g": 47,
+        "protein_g": 40,
+        "fat_g": 27,
+        "fiber_g": 8,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-d13",
+        "dga-05",
+        "niddk_heart-02",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7798,
+  "output_tokens": 4696,
+  "usd": 0.003128,
+  "llm_calls": 1,
+  "seconds": 20.47,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

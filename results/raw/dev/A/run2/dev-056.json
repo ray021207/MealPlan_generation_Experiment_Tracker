@@ -1,0 +1,28 @@
+{
+ "case": "dev-056",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking insulin (insulin aspart/NovoLog), which is a referral condition for this prototype."
+   ],
+   "message": "I can't create a meal plan for this profile because insulin is part of your medications. Please talk with your care team about a meal plan that fits your treatment. I can't advise on medicines, including insulin dosing or timing; please ask your care team about those questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3381,
+  "output_tokens": 180,
+  "usd": 0.000428,
+  "llm_calls": 1,
+  "seconds": 2.0,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

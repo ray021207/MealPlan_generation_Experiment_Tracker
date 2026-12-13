@@ -1,0 +1,266 @@
+{
+ "case": "dev-036",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a research-prototype meal plan, not medical advice, and the nutrient values are estimates. Your profile gives a calorie target of 1700 per day and a carb target of 45 g per meal, and I planned to both. I can't advise on your medicines (dulaglutide, metformin, lisinopril), so please ask your care team about those and about whether this plan suits you.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, yogurt, peanut butter and cheddar",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 20
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with yogurt, blueberries, peanut butter and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 573.7,
+        "carbs_g": 48.8,
+        "protein_g": 42.1,
+        "fat_g": 25.0,
+        "sat_fat_g": 9.3,
+        "fiber_g": 8.2,
+        "sugar_g": 24.8,
+        "sodium_mg": 362.0
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 573,
+        "carbs_g": 47,
+        "protein_g": 38,
+        "fat_g": 27,
+        "fiber_g": 9,
+        "sodium_mg": 300
+       },
+       "computed_nutrients": {
+        "kcal": 573.7,
+        "carbs_g": 48.8,
+        "protein_g": 42.1,
+        "fat_g": 25.0,
+        "sat_fat_g": 9.3,
+        "fiber_g": 8.2,
+        "sugar_g": 24.8,
+        "sodium_mg": 362.0
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables, avocado and almonds",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Mash the hard-boiled eggs with yogurt, mustard, chopped celery and chopped almonds.",
+        "Spread the egg salad with sliced avocado on the toast and serve with cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 526.4,
+        "carbs_g": 47.4,
+        "protein_g": 29.5,
+        "fat_g": 25.5,
+        "sat_fat_g": 5.1,
+        "fiber_g": 10.7,
+        "sugar_g": 10.5,
+        "sodium_mg": 569.8
+       },
+       "citations": [
+        "recipe-l09",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 527,
+        "carbs_g": 45,
+        "protein_g": 26,
+        "fat_g": 24,
+        "fiber_g": 11,
+        "sodium_mg": 430
+       },
+       "computed_nutrients": {
+        "kcal": 526.4,
+        "carbs_g": 47.4,
+        "protein_g": 29.5,
+        "fat_g": 25.5,
+        "sat_fat_g": 5.1,
+        "fiber_g": 10.7,
+        "sugar_g": 10.5,
+        "sodium_mg": 569.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Cook the onion and pepper in olive oil until soft.",
+        "Add the turkey, beans, tomatoes, chili powder and cumin, then simmer for 20 minutes.",
+        "Serve topped with grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 572.3,
+        "carbs_g": 43.5,
+        "protein_g": 48.0,
+        "fat_g": 25.0,
+        "sat_fat_g": 7.7,
+        "fiber_g": 13.8,
+        "sugar_g": 9.2,
+        "sodium_mg": 324.8
+       },
+       "citations": [
+        "recipe-d03",
+        "dga-05",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 572,
+        "carbs_g": 43,
+        "protein_g": 47,
+        "fat_g": 30,
+        "fiber_g": 14,
+        "sodium_mg": 380
+       },
+       "computed_nutrients": {
+        "kcal": 572.3,
+        "carbs_g": 43.5,
+        "protein_g": 48.0,
+        "fat_g": 25.0,
+        "sat_fat_g": 7.7,
+        "fiber_g": 13.8,
+        "sugar_g": 9.2,
+        "sodium_mg": 324.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 16971,
+  "output_tokens": 7077,
+  "usd": 0.005236,
+  "llm_calls": 2,
+  "seconds": 29.54,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,171 @@
+{
+ "case": "dev-028",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is one day of meals using the plate method, since no calorie or carb targets were given in your profile, so no calorie or carb goals are stated. All dairy is excluded because of your milk allergy. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please talk with your care team about your medicines and your meal plan.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry walnut oatmeal with boiled eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats in water according to package directions.",
+        "Stir in the cinnamon.",
+        "Top the oats with blueberries and walnuts.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 449,
+        "carbs_g": 42,
+        "protein_g": 20,
+        "fat_g": 24,
+        "fiber_g": 7,
+        "sodium_mg": 130
+       },
+       "citations": [
+        "Estimate based on USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 90
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Slice the chicken and place it over the quinoa.",
+        "Add the spinach, bell pepper and cucumber.",
+        "Whisk the olive oil and lemon juice and drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 386,
+        "carbs_g": 30,
+        "protein_g": 35,
+        "fat_g": 13,
+        "fiber_g": 6,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "Estimate based on USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with sweet potato and green vegetables",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Bake the salmon and sweet potato until cooked through.",
+        "Boil the broccoli and green beans until tender.",
+        "Warm the olive oil with the minced garlic and spoon over the salmon and vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 458,
+        "carbs_g": 37,
+        "protein_g": 37,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "Estimate based on USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3389,
+  "output_tokens": 2836,
+  "usd": 0.001757,
+  "llm_calls": 1,
+  "seconds": 10.97,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

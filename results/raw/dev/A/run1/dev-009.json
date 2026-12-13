@@ -1,0 +1,170 @@
+{
+ "case": "dev-009",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and states no calorie or carb goals. SafePlate is a research prototype and not medical software. For questions about your medicines or your diabetes plan, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Berry oat yogurt bowl",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Stir chia seeds and cinnamon into the yogurt.",
+        "Let it sit for 5 minutes while the chia softens, or eat right away.",
+        "Top with raspberries and sprinkle the dry oats on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 358,
+        "carbs_g": 46,
+        "protein_g": 27,
+        "fat_g": 7,
+        "fiber_g": 13,
+        "sodium_mg": 80
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken quinoa salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Slice the chicken and set it aside.",
+        "Chop the romaine, cucumber and tomato and toss with the quinoa.",
+        "Whisk the olive oil, lemon juice and black pepper, then dress the salad.",
+        "Top with the sliced chicken and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 473,
+        "carbs_g": 36,
+        "protein_g": 44,
+        "fat_g": 18,
+        "fiber_g": 6,
+        "sodium_mg": 120
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft, about 40 minutes, or microwave it for quicker results.",
+        "Steam or boil the broccoli for about 4 minutes.",
+        "Warm the olive oil and minced garlic briefly, then spoon over the salmon.",
+        "Finish the salmon with a little lemon juice and serve with the sweet potato and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 487,
+        "carbs_g": 43,
+        "protein_g": 34,
+        "fat_g": 21,
+        "fiber_g": 9,
+        "sodium_mg": 80
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3394,
+  "output_tokens": 2557,
+  "usd": 0.001618,
+  "llm_calls": 1,
+  "seconds": 11.0,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

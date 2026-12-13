@@ -1,0 +1,168 @@
+{
+ "case": "dev-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that aims for about 2000 kcal and about 60 g carbohydrate per meal, using your profile targets. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please talk with your care team before making diet changes, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat, banana and almond breakfast bowl with hard-boiled eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "banana_raw",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Spoon the Greek yogurt into a bowl.",
+        "Top with the oats, sliced banana and chopped almonds.",
+        "Serve with the two sliced hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 624,
+        "carbs_g": 64,
+        "protein_g": 39,
+        "fat_g": 24,
+        "fiber_g": 9.5,
+        "sodium_mg": 190
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, brown rice and roasted vegetable bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 165
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Warm the brown rice and place it in a bowl.",
+        "Slice the chicken and arrange it over the rice.",
+        "Chop the broccoli, pepper and carrots and add them to the bowl.",
+        "Drizzle with the olive oil and season with black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 614,
+        "carbs_g": 56,
+        "protein_g": 46,
+        "fat_g": 26,
+        "fiber_g": 12,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato, quinoa and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft, then cut it into chunks.",
+        "Brush the salmon with half the olive oil, season and bake until it flakes.",
+        "Steam the green beans until tender.",
+        "Serve the salmon with the sweet potato, quinoa and green beans, drizzled with the remaining oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 624,
+        "carbs_g": 59,
+        "protein_g": 30,
+        "fat_g": 25,
+        "fiber_g": 10,
+        "sodium_mg": 170
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3378,
+  "output_tokens": 4021,
+  "usd": 0.002348,
+  "llm_calls": 1,
+  "seconds": 17.83,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

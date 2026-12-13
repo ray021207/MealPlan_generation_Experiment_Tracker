@@ -1,0 +1,166 @@
+{
+ "case": "dev-046",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day pescatarian plan built to your 1900 kcal/day and 50 g carbs-per-meal targets. Nutrient values are rough estimates. SafePlate is a research prototype, not medical software, so please check the plan with your care team, especially before changing your eating pattern alongside your medicines. I can't advise on medicines.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and Greek Yogurt Bowl with Blueberries, Walnuts and Egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or prepare them as desired.",
+        "Top the oats with the Greek yogurt, blueberries and walnuts.",
+        "Serve the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 596,
+        "carbs_g": 52,
+        "protein_g": 42,
+        "fat_g": 24,
+        "fiber_g": 7.5,
+        "sodium_mg": 250
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon Salmon with Quinoa and Broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the salmon and quinoa.",
+        "Steam or boil the broccoli until tender.",
+        "Dice the red pepper and toss it with the quinoa, broccoli and salmon.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 614,
+        "carbs_g": 50,
+        "protein_g": 41,
+        "fat_g": 27,
+        "fiber_g": 10.5,
+        "sodium_mg": 80
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic Shrimp with Sweet Potato, Green Beans and Avocado",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the shrimp in a pan with the olive oil and minced garlic.",
+        "Bake or reheat the sweet potato and cut it into cubes.",
+        "Boil the green beans until tender.",
+        "Serve the shrimp with the sweet potato, green beans, sliced avocado and chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 586,
+        "carbs_g": 50,
+        "protein_g": 42,
+        "fat_g": 25,
+        "fiber_g": 13,
+        "sodium_mg": 250
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3377,
+  "output_tokens": 3540,
+  "usd": 0.002108,
+  "llm_calls": 1,
+  "seconds": 14.72,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

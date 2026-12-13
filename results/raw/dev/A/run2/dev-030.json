@@ -1,0 +1,172 @@
+{
+ "case": "dev-030",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day research plan, not medical advice. Each meal is set to your 1600 kcal/day target (about 533 kcal per meal) and 40 g carbs per meal. Nutrient values are estimates. Please check portions and discuss your plan with your care team, especially before changing eating habits alongside your medicines. I can't advise on medications, so ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl with boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "cinnamon",
+         "grams": 2
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or stir them into the yogurt, following package directions.",
+        "Spoon the yogurt and oats into a bowl and top with blueberries, chopped almonds and cinnamon.",
+        "Serve with the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 531,
+        "carbs_g": 42.6,
+        "protein_g": 42,
+        "fat_g": 24,
+        "fiber_g": 5.4,
+        "sodium_mg": 170
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and brown rice bowl with broccoli and pepper",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the roasted chicken breast and slice it.",
+        "Steam or boil the broccoli until tender.",
+        "Slice the red pepper and combine it with the rice, broccoli and chicken in a bowl.",
+        "Drizzle with olive oil and lemon juice and mix."
+       ],
+       "stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 38.2,
+        "protein_g": 52,
+        "fat_g": 16,
+        "fiber_g": 3,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 170
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft.",
+        "Boil or steam the green beans until tender.",
+        "Warm the salmon and top with minced garlic, olive oil and lemon juice.",
+        "Serve the salmon with the sweet potato and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 519,
+        "carbs_g": 40.6,
+        "protein_g": 35,
+        "fat_g": 25,
+        "fiber_g": 6.5,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3402,
+  "output_tokens": 3218,
+  "usd": 0.001949,
+  "llm_calls": 1,
+  "seconds": 13.81,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

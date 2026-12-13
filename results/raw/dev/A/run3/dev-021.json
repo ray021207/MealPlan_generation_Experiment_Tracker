@@ -1,0 +1,183 @@
+{
+ "case": "dev-021",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day plan for a research prototype and is not medical advice. Each meal is set to your calorie target (about 800 kcal) and carbohydrate target (65 g). For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 2400,
+    "carbs_per_meal_g": 65
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with Greek yogurt, blueberries, walnuts and boiled eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 60
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "walnuts",
+         "grams": 25
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or low-fat milk until soft, then let them cool slightly.",
+        "Spoon the Greek yogurt into a bowl and top with the oats.",
+        "Add the blueberries and walnuts.",
+        "Serve with the sliced hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 727,
+        "carbs_g": 66,
+        "protein_g": 44,
+        "fat_g": 32,
+        "fiber_g": 10,
+        "sodium_mg": 210
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and black bean brown rice bowl with avocado",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lime_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the brown rice and black beans together.",
+        "Slice the chicken breast and place it over the rice and beans.",
+        "Dice the pepper and tomato and add them to the bowl.",
+        "Add sliced avocado.",
+        "Drizzle with olive oil and lime juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 736,
+        "carbs_g": 66,
+        "protein_g": 60,
+        "fat_g": 24,
+        "fiber_g": 15,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with quinoa, broccoli and sweet potato",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the salmon until it flakes easily.",
+        "Cook the quinoa according to package directions.",
+        "Steam the broccoli until tender.",
+        "Serve with baked sweet potato.",
+        "Drizzle the vegetables and salmon with olive oil and lemon juice, and sprinkle with chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 765,
+        "carbs_g": 65,
+        "protein_g": 46,
+        "fat_g": 34,
+        "fiber_g": 13,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3387,
+  "output_tokens": 3218,
+  "usd": 0.001948,
+  "llm_calls": 1,
+  "seconds": 13.59,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

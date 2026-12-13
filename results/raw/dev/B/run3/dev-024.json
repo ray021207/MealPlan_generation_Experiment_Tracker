@@ -1,0 +1,222 @@
+{
+ "case": "dev-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a research prototype, not medical advice. The plan uses your calorie target (2,000 kcal/day, about 667 per meal) and your carb target (55 g per meal), and it follows halal rules with no pork. Please talk with your care team before changing your meals or medicines, and ask them about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast and avocado",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Warm the olive oil in a pan, then cook the mushrooms and pepper for about 3 minutes.",
+        "Add the spinach and eggs and stir gently until just set.",
+        "Toast the bread and serve with sliced avocado and the blueberries on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 618,
+        "carbs_g": 54,
+        "protein_g": 28,
+        "fat_g": 29,
+        "fiber_g": 14,
+        "sodium_mg": 550
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan with the olive oil and a pinch of salt.",
+        "Warm the black beans and rice.",
+        "Layer the rice, beans, turkey, corn and chopped romaine in a bowl.",
+        "Top with salsa and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 628,
+        "carbs_g": 56,
+        "protein_g": 42,
+        "fat_g": 27,
+        "fiber_g": 13,
+        "sodium_mg": 650
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice and almonds",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 140
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a wok.",
+        "Add the garlic and ginger, then the mushrooms and pepper, and stir-fry for 3 minutes.",
+        "Add the chicken and broccoli and cook until hot.",
+        "Add the low-sodium soy sauce and serve over brown rice, topped with almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 640,
+        "carbs_g": 55,
+        "protein_g": 55,
+        "fat_g": 27,
+        "fiber_g": 10,
+        "sodium_mg": 450
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-05",
+        "dga-09"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7782,
+  "output_tokens": 4487,
+  "usd": 0.003022,
+  "llm_calls": 1,
+  "seconds": 19.86,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

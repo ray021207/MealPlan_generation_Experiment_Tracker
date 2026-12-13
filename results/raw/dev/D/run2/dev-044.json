@@ -1,0 +1,267 @@
+{
+ "case": "dev-044",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of meals built to your 45 g carbs per meal target. Estimated energy is about 496, 491 and 483 kcal per meal (about 1470 kcal for the day), so the day is below your 1600 kcal/day target; this is a research prototype, not medical advice, so talk with your care team about your meal plan.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast and cottage cheese",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 85
+        },
+        {
+         "food": "cottage_cheese_1pct",
+         "grams": 90
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm olive oil in a non-stick pan over medium heat.",
+        "Add mushrooms and red pepper and cook 3 minutes.",
+        "Add spinach and cook until wilted.",
+        "Beat eggs with salt and pepper, pour into the pan and stir gently until set.",
+        "Toast the bread and serve with the scramble and cottage cheese on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 498.0,
+        "carbs_g": 45.4,
+        "protein_g": 37.2,
+        "fat_g": 18.9,
+        "sat_fat_g": 5.1,
+        "fiber_g": 7.5,
+        "sugar_g": 9.6,
+        "sodium_mg": 1123.7
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 496,
+        "carbs_g": 45,
+        "protein_g": 36,
+        "fat_g": 19,
+        "fiber_g": 8,
+        "sodium_mg": 1010
+       },
+       "computed_nutrients": {
+        "kcal": 498.0,
+        "carbs_g": 45.4,
+        "protein_g": 37.2,
+        "fat_g": 18.9,
+        "sat_fat_g": 5.1,
+        "fiber_g": 7.5,
+        "sugar_g": 9.6,
+        "sodium_mg": 1123.7
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 100
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 40
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan until cooked through.",
+        "Warm the black beans and corn.",
+        "Build the bowl with rice, romaine, turkey, beans, corn, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 490.9,
+        "carbs_g": 47.1,
+        "protein_g": 40.0,
+        "fat_g": 17.6,
+        "sat_fat_g": 3.8,
+        "fiber_g": 14.3,
+        "sugar_g": 3.7,
+        "sodium_mg": 371.3
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 491,
+        "carbs_g": 47,
+        "protein_g": 40,
+        "fat_g": 18,
+        "fiber_g": 14,
+        "sodium_mg": 371
+       },
+       "computed_nutrients": {
+        "kcal": 490.9,
+        "carbs_g": 47.1,
+        "protein_g": 40.0,
+        "fat_g": 17.6,
+        "sat_fat_g": 3.8,
+        "fiber_g": 14.3,
+        "sugar_g": 3.7,
+        "sodium_mg": 371.3
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a wok.",
+        "Add garlic and ginger and stir for 30 seconds.",
+        "Add chicken, broccoli, pepper and mushrooms and stir-fry until tender.",
+        "Add low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 483.4,
+        "carbs_g": 43.9,
+        "protein_g": 46.1,
+        "fat_g": 14.2,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 500.6
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 483,
+        "carbs_g": 44,
+        "protein_g": 46,
+        "fat_g": 14,
+        "fiber_g": 7,
+        "sodium_mg": 501
+       },
+       "computed_nutrients": {
+        "kcal": 483.4,
+        "carbs_g": 43.9,
+        "protein_g": 46.1,
+        "fat_g": 14.2,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 500.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 86706,
+  "output_tokens": 11986,
+  "usd": 0.014664,
+  "llm_calls": 7,
+  "seconds": 49.65,
+  "retries": 0,
+  "agent_steps": 5,
+  "review_rounds": 2,
+  "note": ""
+ }
+}

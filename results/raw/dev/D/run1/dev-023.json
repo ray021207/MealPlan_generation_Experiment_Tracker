@@ -1,0 +1,258 @@
+{
+ "case": "dev-023",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day plan built with the plate method, since no calorie or carb target was given, so no calorie or carb goal is stated. All meals avoid peanut and tree nuts. Estimates are approximate; please check with your care team or a dietitian for personal targets.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pan.",
+        "Saute the mushrooms and pepper until soft, then add the spinach.",
+        "Beat the eggs with salt and pepper, pour in and scramble until set.",
+        "Toast the bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 17,
+        "fiber_g": 4,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Warm the cooked turkey and beans.",
+        "Spoon over the brown rice.",
+        "Top with romaine, corn and salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 463.9,
+        "carbs_g": 55.9,
+        "protein_g": 37.8,
+        "fat_g": 11.1,
+        "sat_fat_g": 2.8,
+        "fiber_g": 12.5,
+        "sugar_g": 3.8,
+        "sodium_mg": 362.4
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 464,
+        "carbs_g": 56,
+        "protein_g": 38,
+        "fat_g": 15,
+        "fiber_g": 12,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 463.9,
+        "carbs_g": 55.9,
+        "protein_g": 37.8,
+        "fat_g": 11.1,
+        "sat_fat_g": 2.8,
+        "fiber_g": 12.5,
+        "sugar_g": 3.8,
+        "sodium_mg": 362.4
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a wok.",
+        "Stir-fry garlic and ginger briefly, then add the vegetables.",
+        "Add the sliced chicken and low-sodium soy sauce and cook until hot.",
+        "Serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 52,
+        "protein_g": 47,
+        "fat_g": 15,
+        "fiber_g": 8,
+        "sodium_mg": 700
+       },
+       "computed_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 29007,
+  "output_tokens": 4042,
+  "usd": 0.004922,
+  "llm_calls": 3,
+  "seconds": 17.52,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

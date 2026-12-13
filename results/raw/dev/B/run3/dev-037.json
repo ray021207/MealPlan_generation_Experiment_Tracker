@@ -1,0 +1,210 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan is a research prototype, not medical advice. Each meal is set to about 833 kcal (2,500 kcal/day target) and about 70 g carbs (carbs_per_meal_g target). Nutrient values are estimates. I can't advise on medicines, including metformin; please ask your care team about your medication. Your care team or a registered dietitian can check this plan against your needs.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with Greek yogurt and walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 40
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk until thick.",
+        "Slice the banana and stir it into the oats with the peanut butter.",
+        "Serve with the Greek yogurt, walnuts and almonds on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 790,
+        "carbs_g": 72,
+        "protein_g": 40,
+        "fat_g": 30,
+        "fiber_g": 8.5,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "recipe-b05",
+        "recipe-b03",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with egg and tofu",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 130
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 13
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Combine the cooked barley, chickpeas, cucumber and tomato in a bowl.",
+        "Dress with olive oil and lemon juice.",
+        "Top with crumbled feta, sliced egg, cubed tofu and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 810,
+        "carbs_g": 71,
+        "protein_g": 41,
+        "fat_g": 40,
+        "fiber_g": 14,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "recipe-l10",
+        "dga-01",
+        "dga-13",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa, zucchini, peppers, edamame and sweet potato",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 13
+        },
+        {
+         "food": "edamame_prepared",
+         "grams": 80
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Cube the tempeh and pan-fry or bake it until golden.",
+        "Roast the zucchini, pepper and sweet potato with olive oil.",
+        "Serve over the quinoa with edamame and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 787,
+        "carbs_g": 70.5,
+        "protein_g": 43,
+        "fat_g": 35,
+        "fiber_g": 15,
+        "sodium_mg": 60
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-01",
+        "dga-13",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8619,
+  "output_tokens": 5573,
+  "usd": 0.003648,
+  "llm_calls": 1,
+  "seconds": 24.81,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

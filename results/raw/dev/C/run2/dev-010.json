@@ -1,0 +1,274 @@
+{
+ "case": "dev-010",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that follows your 2,100 kcal/day and 55 g carbs-per-meal targets. Each meal's energy and carbs are estimates from the recipes, so they may vary somewhat. No egg is used. This is a research prototype, not medical advice. Please talk with your care team or a registered dietitian before changing your diet, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 2100,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with raspberries, walnuts and oats",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 30
+        },
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats in the milk over low heat for about 5 minutes, stirring often.",
+        "Spoon the oats into a bowl and top with the Greek yogurt.",
+        "Add the raspberries, walnuts and peanut butter, then sprinkle with cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 645.7,
+        "carbs_g": 55.3,
+        "protein_g": 40.0,
+        "fat_g": 32.5,
+        "sat_fat_g": 5.2,
+        "fiber_g": 11.5,
+        "sugar_g": 23.1,
+        "sodium_mg": 165.8
+       },
+       "citations": [
+        "recipe-b03",
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 641,
+        "carbs_g": 56,
+        "protein_g": 39,
+        "fat_g": 31,
+        "fiber_g": 13,
+        "sodium_mg": 120
+       },
+       "computed_nutrients": {
+        "kcal": 645.7,
+        "carbs_g": 55.3,
+        "protein_g": 40.0,
+        "fat_g": 32.5,
+        "sat_fat_g": 5.2,
+        "fiber_g": 11.5,
+        "sugar_g": 23.1,
+        "sodium_mg": 165.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 20
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 25
+        }
+       ],
+       "steps": [
+        "Cook the turkey in a pan until no longer pink and break it up.",
+        "Warm the black beans and corn.",
+        "Place the brown rice and romaine in a bowl, then add the turkey, beans and corn.",
+        "Top with salsa, sliced avocado and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 669.1,
+        "carbs_g": 57.1,
+        "protein_g": 49.5,
+        "fat_g": 28.7,
+        "sat_fat_g": 9.1,
+        "fiber_g": 15.4,
+        "sugar_g": 3.7,
+        "sodium_mg": 544.5
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 665,
+        "carbs_g": 56,
+        "protein_g": 46,
+        "fat_g": 27,
+        "fiber_g": 15,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 669.1,
+        "carbs_g": 57.1,
+        "protein_g": 49.5,
+        "fat_g": 28.7,
+        "sat_fat_g": 9.1,
+        "fiber_g": 15.4,
+        "sugar_g": 3.7,
+        "sodium_mg": 544.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with brown rice and avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 130
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and bell pepper until soft.",
+        "Add the turkey, breaking it up, and cook until browned.",
+        "Stir in the tomatoes, kidney beans, chili powder and cumin, then simmer for 20 minutes.",
+        "Serve over the brown rice, topped with avocado and cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 726.1,
+        "carbs_g": 57.1,
+        "protein_g": 55.4,
+        "fat_g": 33.3,
+        "sat_fat_g": 9.2,
+        "fiber_g": 17.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 344.8
+       },
+       "citations": [
+        "recipe-d03",
+        "dga-06",
+        "niddk_heart-02",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 680,
+        "carbs_g": 56,
+        "protein_g": 49,
+        "fat_g": 28,
+        "fiber_g": 18,
+        "sodium_mg": 200
+       },
+       "computed_nutrients": {
+        "kcal": 726.1,
+        "carbs_g": 57.1,
+        "protein_g": 55.4,
+        "fat_g": 33.3,
+        "sat_fat_g": 9.2,
+        "fiber_g": 17.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 344.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 19992,
+  "output_tokens": 6439,
+  "usd": 0.005219,
+  "llm_calls": 2,
+  "seconds": 28.09,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

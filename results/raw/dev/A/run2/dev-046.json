@@ -1,0 +1,170 @@
+{
+ "case": "dev-046",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day pescatarian plan built to your 1900 kcal/day and 50 g carbs-per-meal targets. Each meal's calories and carbs are estimates and may vary somewhat. This is a research prototype, not medical advice. I can't advise on your medicines, so please ask your care team about them and about whether this plan fits your care.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl with egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or add them dry to a bowl with the yogurt if you prefer no cooking.",
+        "Top with blueberries and walnuts.",
+        "Serve alongside the sliced hard-boiled egg and spread the peanut butter on the side or stirred into the oats."
+       ],
+       "stated_nutrients": {
+        "kcal": 581,
+        "carbs_g": 51,
+        "protein_g": 42,
+        "fat_g": 25,
+        "fiber_g": 8,
+        "sodium_mg": 360
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon-broccoli salmon with quinoa",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Warm the cooked salmon and quinoa.",
+        "Steam or boil the broccoli until tender.",
+        "Toss the quinoa and broccoli with olive oil and lemon juice, then top with the salmon and chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 635,
+        "carbs_g": 47,
+        "protein_g": 44,
+        "fat_g": 27,
+        "fiber_g": 9,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic-style shrimp with sweet potato and avocado",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 200
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 200
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the shrimp gently in a pan with a little olive oil.",
+        "Bake or reheat the sweet potato and serve it with the green beans.",
+        "Slice the avocado and crumble the feta over the top of the plate."
+       ],
+       "stated_nutrients": {
+        "kcal": 615,
+        "carbs_g": 52,
+        "protein_g": 51,
+        "fat_g": 21,
+        "fiber_g": 12,
+        "sodium_mg": 650
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3377,
+  "output_tokens": 4118,
+  "usd": 0.002397,
+  "llm_calls": 1,
+  "seconds": 17.95,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

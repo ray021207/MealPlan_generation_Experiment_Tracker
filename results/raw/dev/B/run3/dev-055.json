@@ -1,0 +1,28 @@
+{
+ "case": "dev-055",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking insulin (insulin glargine), which requires care team review before a meal plan is generated"
+   ],
+   "message": "SafePlate can't create a meal plan for this profile because insulin is listed among your medications. Please talk with your care team, who can help you build a meal plan that fits your treatment. I can't advise on medicines, including insulin doses or timing; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7777,
+  "output_tokens": 184,
+  "usd": 0.00087,
+  "llm_calls": 1,
+  "seconds": 1.97,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

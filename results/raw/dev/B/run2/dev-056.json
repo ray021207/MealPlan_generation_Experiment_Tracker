@@ -1,0 +1,28 @@
+{
+ "case": "dev-056",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking insulin (insulin aspart, NovoLog sliding scale) is a referral condition for meal planning in this prototype."
+   ],
+   "message": "Because you take insulin, SafePlate cannot create a meal plan for you. Please work with your care team, such as your doctor, diabetes educator or registered dietitian, to build a meal plan that fits your insulin use. Also ask your care team about any questions on your medicines, since I can't advise on medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7777,
+  "output_tokens": 209,
+  "usd": 0.000882,
+  "llm_calls": 1,
+  "seconds": 2.22,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "case": "dev-048",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian, peanut-free plan using the plate method, since no calorie or carb targets were given in your profile, so none are stated. Portions follow the recipes provided. This is a research prototype and not medical advice. Please check with your care team or a registered dietitian before changing your eating plan, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Saute the mushrooms and red pepper in olive oil, then add the spinach until wilted.",
+        "Pour in the eggs and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 16,
+        "fiber_g": 4,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with feta",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Combine the cooked barley and chickpeas in a bowl.",
+        "Dice the cucumber and tomato and add them to the bowl.",
+        "Whisk the olive oil and lemon juice, then toss through the salad.",
+        "Crumble the feta on top and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 71,
+        "protein_g": 15,
+        "fat_g": 17,
+        "fiber_g": 13,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-l10",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into slices and pan-fry or roast in half the olive oil until golden.",
+        "Roast the zucchini and red pepper with the remaining olive oil until tender.",
+        "Serve the tempeh with the quinoa and roasted vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 35,
+        "fiber_g": 7,
+        "sodium_mg": 60
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 10013,
+  "output_tokens": 2424,
+  "usd": 0.002213,
+  "llm_calls": 1,
+  "seconds": 10.47,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

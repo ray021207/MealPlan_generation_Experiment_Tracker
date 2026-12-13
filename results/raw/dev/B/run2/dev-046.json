@@ -1,0 +1,207 @@
+{
+ "case": "dev-046",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan targets 1900 kcal per day (about 633 kcal per meal) and 50 g carbs per meal, using the targets in your profile. Nutrient values are estimates, so check them against your food labels. Each meal is pescatarian and has no allergens listed. I can't advise on medicines such as metformin or amlodipine; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, almonds, peanut butter and hard-boiled eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 240
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine the oats, milk and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries and chopped almonds.",
+        "Stir in the peanut butter or spread it on the side.",
+        "Serve with the hard-boiled eggs."
+       ],
+       "stated_nutrients": {
+        "kcal": 634,
+        "carbs_g": 51,
+        "protein_g": 34,
+        "fat_g": 27,
+        "fiber_g": 8,
+        "sodium_mg": 300
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with tuna and almonds",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 100
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 50
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Combine the cooked barley and chickpeas in a bowl.",
+        "Add the chopped cucumber and tomato.",
+        "Toss with the olive oil and lemon juice.",
+        "Top with the crumbled feta, flaked tuna and chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 603,
+        "carbs_g": 52,
+        "protein_g": 42,
+        "fat_g": 30,
+        "fiber_g": 11,
+        "sodium_mg": 550
+       },
+       "citations": [
+        "recipe-l10",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato, bulgur, avocado and walnuts",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 200
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Season the cod with lemon juice and oregano and bake or steam until opaque.",
+        "Steam the zucchini and chop the tomato.",
+        "Warm the bulgur and toss it with the olive oil, zucchini and tomato.",
+        "Serve the cod over the bulgur, topped with sliced avocado and chopped walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 617,
+        "carbs_g": 50,
+        "protein_g": 50,
+        "fat_g": 26,
+        "fiber_g": 15,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "recipe-d07",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7767,
+  "output_tokens": 5312,
+  "usd": 0.003433,
+  "llm_calls": 1,
+  "seconds": 23.65,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,210 @@
+{
+ "case": "dev-030",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day plan built from your 1600 kcal per day and 40 g carbs per meal targets. The meal energy and carbohydrate figures are estimates, so check them against a food database if you need precision. This plan does not change any medicine. Please ask your care team about your medicines and any changes to your meal plan.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with extra whole-wheat toast and avocado",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pan over medium heat.",
+        "Add the mushrooms and pepper and cook until soft, then add the spinach until wilted.",
+        "Pour in the beaten eggs, season with salt and pepper, and stir gently until just set.",
+        "Toast the bread and serve with sliced avocado on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 493,
+        "carbs_g": 42,
+        "protein_g": 25,
+        "fat_g": 24,
+        "fiber_g": 10,
+        "sodium_mg": 520
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-01",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 40
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 20
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "lime_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan until cooked through.",
+        "Warm the black beans and corn.",
+        "Layer rice, romaine, turkey, beans, corn and salsa in a bowl.",
+        "Top with sliced avocado and a squeeze of lime."
+       ],
+       "stated_nutrients": {
+        "kcal": 495,
+        "carbs_g": 42,
+        "protein_g": 45,
+        "fat_g": 14,
+        "fiber_g": 10,
+        "sodium_mg": 380
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and pepper until soft.",
+        "Add the turkey and brown it.",
+        "Stir in the beans, tomatoes, chili powder and cumin.",
+        "Simmer for about 20 minutes until thick."
+       ],
+       "stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 18,
+        "fiber_g": 14,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "niddk_heart-02"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7798,
+  "output_tokens": 3081,
+  "usd": 0.00232,
+  "llm_calls": 1,
+  "seconds": 13.5,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,183 @@
+{
+ "case": "dev-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate, with a high-protein emphasis as requested. It is a research prototype, not medical advice. Please check it with your care team before making changes to your diet.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Berry almond overnight oats with Greek yogurt",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 15
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine the oats, chia seeds and cinnamon in a jar.",
+        "Add the yogurt and stir well.",
+        "Cover and refrigerate overnight.",
+        "Top with blueberries and almonds before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 476,
+        "carbs_g": 54,
+        "protein_g": 32,
+        "fat_g": 16,
+        "fiber_g": 13,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa power bowl",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Place the warm lentils and quinoa in a bowl.",
+        "Add the spinach, sliced pepper and cucumber.",
+        "Whisk the olive oil, lemon juice and black pepper, then pour over the bowl and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 380,
+        "carbs_g": 60,
+        "protein_g": 20,
+        "fat_g": 8,
+        "fiber_g": 18,
+        "sodium_mg": 25
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic soy tofu with roasted broccoli and sweet potato",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Press the tofu, cut it into cubes and pan-fry in the olive oil until golden.",
+        "Stir in the minced garlic and grated ginger, then add the soy sauce.",
+        "Serve with steamed broccoli and baked sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 500,
+        "carbs_g": 47,
+        "protein_g": 38,
+        "fat_g": 22,
+        "fiber_g": 9,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3370,
+  "output_tokens": 2734,
+  "usd": 0.001704,
+  "llm_calls": 1,
+  "seconds": 11.41,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

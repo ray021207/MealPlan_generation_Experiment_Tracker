@@ -1,0 +1,245 @@
+{
+ "case": "dev-042",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegan, high-protein plan built on the plate method, since no calorie or carb targets were given, so none are stated. Nutrient values are estimates. Please review the plan with your care team, especially before changing how you eat alongside your medicines. This is a research prototype and not medical advice.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Slice the banana and stir it in.",
+        "Spoon the peanut butter on top and serve warm."
+       ],
+       "stated_nutrients": {
+        "kcal": 402.7,
+        "carbs_g": 56.7,
+        "protein_g": 15.8,
+        "fat_g": 14.0,
+        "sat_fat_g": 2.5,
+        "fiber_g": 7.6,
+        "sugar_g": 17.3,
+        "sodium_mg": 107.5
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 403,
+        "carbs_g": 57,
+        "protein_g": 16,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "computed_nutrients": {
+        "kcal": 402.7,
+        "carbs_g": 56.7,
+        "protein_g": 15.8,
+        "fat_g": 14.0,
+        "sat_fat_g": 2.5,
+        "fiber_g": 7.6,
+        "sugar_g": 17.3,
+        "sodium_mg": 107.5
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea bowl with brown rice and tahini",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 140
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "tahini",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Place the brown rice in a bowl.",
+        "Top with chickpeas, chopped cucumber, tomato and spinach.",
+        "Whisk the tahini with lemon juice and a splash of water, then drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 470.8,
+        "carbs_g": 73.4,
+        "protein_g": 19.5,
+        "fat_g": 13.0,
+        "sat_fat_g": 1.8,
+        "fiber_g": 15.3,
+        "sugar_g": 10.0,
+        "sodium_mg": 59.0
+       },
+       "citations": [
+        "recipe-l04",
+        "niddk_healthy_living-03",
+        "dga-13"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 471,
+        "carbs_g": 73,
+        "protein_g": 20,
+        "fat_g": 12,
+        "fiber_g": 15,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 470.8,
+        "carbs_g": 73.4,
+        "protein_g": 19.5,
+        "fat_g": 13.0,
+        "sat_fat_g": 1.8,
+        "fiber_g": 15.3,
+        "sugar_g": 10.0,
+        "sodium_mg": 59.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu, then stir-fry in canola oil until golden.",
+        "Add garlic, ginger, pepper and mushrooms and cook for 3 minutes.",
+        "Add broccoli and the low-sodium soy sauce, stir for 2 minutes, and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520.8,
+        "carbs_g": 51.9,
+        "protein_g": 35.1,
+        "fat_g": 23.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 10.8,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.8
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 52,
+        "protein_g": 35,
+        "fat_g": 22,
+        "fiber_g": 11,
+        "sodium_mg": 650
+       },
+       "computed_nutrients": {
+        "kcal": 520.8,
+        "carbs_g": 51.9,
+        "protein_g": 35.1,
+        "fat_g": 23.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 10.8,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8643,
+  "output_tokens": 2281,
+  "usd": 0.002005,
+  "llm_calls": 1,
+  "seconds": 10.3,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

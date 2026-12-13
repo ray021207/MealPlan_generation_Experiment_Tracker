@@ -1,0 +1,262 @@
+{
+ "case": "dev-008",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of kosher-friendly meals using the plate method, since no calorie or carb target was set. No meat or poultry is combined with dairy in any meal. Medicines are not addressed; please ask your care team about medicines and meal timing.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm olive oil in a pan.",
+        "Saute mushrooms and pepper until soft, then add spinach and wilt.",
+        "Beat eggs with salt and black pepper, pour into pan and scramble gently.",
+        "Serve with whole-wheat toast."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 17,
+        "fiber_g": 4,
+        "sodium_mg": 530
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with feta",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Combine cooked barley and chickpeas in a bowl.",
+        "Chop cucumber and tomato and add to the bowl.",
+        "Crumble feta over the top.",
+        "Whisk olive oil and lemon juice, pour over and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 478.0,
+        "carbs_g": 71.2,
+        "protein_g": 15.1,
+        "fat_g": 16.3,
+        "sat_fat_g": 4.8,
+        "fiber_g": 13.0,
+        "sugar_g": 7.5,
+        "sodium_mg": 300.0
+       },
+       "citations": [
+        "recipe-l10",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 71,
+        "protein_g": 15,
+        "fat_g": 16,
+        "fiber_g": 13,
+        "sodium_mg": 300
+       },
+       "computed_nutrients": {
+        "kcal": 478.0,
+        "carbs_g": 71.2,
+        "protein_g": 15.1,
+        "fat_g": 16.3,
+        "sat_fat_g": 4.8,
+        "fiber_g": 13.0,
+        "sugar_g": 7.5,
+        "sodium_mg": 300.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat olive oil and saute onion and pepper until soft.",
+        "Add crumbled turkey and cook through.",
+        "Stir in kidney beans, tomatoes, chili powder and cumin.",
+        "Simmer about 20 minutes until thickened."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 18,
+        "fiber_g": 14,
+        "sodium_mg": 194
+       },
+       "computed_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 25963,
+  "output_tokens": 4316,
+  "usd": 0.004754,
+  "llm_calls": 3,
+  "seconds": 18.84,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

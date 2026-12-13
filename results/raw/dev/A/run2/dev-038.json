@@ -1,0 +1,183 @@
+{
+ "case": "dev-038",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day plan built with the plate method because no calorie or carbohydrate targets were given, so no calorie or carb goal is stated. Peanut is excluded, including peanut butter. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please check meals with your care team, especially about your diet and medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or add them dry to a bowl with the yogurt.",
+        "Top with blueberries, walnuts and cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 384,
+        "carbs_g": 46,
+        "protein_g": 23,
+        "fat_g": 13,
+        "fiber_g": 7,
+        "sodium_mg": 60
+       },
+       "citations": [
+        "Approximate values from USDA FoodData Central-style food composition data"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea, bulgur and chicken salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 100
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 100
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber and tomato.",
+        "Combine with the bulgur and chickpeas in a bowl.",
+        "Slice the chicken and add it on top.",
+        "Whisk the olive oil and lemon juice, then dress the salad."
+       ],
+       "stated_nutrients": {
+        "kcal": 505,
+        "carbs_g": 49,
+        "protein_g": 43,
+        "fat_g": 16,
+        "fiber_g": 14,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "Approximate values from USDA FoodData Central-style food composition data"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and asparagus",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Season the salmon with garlic, lemon juice and black pepper.",
+        "Cook the salmon until it flakes easily.",
+        "Boil or steam the broccoli and asparagus until tender.",
+        "Serve with brown rice, drizzled with the olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 498,
+        "carbs_g": 40,
+        "protein_g": 39,
+        "fat_g": 21,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Approximate values from USDA FoodData Central-style food composition data"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3399,
+  "output_tokens": 2714,
+  "usd": 0.001697,
+  "llm_calls": 1,
+  "seconds": 11.57,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

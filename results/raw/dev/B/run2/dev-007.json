@@ -1,0 +1,200 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan uses your calorie target (about 533 kcal per meal, split evenly across three meals) and your carbohydrate target (about 45 g per meal). It avoids milk and all milk-derived foods because of your milk allergy, and it contains no pork, following halal. It doesn't cover medicines; for questions about your medicines, please ask your care team. This is a research prototype, not medical advice.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with baked sweet potato and almonds",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 180
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 160
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a bowl.",
+        "Warm the olive oil in a pan and soften the chopped onion for about 3 minutes.",
+        "Add the tofu, cumin and black pepper and cook for 5 minutes, stirring.",
+        "Stir in the spinach until wilted.",
+        "Serve with the baked sweet potato and sprinkle the almonds on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 555,
+        "carbs_g": 46,
+        "protein_g": 35,
+        "fat_g": 24,
+        "fiber_g": 10,
+        "sodium_mg": 30
+       },
+       "citations": [
+        "recipe-b04",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan over medium heat until cooked through.",
+        "Warm the black beans and corn.",
+        "Layer the brown rice, romaine, turkey, beans and corn in a bowl.",
+        "Top with salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 514,
+        "carbs_g": 46,
+        "protein_g": 40,
+        "fat_g": 16,
+        "fiber_g": 11,
+        "sodium_mg": 60
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and red pepper until soft.",
+        "Add the turkey and cook until browned.",
+        "Stir in the kidney beans, tomatoes, chili powder and cumin.",
+        "Simmer for 20 minutes until thick."
+       ],
+       "stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 16,
+        "fiber_g": 14,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "recipe-d03",
+        "dga-09",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9264,
+  "output_tokens": 3652,
+  "usd": 0.002752,
+  "llm_calls": 1,
+  "seconds": 15.52,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

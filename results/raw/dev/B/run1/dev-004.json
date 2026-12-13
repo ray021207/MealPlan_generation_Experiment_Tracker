@@ -1,0 +1,213 @@
+{
+ "case": "dev-004",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your 2200 kcal/day and 60 g carbs-per-meal targets. Nutrient values are rough estimates from the recipes, so check them against a food label or dietitian if precision matters. This is a research prototype, not medical advice. Ask your care team about any questions on your medicines or your diet.",
+   "targets_used": {
+    "calories_per_day": 2200,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, almonds and a boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 250
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Mix oats, milk, yogurt, chia seeds and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries, almonds and peanut butter.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 693,
+        "carbs_g": 58,
+        "protein_g": 45,
+        "fat_g": 25,
+        "fiber_g": 9,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and feta",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Cook the turkey until no longer pink and warm the black beans.",
+        "Layer romaine, brown rice, beans, corn and turkey in a bowl.",
+        "Top with salsa, sliced avocado and crumbled feta."
+       ],
+       "stated_nutrients": {
+        "kcal": 690,
+        "carbs_g": 61,
+        "protein_g": 53,
+        "fat_g": 22,
+        "fiber_g": 13,
+        "sodium_mg": 550
+       },
+       "citations": [
+        "recipe-l05",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice and almonds",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 12
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 160
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a pan and add garlic and ginger for 30 seconds.",
+        "Add the vegetables and stir-fry until tender-crisp.",
+        "Add the sliced chicken and low-sodium soy sauce and heat through.",
+        "Serve over brown rice and scatter almonds on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 717,
+        "carbs_g": 61,
+        "protein_g": 65,
+        "fat_g": 27,
+        "fiber_g": 9,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-05",
+        "dga-09"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7783,
+  "output_tokens": 4218,
+  "usd": 0.002887,
+  "llm_calls": 1,
+  "seconds": 17.53,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

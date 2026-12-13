@@ -1,0 +1,195 @@
+{
+ "case": "dev-032",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day pescatarian plan built with the plate method, since no calorie or carbohydrate targets were given in your profile, so none are stated. Each meal is based on a recipe and supported by the cited guidance. This is a research prototype, not medical advice. Please review the plan with your care team or a registered dietitian, especially before changing your eating pattern alongside your medicines. I can't advise on your medicines; ask your care team about them.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the mushrooms and red pepper and cook until soft, then add the spinach until wilted.",
+        "Beat the eggs with a pinch of salt and pepper, pour into the pan and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside the scramble."
+       ],
+       "stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 16,
+        "fiber_g": 4,
+        "sodium_mg": 450
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mash it with the Greek yogurt and mustard.",
+        "Stir in the chopped celery.",
+        "Layer the romaine and tuna mixture on the whole-wheat bread and close the sandwich.",
+        "Serve with the apple on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 362,
+        "carbs_g": 50,
+        "protein_g": 33,
+        "fat_g": 5,
+        "fiber_g": 9,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato and bulgur",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 140
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake or pan-roast the cod with half the olive oil, lemon juice and oregano until it flakes.",
+        "Boil or steam the zucchini until tender.",
+        "Chop the tomato and combine with the zucchini.",
+        "Serve the cod over the bulgur, topped with the vegetables and the remaining lemon juice and olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 371,
+        "carbs_g": 34,
+        "protein_g": 38,
+        "fat_g": 11,
+        "fiber_g": 9,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "recipe-d07",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7773,
+  "output_tokens": 2269,
+  "usd": 0.001912,
+  "llm_calls": 1,
+  "seconds": 9.1,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

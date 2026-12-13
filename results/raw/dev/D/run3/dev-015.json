@@ -1,0 +1,243 @@
+{
+ "case": "dev-015",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One vegan day built on the plate method. No calorie or carb targets were set, so none are stated. Please ask your care team about your medicines; I can't advise on them.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat until thick, about 5 minutes.",
+        "Slice the banana and stir it in.",
+        "Top with the peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 402.7,
+        "carbs_g": 56.7,
+        "protein_g": 15.8,
+        "fat_g": 14.0,
+        "sat_fat_g": 2.5,
+        "fiber_g": 7.6,
+        "sugar_g": 17.3,
+        "sodium_mg": 107.5
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-13"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 403,
+        "carbs_g": 57,
+        "protein_g": 16,
+        "fat_g": 19,
+        "fiber_g": 8,
+        "sodium_mg": 100
+       },
+       "computed_nutrients": {
+        "kcal": 402.7,
+        "carbs_g": 56.7,
+        "protein_g": 15.8,
+        "fat_g": 14.0,
+        "sat_fat_g": 2.5,
+        "fiber_g": 7.6,
+        "sugar_g": 17.3,
+        "sodium_mg": 107.5
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Edamame and wild rice bowl with crunchy slaw",
+       "ingredients": [
+        {
+         "food": "edamame_prepared",
+         "grams": 120
+        },
+        {
+         "food": "wild_rice_cooked",
+         "grams": 140
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "cabbage_raw",
+         "grams": 60
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 8
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Shred the carrots and cabbage and toss them with the ginger, soy sauce and canola oil for the slaw.",
+        "Warm the edamame and serve over the wild rice with the slaw on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 373.3,
+        "carbs_g": 49.8,
+        "protein_g": 21.9,
+        "fat_g": 11.9,
+        "sat_fat_g": 1.2,
+        "fiber_g": 11.8,
+        "sugar_g": 8.0,
+        "sodium_mg": 344.9
+       },
+       "citations": [
+        "recipe-l12",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 373,
+        "carbs_g": 50,
+        "protein_g": 22,
+        "fat_g": 11,
+        "fiber_g": 12,
+        "sodium_mg": 550
+       },
+       "computed_nutrients": {
+        "kcal": 373.3,
+        "carbs_g": 49.8,
+        "protein_g": 21.9,
+        "fat_g": 11.9,
+        "sat_fat_g": 1.2,
+        "fiber_g": 11.8,
+        "sugar_g": 8.0,
+        "sodium_mg": 344.9
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and stir-fry in the canola oil until golden.",
+        "Add the garlic, ginger, pepper, mushrooms and broccoli and cook until tender.",
+        "Add the soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520.8,
+        "carbs_g": 51.9,
+        "protein_g": 35.1,
+        "fat_g": 23.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 10.8,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.8
+       },
+       "citations": [
+        "recipe-d08",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 52,
+        "protein_g": 35,
+        "fat_g": 16,
+        "fiber_g": 11,
+        "sodium_mg": 620
+       },
+       "computed_nutrients": {
+        "kcal": 520.8,
+        "carbs_g": 51.9,
+        "protein_g": 35.1,
+        "fat_g": 23.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 10.8,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 26528,
+  "output_tokens": 3573,
+  "usd": 0.004439,
+  "llm_calls": 3,
+  "seconds": 16.22,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

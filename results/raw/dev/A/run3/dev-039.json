@@ -1,0 +1,151 @@
+{
+ "case": "dev-039",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb targets were given, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and states no calorie or carb goal. All foods are halal (no pork). This is a research prototype, not medical advice. For medicine questions, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt with blueberries, almonds and chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with blueberries, almonds and chia seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 257,
+        "carbs_g": 23,
+        "protein_g": 21,
+        "fat_g": 10,
+        "fiber_g": 6,
+        "sodium_mg": 60
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken, quinoa and broccoli bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the quinoa and broccoli.",
+        "Slice the chicken and place it over the quinoa and broccoli.",
+        "Drizzle with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 459,
+        "carbs_g": 40,
+        "protein_g": 45,
+        "fat_g": 13,
+        "fiber_g": 6,
+        "sodium_mg": 120
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Spiced lentils with sweet potato and spinach",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the lentils with the cumin and minced garlic in the olive oil.",
+        "Serve with the baked sweet potato.",
+        "Wilt the spinach into the lentils or serve on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 371,
+        "carbs_g": 64,
+        "protein_g": 18,
+        "fat_g": 6,
+        "fiber_g": 17,
+        "sodium_mg": 30
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3380,
+  "output_tokens": 2282,
+  "usd": 0.001479,
+  "llm_calls": 1,
+  "seconds": 9.48,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

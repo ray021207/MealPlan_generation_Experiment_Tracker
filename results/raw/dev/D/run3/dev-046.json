@@ -1,0 +1,260 @@
+{
+ "case": "dev-046",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of pescatarian meals scaled to your calorie and carbs-per-meal targets. This is a research prototype, not medical advice; please check the plan with your care team or a registered dietitian. I can't advise on your medicines; ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, almonds and egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 100
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "almonds",
+         "grams": 25
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries and almonds.",
+        "Serve with the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 587.2,
+        "carbs_g": 54.5,
+        "protein_g": 28.7,
+        "fat_g": 30.0,
+        "sat_fat_g": 5.7,
+        "fiber_g": 12.9,
+        "sugar_g": 15.3,
+        "sodium_mg": 173.1
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 587,
+        "carbs_g": 54.5,
+        "protein_g": 28.7,
+        "fat_g": 30.0,
+        "fiber_g": 12.9,
+        "sodium_mg": 173
+       },
+       "computed_nutrients": {
+        "kcal": 587.2,
+        "carbs_g": 54.5,
+        "protein_g": 28.7,
+        "fat_g": 30.0,
+        "sat_fat_g": 5.7,
+        "fiber_g": 12.9,
+        "sugar_g": 15.3,
+        "sodium_mg": 173.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with romaine and an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 170
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Mash tuna with yogurt, mustard and chopped celery.",
+        "Spread on toast with romaine and sliced avocado.",
+        "Serve with the apple; drizzle olive oil over the romaine."
+       ],
+       "stated_nutrients": {
+        "kcal": 603.2,
+        "carbs_g": 53.0,
+        "protein_g": 47.6,
+        "fat_g": 24.2,
+        "sat_fat_g": 3.7,
+        "fiber_g": 10.6,
+        "sugar_g": 17.9,
+        "sodium_mg": 838.8
+       },
+       "citations": [
+        "recipe-l03",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 603,
+        "carbs_g": 53,
+        "protein_g": 47.6,
+        "fat_g": 24.2,
+        "fiber_g": 10.6,
+        "sodium_mg": 839
+       },
+       "computed_nutrients": {
+        "kcal": 603.2,
+        "carbs_g": 53.0,
+        "protein_g": 47.6,
+        "fat_g": 24.2,
+        "sat_fat_g": 3.7,
+        "fiber_g": 10.6,
+        "sugar_g": 17.9,
+        "sodium_mg": 838.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato, bulgur and pumpkin seeds",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 180
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 200
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Roast or bake cod with lemon juice and oregano.",
+        "Steam zucchini and saut\u00e9 with tomato in half the olive oil.",
+        "Serve over bulgur, topped with pumpkin seeds and remaining olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 582.2,
+        "carbs_g": 46.5,
+        "protein_g": 54.0,
+        "fat_g": 22.0,
+        "sat_fat_g": 3.5,
+        "fiber_g": 12.5,
+        "sugar_g": 4.9,
+        "sodium_mg": 159.6
+       },
+       "citations": [
+        "recipe-d07",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 582,
+        "carbs_g": 47,
+        "protein_g": 54,
+        "fat_g": 22,
+        "fiber_g": 13,
+        "sodium_mg": 160
+       },
+       "computed_nutrients": {
+        "kcal": 582.2,
+        "carbs_g": 46.5,
+        "protein_g": 54.0,
+        "fat_g": 22.0,
+        "sat_fat_g": 3.5,
+        "fiber_g": 12.5,
+        "sugar_g": 4.9,
+        "sodium_mg": 159.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 59385,
+  "output_tokens": 8423,
+  "usd": 0.01015,
+  "llm_calls": 5,
+  "seconds": 33.62,
+  "retries": 1,
+  "agent_steps": 4,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

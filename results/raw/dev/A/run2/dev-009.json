@@ -1,0 +1,160 @@
+{
+ "case": "dev-009",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goal is stated. These meals are quick to prepare. Nutrient values are rough estimates. This is a research prototype, not medical advice, and it does not cover your medicines. Ask your care team for any medication questions or for personal carb or calorie goals.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt berry oat bowl",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Stir in the dry oats and let sit 5 minutes, or eat as is.",
+        "Top with blueberries, almonds and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 400,
+        "carbs_g": 48,
+        "protein_g": 28,
+        "fat_g": 11.5,
+        "fiber_g": 7.5,
+        "sodium_mg": 70
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken hummus veggie wrap",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "whole_wheat_tortilla",
+         "grams": 60
+        },
+        {
+         "food": "hummus",
+         "grams": 30
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Spread hummus over the tortilla.",
+        "Layer sliced chicken, romaine, tomato and cucumber.",
+        "Roll tightly and cut in half."
+       ],
+       "stated_nutrients": {
+        "kcal": 475,
+        "carbs_g": 44,
+        "protein_g": 44,
+        "fat_g": 12,
+        "fiber_g": 11,
+        "sodium_mg": 520
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon garlic salmon with broccoli and brown rice",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the salmon with the garlic and lemon juice.",
+        "Steam the broccoli until tender.",
+        "Warm the brown rice and serve everything together, drizzled with the olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 465,
+        "carbs_g": 34,
+        "protein_g": 37,
+        "fat_g": 20,
+        "fiber_g": 6,
+        "sodium_mg": 95
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3394,
+  "output_tokens": 2335,
+  "usd": 0.001507,
+  "llm_calls": 1,
+  "seconds": 9.64,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

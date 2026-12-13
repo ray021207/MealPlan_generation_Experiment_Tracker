@@ -1,0 +1,194 @@
+{
+ "case": "dev-001",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb targets were given, so this plan uses the plate method (half non-starchy vegetables, a quarter high-fiber carbohydrate, a quarter protein) and states no calorie or carb goal. This is a research prototype, not medical advice. Please review the plan with your care team or a registered dietitian, especially before changing how you eat alongside your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with a pinch of salt and black pepper.",
+        "Warm the olive oil in a pan and cook the mushrooms and bell pepper for about 3 minutes.",
+        "Add the spinach and stir until wilted, then pour in the eggs and scramble until set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 18,
+        "fiber_g": 4,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Warm the cooked turkey in a pan over medium heat.",
+        "Warm the black beans and corn together.",
+        "Build the bowl with brown rice and romaine, then add the turkey, beans, corn and salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 464,
+        "carbs_g": 56,
+        "protein_g": 38,
+        "fat_g": 12,
+        "fiber_g": 12,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the olive oil and soften the onion and bell pepper for about 5 minutes.",
+        "Add the turkey, chili powder and cumin and cook until heated through.",
+        "Stir in the tomatoes and kidney beans and simmer for 15 minutes.",
+        "Serve hot."
+       ],
+       "stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 15,
+        "fiber_g": 14,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-01",
+        "dga-07"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7756,
+  "output_tokens": 1908,
+  "usd": 0.00173,
+  "llm_calls": 1,
+  "seconds": 8.16,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

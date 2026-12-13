@@ -1,0 +1,163 @@
+{
+ "case": "dev-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your 2000 kcal per day and 60 g carbs per meal targets. Nutrient values are estimates. This is a research prototype, not medical advice, so please review the plan with your care team.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and yogurt bowl with walnuts and peanut butter",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 80
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or milk until soft, or soak them overnight.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add the walnuts and swirl in the peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 615,
+        "carbs_g": 65,
+        "protein_g": 37,
+        "fat_g": 24,
+        "fiber_g": 9,
+        "sodium_mg": 80
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and quinoa power salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 220
+        },
+        {
+         "food": "kale_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool slightly.",
+        "Massage the chopped kale with a little of the olive oil and lemon juice.",
+        "Dice the pepper and cucumber and add them with the quinoa.",
+        "Slice the chicken and place it on top.",
+        "Dress with the remaining olive oil and lemon juice, then season with black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 649,
+        "carbs_g": 56,
+        "protein_g": 57,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 250
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut it into pieces.",
+        "Steam or boil the broccoli until tender.",
+        "Cook the salmon, then drizzle it with olive oil, lemon juice and minced garlic.",
+        "Serve the salmon with the sweet potato and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 616,
+        "carbs_g": 59,
+        "protein_g": 41,
+        "fat_g": 24,
+        "fiber_g": 10,
+        "sodium_mg": 100
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3378,
+  "output_tokens": 2939,
+  "usd": 0.001807,
+  "llm_calls": 1,
+  "seconds": 12.8,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "case": "dev-001",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile has no calorie or carbohydrate targets, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goal is stated. Nutrient values are rough estimates. This is a research prototype, not medical advice, so check changes to your eating plan with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Berry oat yogurt bowl",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Stir the chia seeds into the yogurt and let it sit for 5 minutes.",
+        "Top with the oats, raspberries and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 48,
+        "protein_g": 28,
+        "fat_g": 7,
+        "fiber_g": 13,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken chickpea salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 100
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 150
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Chop the romaine, tomato and cucumber and place in a bowl.",
+        "Slice the chicken and add it with the chickpeas.",
+        "Whisk the olive oil, lemon juice and pepper, then toss everything together."
+       ],
+       "stated_nutrients": {
+        "kcal": 442,
+        "carbs_g": 34,
+        "protein_g": 38,
+        "fat_g": 16,
+        "fiber_g": 10,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon garlic salmon with brown rice and green vegetables",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 75
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the salmon in a pan with half the olive oil and the garlic, then finish with lemon juice and pepper.",
+        "Steam or boil the broccoli and green beans until tender.",
+        "Serve the salmon with the brown rice and vegetables, drizzled with the remaining olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 462,
+        "carbs_g": 34,
+        "protein_g": 38,
+        "fat_g": 20,
+        "fiber_g": 9,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3360,
+  "output_tokens": 2966,
+  "usd": 0.001819,
+  "llm_calls": 1,
+  "seconds": 12.7,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

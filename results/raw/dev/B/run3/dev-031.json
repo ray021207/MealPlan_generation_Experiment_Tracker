@@ -1,0 +1,194 @@
+{
+ "case": "dev-031",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb targets were given, so this plan uses the plate method: about half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal, with no calorie or carb goal stated. It avoids egg and milk (including dairy such as cheese and yogurt) and keeps to a vegetarian diet. This is a research prototype, not medical advice. For medicine questions, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with soymilk",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat until thick, about 5 minutes.",
+        "Slice the banana and stir it in.",
+        "Top with the peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 403,
+        "carbs_g": 57,
+        "protein_g": 16,
+        "fat_g": 16,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 the onion, carrot and celery in the olive oil for about 5 minutes.",
+        "Add the tomatoes, cumin, lentils and 2 cups of water. Simmer 15 minutes.",
+        "Stir in the spinach until wilted and season with the salt."
+       ],
+       "stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 10,
+        "fiber_g": 20,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "recipe-l02",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-13"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu, then pan-fry it in the canola oil until golden.",
+        "Add the garlic, ginger, pepper and mushrooms and stir-fry for 3 minutes.",
+        "Add the broccoli and soy sauce, toss, and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 52,
+        "protein_g": 35,
+        "fat_g": 19,
+        "fiber_g": 11,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-d08",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 10017,
+  "output_tokens": 2646,
+  "usd": 0.002325,
+  "llm_calls": 1,
+  "seconds": 11.01,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

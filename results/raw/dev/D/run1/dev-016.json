@@ -1,0 +1,265 @@
+{
+ "case": "dev-016",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of meals built on plate-method guidance; no calorie or carb targets were given, so none are set. Each meal is a home-cooked version of a recipe from the provided set, with vegetables, protein and high-fiber carbohydrate. Sodium is kept moderate by using salt sparingly and low-sodium soy sauce.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Saute mushrooms and red pepper in olive oil, then add spinach until wilted.",
+        "Pour in the eggs and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 19,
+        "fiber_g": 4,
+        "sodium_mg": 550
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and mix with Greek yogurt, mustard and diced celery.",
+        "Spread the egg salad on the whole-wheat bread.",
+        "Serve with cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 391.5,
+        "carbs_g": 41.6,
+        "protein_g": 25.8,
+        "fat_g": 13.6,
+        "sat_fat_g": 3.9,
+        "fiber_g": 6.8,
+        "sugar_g": 9.6,
+        "sodium_mg": 567.5
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 392,
+        "carbs_g": 42,
+        "protein_g": 26,
+        "fat_g": 14,
+        "fiber_g": 7,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 391.5,
+        "carbs_g": 41.6,
+        "protein_g": 25.8,
+        "fat_g": 13.6,
+        "sat_fat_g": 3.9,
+        "fiber_g": 6.8,
+        "sugar_g": 9.6,
+        "sodium_mg": 567.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Heat canola oil and stir-fry garlic and ginger briefly.",
+        "Add chicken, broccoli, red pepper and mushrooms and cook until tender.",
+        "Season with low-sodium soy sauce.",
+        "Serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 52,
+        "protein_g": 47,
+        "fat_g": 15,
+        "fiber_g": 8,
+        "sodium_mg": 650
+       },
+       "computed_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 26326,
+  "output_tokens": 4032,
+  "usd": 0.004649,
+  "llm_calls": 3,
+  "seconds": 18.15,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

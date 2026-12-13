@@ -1,0 +1,171 @@
+{
+ "case": "dev-033",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is one day of meals that matches your 2200 kcal/day target (about 733 kcal per meal) and your 60 g carbs-per-meal target. Nutrient values are estimates from standard food composition values, and portions may vary. This is a research prototype, not medical advice. Please keep taking your medicines as your care team directs and talk with them before changing your eating plan.",
+   "targets_used": {
+    "calories_per_day": 2200,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oatmeal with Greek yogurt, blueberries, walnuts and peanut butter",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or as directed on the package, then let them cool slightly.",
+        "Spoon the oats into a bowl and top with the Greek yogurt.",
+        "Add the blueberries, walnuts and peanut butter.",
+        "Serve the two hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 717,
+        "carbs_g": 61,
+        "protein_g": 45,
+        "fat_g": 32,
+        "fiber_g": 9.5,
+        "sodium_mg": 220
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, brown rice and black bean bowl with broccoli",
+       "ingredients": [
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 170
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the brown rice and black beans.",
+        "Slice the roasted chicken breast.",
+        "Steam or warm the broccoli.",
+        "Arrange the rice, beans, chicken and broccoli in a bowl.",
+        "Drizzle with the olive oil and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 677,
+        "carbs_g": 61,
+        "protein_g": 67,
+        "fat_g": 18,
+        "fiber_g": 12,
+        "sodium_mg": 170
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Salmon with whole wheat pasta and spinach marinara",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 170
+        },
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 180
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 10
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Cook the whole wheat pasta according to package directions and drain.",
+        "Warm the marinara sauce and stir in the raw spinach until wilted.",
+        "Flake or serve the salmon alongside the pasta.",
+        "Top the pasta with the sauce and sprinkle with parmesan.",
+        "Serve with the raw carrot sticks on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 707,
+        "carbs_g": 63,
+        "protein_g": 50,
+        "fat_g": 27,
+        "fiber_g": 12,
+        "sodium_mg": 540
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3385,
+  "output_tokens": 4477,
+  "usd": 0.002577,
+  "llm_calls": 1,
+  "seconds": 20.02,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

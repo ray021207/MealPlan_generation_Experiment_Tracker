@@ -1,0 +1,142 @@
+{
+ "case": "dev-047",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate, with no calorie or carb goal stated. Milk and dairy are left out because of your milk allergy. The nutrient values are rough estimates. This is a research prototype, not medical advice, and I can't advise on your medicines; please ask your care team about your diabetes plan and any changes to your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg and blueberry oatmeal bowl",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        }
+       ],
+       "steps": [
+        "Cook the oats in water on the stove until soft, about 5 minutes.",
+        "Slice the hard-boiled eggs and place them alongside the oats.",
+        "Top the oats with the blueberries and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 353,
+        "carbs_g": 39,
+        "protein_g": 18,
+        "fat_g": 15,
+        "fiber_g": 6,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken with quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the sliced chicken breast.",
+        "Steam or boil the broccoli until tender.",
+        "Combine the quinoa, broccoli and chicken in a bowl.",
+        "Drizzle with olive oil and lemon juice and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 421,
+        "carbs_g": 33,
+        "protein_g": 45,
+        "fat_g": 11,
+        "fiber_g": 6,
+        "sodium_mg": 90
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft.",
+        "Cook the salmon until it flakes easily.",
+        "Boil the green beans until tender.",
+        "Plate everything together and drizzle the olive oil over the vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 464,
+        "carbs_g": 38,
+        "protein_g": 33,
+        "fat_g": 19,
+        "fiber_g": 7,
+        "sodium_mg": 80
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3390,
+  "output_tokens": 1915,
+  "usd": 0.001296,
+  "llm_calls": 1,
+  "seconds": 8.18,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

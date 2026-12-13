@@ -1,0 +1,180 @@
+{
+ "case": "dev-011",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb targets were given, so this plan uses the plate method: about half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal. It contains no wheat and follows a gluten-free diet. The nutrient values are estimates. This is a research prototype, not medical advice, so please review the plan with your care team or a registered dietitian, especially before changing your eating pattern.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine the oats, milk, chia seeds and cinnamon in a jar.",
+        "Stir well, cover and refrigerate overnight.",
+        "In the morning, top with the blueberries and eat cold."
+       ],
+       "stated_nutrients": {
+        "kcal": 348,
+        "carbs_g": 56,
+        "protein_g": 15,
+        "fat_g": 7,
+        "fiber_g": 10,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "recipe-b01",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Warm the cooked turkey and black beans together.",
+        "Spoon over the brown rice.",
+        "Top with chopped romaine, corn and salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 464,
+        "carbs_g": 56,
+        "protein_g": 38,
+        "fat_g": 12,
+        "fiber_g": 12,
+        "sodium_mg": 380
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and soften the onion and bell pepper.",
+        "Add the turkey and cook through.",
+        "Stir in the beans, tomatoes, chili powder and cumin.",
+        "Simmer about 20 minutes until thick."
+       ],
+       "stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 14,
+        "fiber_g": 14,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-09"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9184,
+  "output_tokens": 1942,
+  "usd": 0.001889,
+  "llm_calls": 1,
+  "seconds": 8.23,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

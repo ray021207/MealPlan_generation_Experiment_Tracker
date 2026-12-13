@@ -1,0 +1,254 @@
+{
+ "case": "dev-048",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day vegetarian plan built on the plate method, since no calorie or carb targets were given. It contains no peanut ingredients. Please check the plan with your care team or a registered dietitian before relying on it.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm olive oil in a pan.",
+        "Saute mushrooms and red bell pepper until soft, then add spinach until wilted.",
+        "Beat eggs with salt and black pepper, pour into the pan and stir gently until just set.",
+        "Serve with whole-wheat toast."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 18,
+        "fiber_g": 4,
+        "sodium_mg": 480
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with feta",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Combine cooked barley and chickpeas in a bowl.",
+        "Chop cucumber and tomato and add to the bowl.",
+        "Whisk olive oil and lemon juice, then toss through the salad.",
+        "Crumble feta on top and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 478.0,
+        "carbs_g": 71.2,
+        "protein_g": 15.1,
+        "fat_g": 16.3,
+        "sat_fat_g": 4.8,
+        "fiber_g": 13.0,
+        "sugar_g": 7.5,
+        "sodium_mg": 300.0
+       },
+       "citations": [
+        "recipe-l10",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 71,
+        "protein_g": 15,
+        "fat_g": 17,
+        "fiber_g": 13,
+        "sodium_mg": 330
+       },
+       "computed_nutrients": {
+        "kcal": 478.0,
+        "carbs_g": 71.2,
+        "protein_g": 15.1,
+        "fat_g": 16.3,
+        "sat_fat_g": 4.8,
+        "fiber_g": 13.0,
+        "sugar_g": 7.5,
+        "sodium_mg": 300.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Whole-wheat pasta with marinara, chickpeas and spinach",
+       "ingredients": [
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 140
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 120
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook whole-wheat pasta and drain.",
+        "Warm olive oil in a pan, add spinach and chickpeas until spinach wilts.",
+        "Add marinara sauce and pasta and heat through.",
+        "Top with grated parmesan."
+       ],
+       "stated_nutrients": {
+        "kcal": 498.7,
+        "carbs_g": 76.9,
+        "protein_g": 21.4,
+        "fat_g": 14.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 14.8,
+        "sugar_g": 11.7,
+        "sodium_mg": 267.2
+       },
+       "citations": [
+        "recipe-d09",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 499,
+        "carbs_g": 77,
+        "protein_g": 21,
+        "fat_g": 11,
+        "fiber_g": 15,
+        "sodium_mg": 250
+       },
+       "computed_nutrients": {
+        "kcal": 498.7,
+        "carbs_g": 76.9,
+        "protein_g": 21.4,
+        "fat_g": 14.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 14.8,
+        "sugar_g": 11.7,
+        "sodium_mg": 267.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 30055,
+  "output_tokens": 4091,
+  "usd": 0.005051,
+  "llm_calls": 3,
+  "seconds": 17.46,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "case": "dev-032",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb target was given, so this plan follows the plate method (half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and states no calorie or carb goal. It is a research prototype, not medical advice. For questions about your medicines or your diabetes care plan, please talk with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Berry Greek Yogurt Oat Bowl",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or stir them into the yogurt as a no-cook bowl.",
+        "Spoon the yogurt into a bowl and top with the raspberries, chopped almonds and cinnamon.",
+        "Stir the oats through or serve them on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 400,
+        "carbs_g": 48,
+        "protein_g": 29,
+        "fat_g": 11,
+        "fiber_g": 11,
+        "sodium_mg": 75
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon Salmon with Quinoa and Greens",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Season the cooked salmon with lemon juice and black pepper.",
+        "Warm the quinoa and steam the broccoli until tender.",
+        "Toss the spinach with the broccoli, quinoa and a little olive oil, then serve with the salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 42,
+        "protein_g": 40,
+        "fat_g": 22,
+        "fiber_g": 6,
+        "sodium_mg": 100
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic Ginger Tofu Stir-Fry with Brown Rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "cauliflower_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 0
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pan-fry until lightly golden.",
+        "Add the garlic and ginger, then the cauliflower and pepper, and stir-fry until just tender.",
+        "Add the low-sodium soy sauce, toss with the tofu, and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 345,
+        "carbs_g": 49,
+        "protein_g": 27,
+        "fat_g": 9,
+        "fiber_g": 6,
+        "sodium_mg": 620
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3383,
+  "output_tokens": 2393,
+  "usd": 0.001535,
+  "llm_calls": 1,
+  "seconds": 10.13,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "case": "dev-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian, higher-protein plan built on the plate method, since no calorie or carbohydrate targets were given in your profile, so no calorie or carb goals are stated. The nutrient values are estimates. Please talk with your care team if you want personal calorie or carbohydrate targets.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt berry chia bowl",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 15
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the raspberries, chia seeds and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 330,
+        "carbs_g": 25,
+        "protein_g": 25,
+        "fat_g": 15,
+        "fiber_g": 9,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and garden salad",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 100
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber, tomato and red pepper and place in a large bowl.",
+        "Add the lentils and crumble the feta over the top.",
+        "Whisk the olive oil and lemon juice, pour over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 45,
+        "protein_g": 20,
+        "fat_g": 12,
+        "fiber_g": 13,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic ginger tofu with broccoli and brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pat dry.",
+        "Heat the canola oil in a pan and cook the tofu until golden, about 8 minutes.",
+        "Add the garlic and ginger and cook for 1 minute.",
+        "Add the broccoli and a splash of water, cover and steam for 3 minutes.",
+        "Stir in the soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 430,
+        "carbs_g": 40,
+        "protein_g": 32,
+        "fat_g": 18,
+        "fiber_g": 6,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3370,
+  "output_tokens": 2676,
+  "usd": 0.001675,
+  "llm_calls": 1,
+  "seconds": 11.45,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

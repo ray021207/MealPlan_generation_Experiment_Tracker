@@ -1,0 +1,177 @@
+{
+ "case": "dev-042",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb targets were given, so this plan uses the plate method: about half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal, with no calorie or carb goal stated. All meals are vegan. This is a research prototype, not medical advice. Vegan diets can fall short on vitamin B12, iron, calcium, and other nutrients, so ask your care team about checking these. For any question about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring until creamy.",
+        "Slice the banana and stir it in.",
+        "Stir in the peanut butter and serve warm."
+       ],
+       "stated_nutrients": {
+        "kcal": 403,
+        "carbs_g": 57,
+        "protein_g": 16,
+        "fat_g": 18,
+        "fiber_g": 8,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "recipe-b05",
+        "dga-01",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pot and cook the chopped onion, carrot and celery for about 5 minutes.",
+        "Add the cumin, tomatoes and 300 ml water and simmer for 10 minutes.",
+        "Add the lentils and spinach, simmer 5 more minutes, then season with salt."
+       ],
+       "stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 10,
+        "fiber_g": 20,
+        "sodium_mg": 280
+       },
+       "citations": [
+        "recipe-l02",
+        "dga-13",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cut the zucchini and red pepper into pieces and toss them with the olive oil.",
+        "Roast or bake the vegetables at 220 C for about 15 minutes until tender.",
+        "Slice the tempeh and cook it in a pan until golden.",
+        "Serve the tempeh over the quinoa with the roasted vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 20
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8643,
+  "output_tokens": 2396,
+  "usd": 0.002062,
+  "llm_calls": 1,
+  "seconds": 10.29,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

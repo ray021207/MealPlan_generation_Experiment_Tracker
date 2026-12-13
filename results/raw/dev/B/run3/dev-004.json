@@ -1,0 +1,219 @@
+{
+ "case": "dev-004",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is one day of meals built to your targets of about 2200 kcal per day (roughly 733 kcal per meal) and 60 g carbs per meal. Nutrient values are estimates and can vary with brands and portions. This is a research prototype, not medical advice. Please review the plan with your care team, especially if your medications or meal timing change.",
+   "targets_used": {
+    "calories_per_day": 2200,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, egg and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries, peanut butter and almonds.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 713,
+        "carbs_g": 63,
+        "protein_g": 36,
+        "fat_g": 38,
+        "fiber_g": 13,
+        "sodium_mg": 170
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the ground turkey in a pan until done and season lightly.",
+        "Warm the black beans and corn.",
+        "Layer rice, beans, turkey, chopped romaine and corn in a bowl.",
+        "Top with salsa, sliced avocado and grated cheddar, and drizzle with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 685,
+        "carbs_g": 61,
+        "protein_g": 40,
+        "fat_g": 26,
+        "fiber_g": 15,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-09"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice, avocado and walnuts",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 170
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "walnuts",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a wok or large pan.",
+        "Add garlic and ginger, then the chicken cut into strips, and cook through.",
+        "Add broccoli, pepper and mushrooms and stir-fry until tender-crisp.",
+        "Stir in low-sodium soy sauce and serve over brown rice.",
+        "Top with sliced avocado and chopped walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 700,
+        "carbs_g": 63,
+        "protein_g": 50,
+        "fat_g": 36,
+        "fiber_g": 11,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7783,
+  "output_tokens": 3448,
+  "usd": 0.002502,
+  "llm_calls": 1,
+  "seconds": 15.11,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

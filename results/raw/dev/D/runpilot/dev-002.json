@@ -1,0 +1,284 @@
+{
+ "case": "dev-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plan at your 2000 kcal/day and 60 g carbs-per-meal targets. Each meal keeps the listed quantities of its source recipe; the extra sides (fruit, avocado, almonds, olive oil) bring each meal within the energy and carb targets. This is a research prototype, not medical advice; please review the plan with your care team or a dietitian, and ask them about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast, with apple and avocado sides",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        },
+        {
+         "food": "apple_raw",
+         "grams": 180
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "almonds",
+         "grams": 25
+        }
+       ],
+       "steps": [
+        "Warm olive oil in a pan over medium heat.",
+        "Add mushrooms, pepper and spinach and cook until soft.",
+        "Beat eggs with salt and pepper, pour into the pan and stir gently until set.",
+        "Toast the bread and serve with the eggs.",
+        "Serve the apple, sliced avocado and almonds on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 641.5,
+        "carbs_g": 57.0,
+        "protein_g": 26.8,
+        "fat_g": 37.8,
+        "sat_fat_g": 6.4,
+        "fiber_g": 16.0,
+        "sugar_g": 25.1,
+        "sodium_mg": 537.0
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 642,
+        "carbs_g": 56,
+        "protein_g": 26,
+        "fat_g": 38,
+        "fiber_g": 14,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 641.5,
+        "carbs_g": 57.0,
+        "protein_g": 26.8,
+        "fat_g": 37.8,
+        "sat_fat_g": 6.4,
+        "fiber_g": 16.0,
+        "sugar_g": 25.1,
+        "sodium_mg": 537.0
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan and season with cumin and chili powder.",
+        "Warm the black beans and rice.",
+        "Assemble the bowl with romaine, corn, salsa, turkey, beans, rice and avocado, drizzled with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 604.1,
+        "carbs_g": 61.0,
+        "protein_g": 39.0,
+        "fat_g": 24.9,
+        "sat_fat_g": 4.8,
+        "fiber_g": 16.6,
+        "sugar_g": 4.2,
+        "sodium_mg": 366.7
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 604,
+        "carbs_g": 57,
+        "protein_g": 38,
+        "fat_g": 30,
+        "fiber_g": 17,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 604.1,
+        "carbs_g": 61.0,
+        "protein_g": 39.0,
+        "fat_g": 24.9,
+        "sat_fat_g": 4.8,
+        "fiber_g": 16.6,
+        "sugar_g": 4.2,
+        "sodium_mg": 366.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice and avocado",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a wok.",
+        "Add garlic and ginger, then chicken cut in strips and cook through.",
+        "Add broccoli, pepper and mushrooms and stir-fry until tender.",
+        "Add low-sodium soy sauce and serve over brown rice, with avocado slices on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 616.3,
+        "carbs_g": 56.6,
+        "protein_g": 48.1,
+        "fat_g": 23.3,
+        "sat_fat_g": 3.6,
+        "fiber_g": 11.9,
+        "sugar_g": 6.6,
+        "sodium_mg": 506.0
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 616,
+        "carbs_g": 57,
+        "protein_g": 48,
+        "fat_g": 30,
+        "fiber_g": 10,
+        "sodium_mg": 420
+       },
+       "computed_nutrients": {
+        "kcal": 616.3,
+        "carbs_g": 56.6,
+        "protein_g": 48.1,
+        "fat_g": 23.3,
+        "sat_fat_g": 3.6,
+        "fiber_g": 11.9,
+        "sugar_g": 6.6,
+        "sodium_mg": 506.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 136044,
+  "output_tokens": 17345,
+  "usd": 0.022277,
+  "llm_calls": 10,
+  "seconds": 70.79,
+  "retries": 0,
+  "agent_steps": 7,
+  "review_rounds": 3,
+  "note": ""
+ }
+}

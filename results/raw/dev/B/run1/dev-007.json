@@ -1,0 +1,180 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile includes both a calorie target (1600 per day) and a carb target (45 g per meal), so each meal is built to those numbers. Milk is excluded, including milk-based cheese and yogurt, because of your milk allergy. The meals are halal, with no pork. This is a research prototype, not medical advice; please check the plan with your care team, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg and black beans",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 70
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Scramble the eggs in a dry pan over medium heat until just set.",
+        "Warm the corn tortillas and black beans.",
+        "Fill the tortillas with eggs, beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 497,
+        "carbs_g": 47,
+        "protein_g": 29,
+        "fat_g": 23,
+        "fiber_g": 12,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "recipe-b08",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad with quinoa",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 60
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cut the baked sweet potato into cubes.",
+        "Arrange spinach in a bowl and top with salmon, sweet potato and quinoa.",
+        "Whisk olive oil and balsamic vinegar and dress the salad."
+       ],
+       "stated_nutrients": {
+        "kcal": 519,
+        "carbs_g": 46,
+        "protein_g": 41,
+        "fat_g": 21,
+        "fiber_g": 7,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "recipe-l11",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat olive oil in a pot and soften the diced onion and pepper.",
+        "Add the ground turkey and cook through.",
+        "Add the beans, tomatoes, chili powder and cumin, then simmer for 20 minutes."
+       ],
+       "stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 18,
+        "fiber_g": 14,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9264,
+  "output_tokens": 4271,
+  "usd": 0.003062,
+  "llm_calls": 1,
+  "seconds": 18.36,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

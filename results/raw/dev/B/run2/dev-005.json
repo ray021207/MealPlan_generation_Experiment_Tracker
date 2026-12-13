@@ -1,0 +1,186 @@
+{
+ "case": "dev-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan using the plate method, since no calorie or carbohydrate targets were given, so no numbers are stated for those. Meals avoid shellfish and follow a pescatarian diet. This is a research prototype and not medical advice. Please review the plan with your care team, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine the oats, milk, chia seeds and cinnamon in a jar.",
+        "Cover and refrigerate overnight.",
+        "Top with blueberries before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 348,
+        "carbs_g": 56,
+        "protein_g": 15,
+        "fat_g": 8,
+        "fiber_g": 10,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with feta",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Toss the cooked barley and chickpeas in a large bowl.",
+        "Add the chopped cucumber and tomato.",
+        "Crumble in the feta.",
+        "Dress with olive oil and lemon juice and toss well."
+       ],
+       "stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 71,
+        "protein_g": 15,
+        "fat_g": 19,
+        "fiber_g": 13,
+        "sodium_mg": 420
+       },
+       "citations": [
+        "recipe-l10",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato and bulgur",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 140
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the bulgur according to package directions.",
+        "Steam or boil the zucchini until tender.",
+        "Bake or cook the cod and season with lemon juice and oregano.",
+        "Chop the tomato and combine with the zucchini.",
+        "Serve the fish over the bulgur with the vegetables, drizzled with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 371,
+        "carbs_g": 34,
+        "protein_g": 38,
+        "fat_g": 11,
+        "fiber_g": 9,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "recipe-d07",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9277,
+  "output_tokens": 2087,
+  "usd": 0.001971,
+  "llm_calls": 1,
+  "seconds": 9.22,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

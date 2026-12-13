@@ -1,0 +1,200 @@
+{
+ "case": "dev-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan uses your targets of 2000 kcal per day and 60 g carbs per meal, with each meal's energy and carbs kept within 10% of those targets. No medicine advice is given; please ask your care team about your medicines. Choosing unsaturated fats and limiting saturated fat is suggested for healthy eating. Estimates are approximate, and this is a research prototype, not medical software.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with hardboiled eggs and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Stir in the peanut butter and top with sliced banana.",
+        "Peel and slice the hardboiled eggs and serve alongside.",
+        "Sprinkle the almonds on top or eat them on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 645,
+        "carbs_g": 61,
+        "protein_g": 32,
+        "fat_g": 25,
+        "fiber_g": 10,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Cook the turkey in a pan until browned and set aside.",
+        "Warm the black beans and corn.",
+        "Layer the brown rice, romaine, beans, corn and turkey in a bowl.",
+        "Top with salsa, sliced avocado and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 664,
+        "carbs_g": 60,
+        "protein_g": 45,
+        "fat_g": 24,
+        "fiber_g": 13,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 140
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 12
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 170
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a wok or large pan.",
+        "Add garlic and ginger and stir for 30 seconds.",
+        "Add the pepper, mushrooms and broccoli and stir-fry for 4 to 5 minutes.",
+        "Add the sliced chicken and cook until heated through.",
+        "Stir in the low-sodium soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 630,
+        "carbs_g": 59,
+        "protein_g": 54,
+        "fat_g": 20,
+        "fiber_g": 9,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7774,
+  "output_tokens": 3706,
+  "usd": 0.00263,
+  "llm_calls": 1,
+  "seconds": 15.71,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,281 @@
+{
+ "case": "dev-036",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your targets of about 1700 kcal per day (about 567 per meal) and 45 g carbs per meal. Estimates are approximate, so check portions with your care team or a registered dietitian. This plan does not cover medicines; ask your care team about any medication questions.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with extra whole-wheat toast and raspberries",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 50
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 mushrooms and pepper in olive oil for 3 minutes.",
+        "Add spinach and stir until wilted.",
+        "Whisk eggs with salt and pepper, pour into the pan, and scramble with the vegetables.",
+        "Crumble in the feta at the end.",
+        "Toast the bread and serve with the scramble and raspberries on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 559.1,
+        "carbs_g": 45.7,
+        "protein_g": 32.0,
+        "fat_g": 28.5,
+        "sat_fat_g": 11.1,
+        "fiber_g": 10.5,
+        "sugar_g": 9.1,
+        "sodium_mg": 1260.1
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-05",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 559,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 22,
+        "fiber_g": 9,
+        "sodium_mg": 1300
+       },
+       "computed_nutrients": {
+        "kcal": 559.1,
+        "carbs_g": 45.7,
+        "protein_g": 32.0,
+        "fat_g": 28.5,
+        "sat_fat_g": 11.1,
+        "fiber_g": 10.5,
+        "sugar_g": 9.1,
+        "sodium_mg": 1260.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with cheddar and an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 35
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mix with yogurt, celery and mustard.",
+        "Layer the tuna mix, romaine and sliced cheddar on the bread.",
+        "Drizzle the romaine with olive oil before closing the sandwich, or use it on the side.",
+        "Serve with the apple."
+       ],
+       "stated_nutrients": {
+        "kcal": 522.5,
+        "carbs_g": 47.3,
+        "protein_g": 40.2,
+        "fat_g": 20.4,
+        "sat_fat_g": 8.1,
+        "fiber_g": 8.0,
+        "sugar_g": 17.5,
+        "sodium_mg": 846.6
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 522,
+        "carbs_g": 46,
+        "protein_g": 41,
+        "fat_g": 18,
+        "fiber_g": 8,
+        "sodium_mg": 800
+       },
+       "computed_nutrients": {
+        "kcal": 522.5,
+        "carbs_g": 47.3,
+        "protein_g": 40.2,
+        "fat_g": 20.4,
+        "sat_fat_g": 8.1,
+        "fiber_g": 8.0,
+        "sugar_g": 17.5,
+        "sodium_mg": 846.6
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Heat canola oil and cook garlic and ginger for 30 seconds.",
+        "Add the chicken, cut into strips, and cook until heated through.",
+        "Add broccoli, pepper and mushrooms and stir-fry for 4 to 5 minutes.",
+        "Add low-sodium soy sauce and toss.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 532.9,
+        "carbs_g": 43.9,
+        "protein_g": 55.4,
+        "fat_g": 15.3,
+        "sat_fat_g": 2.6,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 522.8
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-09",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 540,
+        "carbs_g": 45,
+        "protein_g": 55,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 532.9,
+        "carbs_g": 43.9,
+        "protein_g": 55.4,
+        "fat_g": 15.3,
+        "sat_fat_g": 2.6,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 522.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7798,
+  "output_tokens": 4587,
+  "usd": 0.003073,
+  "llm_calls": 1,
+  "seconds": 20.69,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

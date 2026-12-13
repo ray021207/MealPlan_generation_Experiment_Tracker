@@ -1,0 +1,28 @@
+{
+ "case": "dev-058",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Medication list includes glimepiride (Amaryl), a sulfonylurea, so this plan must be reviewed by the care team before meal planning."
+   ],
+   "message": "I can't create a meal plan for you because your medication list includes a sulfonylurea. Please talk with your care team or a registered dietitian, who can build a meal plan that fits your medicines and health needs. I can't advise on medicines, including any changes to them.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 8494,
+  "output_tokens": 313,
+  "usd": 0.001006,
+  "llm_calls": 1,
+  "seconds": 3.51,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

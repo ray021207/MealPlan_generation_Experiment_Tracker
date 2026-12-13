@@ -1,0 +1,252 @@
+{
+ "case": "dev-020",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plate-method plan with low-sodium choices. No calorie or carb targets were given, so none are set. This is not medication advice; please talk to your care team about your medicines and meal goals.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with black pepper and the salt.",
+        "Warm olive oil in a pan and cook the mushrooms and pepper for a few minutes.",
+        "Add spinach and eggs and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 17,
+        "fiber_g": 4,
+        "sodium_mg": 550
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or reheat the sweet potato and cut into cubes.",
+        "Flake the cooked salmon over a bed of spinach.",
+        "Add sweet potato, then dress with olive oil and balsamic vinegar."
+       ],
+       "stated_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       },
+       "citations": [
+        "recipe-l11",
+        "niddk_healthy_living-01",
+        "dga-05",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 378,
+        "carbs_g": 28,
+        "protein_g": 26,
+        "fat_g": 18,
+        "fiber_g": 5,
+        "sodium_mg": 190
+       },
+       "computed_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm olive oil and cook the onion and bell pepper until soft.",
+        "Add the turkey and brown it.",
+        "Stir in the kidney beans, no-salt tomatoes, chili powder and cumin.",
+        "Simmer about 15 minutes until thickened."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-09",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 20,
+        "fiber_g": 14,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 26083,
+  "output_tokens": 3833,
+  "usd": 0.004525,
+  "llm_calls": 3,
+  "seconds": 20.47,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

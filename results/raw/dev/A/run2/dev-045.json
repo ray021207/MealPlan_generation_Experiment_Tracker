@@ -1,0 +1,165 @@
+{
+ "case": "dev-045",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this one-day plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate at each meal. It avoids fish and shellfish because of your listed allergies. This is a research prototype, not medical advice. Please check it with your care team, especially about carbohydrate amounts and any medication questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and berry yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the dry oats, blueberries and chopped walnuts.",
+        "Eat as is, or soak the oats in the yogurt for 10 minutes first."
+       ],
+       "stated_nutrients": {
+        "kcal": 351,
+        "carbs_g": 45,
+        "protein_g": 22,
+        "fat_g": 10,
+        "fiber_g": 7,
+        "sodium_mg": 56
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken and arrange it over the quinoa.",
+        "Add the broccoli, sliced red pepper and spinach.",
+        "Whisk the olive oil with the lemon juice and drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 421,
+        "carbs_g": 33,
+        "protein_g": 46,
+        "fat_g": 12,
+        "fiber_g": 8,
+        "sodium_mg": 140
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic tofu with brown rice and green vegetables",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pat dry.",
+        "Heat the canola oil in a pan and cook the tofu until golden, about 8 minutes.",
+        "Add the minced garlic and soy sauce and cook for 1 minute.",
+        "Serve with the brown rice, zucchini and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 345,
+        "carbs_g": 41,
+        "protein_g": 26,
+        "fat_g": 14,
+        "fiber_g": 6,
+        "sodium_mg": 383
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3375,
+  "output_tokens": 2587,
+  "usd": 0.001631,
+  "llm_calls": 1,
+  "seconds": 10.32,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

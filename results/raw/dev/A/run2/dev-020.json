@@ -1,0 +1,174 @@
+{
+ "case": "dev-020",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built on the plate method because no calorie or carbohydrate targets were given, so no goals are stated. Salt is left out and sodium is kept low in line with your preference. Nutrient values are rough estimates. SafePlate is a research prototype and not medical software, so please check the plan with your care team, especially before changing how you eat alongside your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or stir them into the yogurt.",
+        "Top with blueberries, walnuts and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 351,
+        "carbs_g": 46,
+        "protein_g": 22,
+        "fat_g": 9.8,
+        "fiber_g": 6.7,
+        "sodium_mg": 63
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken quinoa salad with fresh vegetables",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Slice the chicken and toss it with the quinoa.",
+        "Chop the vegetables and add them to the bowl with the spinach.",
+        "Dress with olive oil, lemon juice and black pepper, then toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 410,
+        "carbs_g": 38,
+        "protein_g": 38,
+        "fat_g": 11,
+        "fiber_g": 6.6,
+        "sodium_mg": 134
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon garlic salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 50
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the salmon with garlic, lemon juice and a little olive oil.",
+        "Serve with the brown rice, steamed broccoli and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 389,
+        "carbs_g": 38,
+        "protein_g": 30,
+        "fat_g": 13.5,
+        "fiber_g": 7.2,
+        "sodium_mg": 116
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3381,
+  "output_tokens": 2732,
+  "usd": 0.001704,
+  "llm_calls": 1,
+  "seconds": 11.32,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

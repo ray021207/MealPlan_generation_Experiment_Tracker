@@ -1,0 +1,161 @@
+{
+ "case": "dev-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goal is stated. Shellfish is excluded because of your allergy, and the plan is pescatarian. This is a research prototype, not medical advice. Please check any changes to your diet with your care team, and ask them about your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry chia oatmeal with Greek yogurt and walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "walnuts",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk-free preparation as preferred until soft.",
+        "Stir in the chia seeds and let sit for a few minutes to thicken.",
+        "Top with Greek yogurt, blueberries and chopped walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 400,
+        "carbs_g": 50,
+        "protein_g": 24,
+        "fat_g": 13,
+        "fiber_g": 10,
+        "sodium_mg": 65
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon salmon quinoa bowl with spinach and bell pepper",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm or flake the cooked salmon.",
+        "Combine the quinoa, chopped spinach and sliced bell pepper in a bowl.",
+        "Top with the salmon, drizzle with olive oil and lemon juice, and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 515,
+        "carbs_g": 40,
+        "protein_g": 40,
+        "fat_g": 22,
+        "fiber_g": 6,
+        "sodium_mg": 90
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Ginger garlic tofu with broccoli and brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pan-fry until lightly browned.",
+        "Add the minced garlic and ginger and cook briefly.",
+        "Add the broccoli, then the low-sodium soy sauce, and stir until hot.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 395,
+        "carbs_g": 46,
+        "protein_g": 29,
+        "fat_g": 13,
+        "fiber_g": 7,
+        "sodium_mg": 550
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3392,
+  "output_tokens": 2471,
+  "usd": 0.001575,
+  "llm_calls": 1,
+  "seconds": 15.23,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

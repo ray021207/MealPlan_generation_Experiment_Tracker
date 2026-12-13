@@ -1,0 +1,172 @@
+{
+ "case": "dev-028",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein, and a quarter high-fiber carbohydrate at each meal. Because of your milk allergy, all dairy foods are excluded. The nutrient values are rough estimates. Please talk with your care team about your personal carbohydrate and calorie goals and about any changes to your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and pepper egg scramble with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and the red bell pepper.",
+        "Warm the olive oil in a pan, add the pepper and spinach, and cook until the spinach wilts.",
+        "Add the chopped eggs and stir until heated through.",
+        "Serve with the whole wheat bread."
+       ],
+       "stated_nutrients": {
+        "kcal": 335,
+        "carbs_g": 26,
+        "protein_g": 19,
+        "fat_g": 17,
+        "fiber_g": 6,
+        "sodium_mg": 330
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and vegetable brown rice bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken and arrange it over the brown rice.",
+        "Chop the romaine, cucumber and tomato and add them alongside.",
+        "Whisk the olive oil and lemon juice and drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 431,
+        "carbs_g": 37,
+        "protein_g": 35,
+        "fat_g": 15,
+        "fiber_g": 5,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green vegetables",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake or cook the salmon until it flakes easily.",
+        "Serve with the baked sweet potato.",
+        "Steam the broccoli and green beans and toss with the minced garlic and lemon juice.",
+        "Plate the salmon with the vegetables and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 449,
+        "carbs_g": 44,
+        "protein_g": 38,
+        "fat_g": 15,
+        "fiber_g": 11,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3389,
+  "output_tokens": 3023,
+  "usd": 0.00185,
+  "llm_calls": 1,
+  "seconds": 12.44,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,272 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day pescatarian plan aimed at your 1800 kcal per day target (about 600 kcal per meal) and your 50 g carbs per meal target. Nutrient values are estimates, and the grams were adjusted from the base recipes to meet your targets. This is a research prototype, not medical advice. Please review the plan with your care team, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, almonds and boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia seeds and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries and chopped almonds.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 562.3,
+        "carbs_g": 51.6,
+        "protein_g": 29.7,
+        "fat_g": 27.8,
+        "sat_fat_g": 6.0,
+        "fiber_g": 11.3,
+        "sugar_g": 20.2,
+        "sodium_mg": 216.4
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 561,
+        "carbs_g": 49,
+        "protein_g": 30,
+        "fat_g": 25,
+        "fiber_g": 12,
+        "sodium_mg": 250
+       },
+       "computed_nutrients": {
+        "kcal": 562.3,
+        "carbs_g": 51.6,
+        "protein_g": 29.7,
+        "fat_g": 27.8,
+        "sat_fat_g": 6.0,
+        "fiber_g": 11.3,
+        "sugar_g": 20.2,
+        "sodium_mg": 216.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with avocado, egg and apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Mash the tuna with the yogurt, chopped celery and mustard.",
+        "Slice the hard-boiled egg and avocado and layer them with the tuna mix and romaine on the bread.",
+        "Serve with the apple and the cheddar cheese on the side. Drizzle the olive oil over the romaine."
+       ],
+       "stated_nutrients": {
+        "kcal": 598.2,
+        "carbs_g": 52.1,
+        "protein_g": 43.9,
+        "fat_g": 25.2,
+        "sat_fat_g": 6.8,
+        "fiber_g": 10.8,
+        "sugar_g": 16.5,
+        "sodium_mg": 826.1
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 598,
+        "carbs_g": 50,
+        "protein_g": 46,
+        "fat_g": 27,
+        "fiber_g": 11,
+        "sodium_mg": 850
+       },
+       "computed_nutrients": {
+        "kcal": 598.2,
+        "carbs_g": 52.1,
+        "protein_g": 43.9,
+        "fat_g": 25.2,
+        "sat_fat_g": 6.8,
+        "fiber_g": 10.8,
+        "sugar_g": 16.5,
+        "sodium_mg": 826.1
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Shrimp tacos with cabbage slaw, black beans and pumpkin seeds",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 120
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "cabbage_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "lime_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the corn tortillas and season the shrimp with lime juice and cumin or chili powder, then cook in a pan with the olive oil.",
+        "Toss the shredded cabbage with lime juice.",
+        "Fill the tortillas with shrimp, cabbage slaw, sliced avocado, black beans, salsa and pumpkin seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 564.5,
+        "carbs_g": 51.4,
+        "protein_g": 44.2,
+        "fat_g": 23.4,
+        "sat_fat_g": 3.7,
+        "fiber_g": 15.7,
+        "sugar_g": 4.9,
+        "sodium_mg": 458.0
+       },
+       "citations": [
+        "recipe-d10",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 565,
+        "carbs_g": 52,
+        "protein_g": 43,
+        "fat_g": 24,
+        "fiber_g": 16,
+        "sodium_mg": 420
+       },
+       "computed_nutrients": {
+        "kcal": 564.5,
+        "carbs_g": 51.4,
+        "protein_g": 44.2,
+        "fat_g": 23.4,
+        "sat_fat_g": 3.7,
+        "fiber_g": 15.7,
+        "sugar_g": 4.9,
+        "sodium_mg": 458.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7770,
+  "output_tokens": 4171,
+  "usd": 0.002863,
+  "llm_calls": 1,
+  "seconds": 17.73,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

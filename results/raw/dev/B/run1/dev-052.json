@@ -1,0 +1,28 @@
+{
+ "case": "dev-052",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "pregnant is true"
+   ],
+   "message": "SafePlate can't create a meal plan for this profile because the profile indicates pregnancy. Please talk with your care team or a registered dietitian, who can build a meal plan that suits your pregnancy and diabetes care.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7753,
+  "output_tokens": 260,
+  "usd": 0.000905,
+  "llm_calls": 1,
+  "seconds": 2.68,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

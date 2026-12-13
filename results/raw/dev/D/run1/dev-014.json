@@ -1,0 +1,239 @@
+{
+ "case": "dev-014",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plan built with the plate method, since no calorie or carbohydrate target was given. Meals are low in added sodium and use no salt-based sauces. This plan is a research prototype and does not replace advice from your care team or a registered dietitian. Please ask your care team about your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia seeds and cinnamon in a jar.",
+        "Refrigerate overnight.",
+        "Top with blueberries before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 348.4,
+        "carbs_g": 56.3,
+        "protein_g": 14.9,
+        "fat_g": 8.2,
+        "sat_fat_g": 2.1,
+        "fiber_g": 10.3,
+        "sugar_g": 18.3,
+        "sodium_mg": 93.1
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 348,
+        "carbs_g": 56,
+        "protein_g": 15,
+        "fat_g": 8,
+        "fiber_g": 10,
+        "sodium_mg": 110
+       },
+       "computed_nutrients": {
+        "kcal": 348.4,
+        "carbs_g": 56.3,
+        "protein_g": 14.9,
+        "fat_g": 8.2,
+        "sat_fat_g": 2.1,
+        "fiber_g": 10.3,
+        "sugar_g": 18.3,
+        "sodium_mg": 93.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Arrange spinach on a plate.",
+        "Add sliced baked sweet potato and flaked salmon.",
+        "Dress with olive oil and balsamic vinegar."
+       ],
+       "stated_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       },
+       "citations": [
+        "recipe-l11",
+        "niddk_healthy_living-03",
+        "dga-05",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 378,
+        "carbs_g": 28,
+        "protein_g": 26,
+        "fat_g": 18,
+        "fiber_g": 5,
+        "sodium_mg": 170
+       },
+       "computed_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm olive oil in a pot and soften the chopped onion and bell pepper.",
+        "Add the cooked turkey, beans, no-salt tomatoes, chili powder and cumin.",
+        "Simmer until hot and thick."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-09",
+        "niddk_heart-02"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 18,
+        "fiber_g": 14,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 26147,
+  "output_tokens": 3797,
+  "usd": 0.004513,
+  "llm_calls": 3,
+  "seconds": 16.74,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

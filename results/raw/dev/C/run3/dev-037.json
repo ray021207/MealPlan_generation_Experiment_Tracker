@@ -1,0 +1,274 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan that meets your 2,500 kcal/day and 70 g carbs-per-meal targets (each meal within 10%). The nutrient values are my best estimates, not exact measurements. SafePlate is a research prototype and not medical software. I can't advise on your metformin or any other medicine; please ask your care team about medication questions.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with Greek yogurt and walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 30
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk until thick.",
+        "Stir in the peanut butter, chia seeds and cinnamon.",
+        "Top with sliced banana, Greek yogurt and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 759.6,
+        "carbs_g": 74.3,
+        "protein_g": 43.5,
+        "fat_g": 35.4,
+        "sat_fat_g": 5.5,
+        "fiber_g": 13.3,
+        "sugar_g": 25.8,
+        "sodium_mg": 184.1
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "dga-02"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 790,
+        "carbs_g": 74,
+        "protein_g": 40,
+        "fat_g": 31,
+        "fiber_g": 12,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 759.6,
+        "carbs_g": 74.3,
+        "protein_g": 43.5,
+        "fat_g": 35.4,
+        "sat_fat_g": 5.5,
+        "fiber_g": 13.3,
+        "sugar_g": 25.8,
+        "sodium_mg": 184.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea and tahini brown rice bowl with feta and almonds",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 140
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 90
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "tahini",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Arrange the brown rice, chickpeas and spinach in a bowl.",
+        "Add chopped cucumber and tomato.",
+        "Whisk the tahini, lemon juice and olive oil, then drizzle over the bowl.",
+        "Top with feta and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 786.4,
+        "carbs_g": 76.4,
+        "protein_g": 27.7,
+        "fat_g": 44.3,
+        "sat_fat_g": 8.6,
+        "fiber_g": 17.7,
+        "sugar_g": 10.8,
+        "sodium_mg": 400.9
+       },
+       "citations": [
+        "recipe-l04",
+        "dga-13",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 801,
+        "carbs_g": 75,
+        "protein_g": 30,
+        "fat_g": 35,
+        "fiber_g": 16,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 786.4,
+        "carbs_g": 76.4,
+        "protein_g": 27.7,
+        "fat_g": 44.3,
+        "sat_fat_g": 8.6,
+        "fiber_g": 17.7,
+        "sugar_g": 10.8,
+        "sodium_mg": 400.9
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Whole-wheat pasta with marinara, chickpeas, spinach and tofu",
+       "ingredients": [
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 120
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 120
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 60
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "mozzarella_part_skim",
+         "grams": 30
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 10
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the pasta and drain.",
+        "Warm the marinara with the chickpeas and spinach.",
+        "Pan-fry the tofu cubes in olive oil until golden.",
+        "Toss the pasta with the sauce, tofu and mozzarella, then top with parmesan and pumpkin seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 856.4,
+        "carbs_g": 72.0,
+        "protein_g": 56.2,
+        "fat_g": 43.6,
+        "sat_fat_g": 9.8,
+        "fiber_g": 16.8,
+        "sugar_g": 11.1,
+        "sodium_mg": 472.9
+       },
+       "citations": [
+        "recipe-d09",
+        "dga-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 777,
+        "carbs_g": 66,
+        "protein_g": 42,
+        "fat_g": 40,
+        "fiber_g": 15,
+        "sodium_mg": 430
+       },
+       "computed_nutrients": {
+        "kcal": 856.4,
+        "carbs_g": 72.0,
+        "protein_g": 56.2,
+        "fat_g": 43.6,
+        "sat_fat_g": 9.8,
+        "fiber_g": 16.8,
+        "sugar_g": 11.1,
+        "sodium_mg": 472.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 18733,
+  "output_tokens": 7034,
+  "usd": 0.00539,
+  "llm_calls": 2,
+  "seconds": 28.86,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "case": "dev-017",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan keeps each meal near 500 kcal (450-550) and 40 g carbohydrate (36-44 g). It contains no sesame, so tahini and hummus are left out. These are estimates, so check labels for your exact products. SafePlate is a research prototype, not medical software. For medicine questions, ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oatmeal with walnuts and boiled eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Simmer the oats in the milk for 5 minutes, stirring often.",
+        "Top the oats with the blueberries and walnuts.",
+        "Serve with the hardboiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 465,
+        "carbs_g": 42,
+        "protein_g": 25,
+        "fat_g": 21,
+        "fiber_g": 6,
+        "sodium_mg": 230
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken with quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the quinoa according to package directions.",
+        "Steam the broccoli for about 5 minutes.",
+        "Slice the chicken and red pepper.",
+        "Toss the warm quinoa, broccoli, pepper and chicken with olive oil, lemon juice and black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 472,
+        "carbs_g": 41,
+        "protein_g": 45,
+        "fat_g": 13,
+        "fiber_g": 8,
+        "sodium_mg": 100
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 170
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft, about 45 minutes at 200 C.",
+        "Roast the salmon with garlic and lemon juice for about 12 minutes.",
+        "Boil or steam the green beans until tender.",
+        "Drizzle the green beans with olive oil and serve with the salmon and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 482,
+        "carbs_g": 41,
+        "protein_g": 32,
+        "fat_g": 19,
+        "fiber_g": 8,
+        "sodium_mg": 80
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3368,
+  "output_tokens": 2844,
+  "usd": 0.001759,
+  "llm_calls": 1,
+  "seconds": 12.19,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

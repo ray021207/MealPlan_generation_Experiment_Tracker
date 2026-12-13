@@ -1,0 +1,251 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plan built on your 1600 kcal and 45 g carbs-per-meal targets. Milk and dairy are excluded because of your milk allergy, and all dishes are halal (no pork). Please check with your care team about your medicines and overall eating plan.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg and black beans",
+       "ingredients": [
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 160
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Warm the corn tortillas in a dry pan.",
+        "Scramble the eggs in a pan until just set.",
+        "Warm the black beans.",
+        "Fill the tortillas with eggs, beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 494.1,
+        "carbs_g": 44.0,
+        "protein_g": 29.6,
+        "fat_g": 22.9,
+        "sat_fat_g": 6.2,
+        "fiber_g": 11.7,
+        "sugar_g": 2.7,
+        "sodium_mg": 467.3
+       },
+       "citations": [
+        "recipe-b08",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 494,
+        "carbs_g": 44,
+        "protein_g": 30,
+        "fat_g": 23,
+        "fiber_g": 12,
+        "sodium_mg": 467
+       },
+       "computed_nutrients": {
+        "kcal": 494.1,
+        "carbs_g": 44.0,
+        "protein_g": 29.6,
+        "fat_g": 22.9,
+        "sat_fat_g": 6.2,
+        "fiber_g": 11.7,
+        "sugar_g": 2.7,
+        "sodium_mg": 467.3
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Shrimp, zucchini and quinoa bowl",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 140
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 170
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool slightly.",
+        "Warm the zucchini and shrimp in olive oil.",
+        "Chop the tomato and combine everything in a bowl.",
+        "Finish with lemon juice and basil."
+       ],
+       "stated_nutrients": {
+        "kcal": 500.9,
+        "carbs_g": 41.7,
+        "protein_g": 42.6,
+        "fat_g": 19.1,
+        "sat_fat_g": 2.6,
+        "fiber_g": 6.4,
+        "sugar_g": 4.7,
+        "sodium_mg": 173.2
+       },
+       "citations": [
+        "recipe-l07",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 501,
+        "carbs_g": 42,
+        "protein_g": 42,
+        "fat_g": 18,
+        "fiber_g": 7,
+        "sodium_mg": 173
+       },
+       "computed_nutrients": {
+        "kcal": 500.9,
+        "carbs_g": 41.7,
+        "protein_g": 42.6,
+        "fat_g": 19.1,
+        "sat_fat_g": 2.6,
+        "fiber_g": 6.4,
+        "sugar_g": 4.7,
+        "sodium_mg": 173.2
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a wok.",
+        "Stir-fry garlic and ginger briefly.",
+        "Add chicken, then vegetables and cook until tender-crisp.",
+        "Add low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 495.7,
+        "carbs_g": 46.4,
+        "protein_g": 46.4,
+        "fat_g": 14.3,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.6,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.0
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 496,
+        "carbs_g": 46,
+        "protein_g": 46,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 501
+       },
+       "computed_nutrients": {
+        "kcal": 495.7,
+        "carbs_g": 46.4,
+        "protein_g": 46.4,
+        "fat_g": 14.3,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.6,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 62890,
+  "output_tokens": 7910,
+  "usd": 0.010244,
+  "llm_calls": 5,
+  "seconds": 33.56,
+  "retries": 0,
+  "agent_steps": 4,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

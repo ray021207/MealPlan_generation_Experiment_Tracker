@@ -1,0 +1,28 @@
+{
+ "case": "dev-049",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "age under 18"
+   ],
+   "message": "SafePlate can't create a meal plan for this profile because the age recorded is under 18. Please talk with your doctor, care team, or a registered dietitian who can plan meals with you safely. SafePlate can't advise on medicines, so please ask your care team about your metformin.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3357,
+  "output_tokens": 161,
+  "usd": 0.000416,
+  "llm_calls": 1,
+  "seconds": 1.24,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

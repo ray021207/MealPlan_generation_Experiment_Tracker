@@ -1,0 +1,181 @@
+{
+ "case": "dev-033",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan follows your calorie target (2200 kcal/day, about 733 per meal) and carbohydrate target (60 g per meal). Nutrient values are rough estimates. Check with your care team before major diet changes, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 2200,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with eggs, milk, berries and nuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 250
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats in the milk over low heat for about 5 minutes, stirring often.",
+        "Stir in the blueberries.",
+        "Top with the walnuts and almonds.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 693,
+        "carbs_g": 60,
+        "protein_g": 33,
+        "fat_g": 36,
+        "fiber_g": 10,
+        "sodium_mg": 260
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and chickpea quinoa salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 100
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool slightly.",
+        "Chop the romaine, tomato and cucumber.",
+        "Combine the quinoa, chickpeas and vegetables in a bowl.",
+        "Slice the chicken and add it on top.",
+        "Dress with the olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 687,
+        "carbs_g": 62,
+        "protein_g": 62,
+        "fat_g": 18,
+        "fiber_g": 14,
+        "sodium_mg": 200
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato, broccoli and brown rice",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 180
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft.",
+        "Steam or boil the broccoli until tender.",
+        "Warm the brown rice.",
+        "Brush the salmon with olive oil, garlic and lemon juice, then cook it until it flakes easily.",
+        "Serve the salmon with the sweet potato, broccoli and rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 737,
+        "carbs_g": 60,
+        "protein_g": 49,
+        "fat_g": 34,
+        "fiber_g": 10,
+        "sodium_mg": 120
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3385,
+  "output_tokens": 3443,
+  "usd": 0.00206,
+  "llm_calls": 1,
+  "seconds": 15.27,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

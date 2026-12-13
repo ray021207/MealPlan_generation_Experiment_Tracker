@@ -1,0 +1,205 @@
+{
+ "case": "dev-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day plan built to your 2000 kcal/day and 55 g carbs-per-meal targets, following halal rules (no pork). Nutrient values are estimates, and this is a research prototype, not medical advice. Please talk with your care team before making changes, including anything about your medicines.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia and hard-boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, stir in peanut butter and top with blueberries.",
+        "Serve with the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 635,
+        "carbs_g": 57,
+        "protein_g": 32,
+        "fat_g": 31,
+        "fiber_g": 10,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Cook the turkey until browned and season with cumin or chili powder if desired.",
+        "Warm the black beans and brown rice.",
+        "Build the bowl with romaine, rice, beans, turkey, salsa, avocado, cheddar and a spoonful of yogurt."
+       ],
+       "stated_nutrients": {
+        "kcal": 625,
+        "carbs_g": 52,
+        "protein_g": 45,
+        "fat_g": 24,
+        "fiber_g": 15,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-l05",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with brown rice",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 60
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Heat olive oil and soften the onion and red pepper.",
+        "Add turkey and cook until browned.",
+        "Stir in beans, tomatoes, chili powder and cumin, and simmer for 20 minutes.",
+        "Serve over brown rice and top with parmesan."
+       ],
+       "stated_nutrients": {
+        "kcal": 643,
+        "carbs_g": 57,
+        "protein_g": 45,
+        "fat_g": 26,
+        "fiber_g": 15,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-d03",
+        "dga-05",
+        "niddk_heart-02"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7782,
+  "output_tokens": 4052,
+  "usd": 0.002804,
+  "llm_calls": 1,
+  "seconds": 18.03,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

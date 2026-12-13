@@ -1,0 +1,177 @@
+{
+ "case": "dev-044",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that matches your calorie target (1600 kcal/day, about 533 per meal) and carbohydrate target (45 g per meal). Values are estimates. This is a research prototype, not medical advice, so please check portions with your care team.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with Greek yogurt, blueberries and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk-free preparation as you prefer, then let them cool slightly.",
+        "Spoon the Greek yogurt into a bowl and top with the oats.",
+        "Add the blueberries and chopped almonds.",
+        "Serve the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 491,
+        "carbs_g": 46.8,
+        "protein_g": 35.7,
+        "fat_g": 18.7,
+        "fiber_g": 7.9,
+        "sodium_mg": 194
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, quinoa and chickpea salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 90
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 60
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken breast.",
+        "Combine the quinoa, chickpeas, spinach, cucumber and tomato in a bowl.",
+        "Whisk the olive oil with lemon juice and a pinch of black pepper.",
+        "Toss everything together and top with the chicken."
+       ],
+       "stated_nutrients": {
+        "kcal": 511,
+        "carbs_g": 42.4,
+        "protein_g": 48.3,
+        "fat_g": 16,
+        "fiber_g": 10.4,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice, broccoli and carrots",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brush the salmon with the olive oil and season with garlic and black pepper.",
+        "Cook the salmon until it flakes easily.",
+        "Steam or boil the broccoli until tender.",
+        "Serve the salmon with brown rice, broccoli and sliced raw carrots."
+       ],
+       "stated_nutrients": {
+        "kcal": 513,
+        "carbs_g": 45.8,
+        "protein_g": 38.2,
+        "fat_g": 20.8,
+        "fiber_g": 7.7,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3341,
+  "output_tokens": 4050,
+  "usd": 0.002359,
+  "llm_calls": 1,
+  "seconds": 16.74,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,174 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day research plan, not medical advice. Each meal is set to your 1800 kcal/day and 50 g carbs/meal targets, with estimates that may vary from the actual foods. For medication questions, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Berry oat bowl with yogurt, almonds and peanut butter",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "almonds",
+         "grams": 25
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or milk-free liquid until soft.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add blueberries, chia seeds, almonds and a spoonful of peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 570,
+        "carbs_g": 51,
+        "protein_g": 35,
+        "fat_g": 26,
+        "fiber_g": 13,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon salmon with quinoa and roasted broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the salmon in a pan or oven until cooked through.",
+        "Slice the bell pepper and combine with the broccoli.",
+        "Serve the salmon over the quinoa with the vegetables.",
+        "Drizzle with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 570,
+        "carbs_g": 50,
+        "protein_g": 38,
+        "fat_g": 23,
+        "fiber_g": 11,
+        "sodium_mg": 90
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Ginger tofu stir-fry with brown rice and avocado",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 200
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 80
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pan-fry in canola oil until golden.",
+        "Add sliced carrots, green beans and grated ginger and stir-fry for 3 to 4 minutes.",
+        "Add low-sodium soy sauce and toss.",
+        "Serve over the brown rice, topped with sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 572,
+        "carbs_g": 52,
+        "protein_g": 31,
+        "fat_g": 28,
+        "fiber_g": 13,
+        "sodium_mg": 380
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3380,
+  "output_tokens": 3841,
+  "usd": 0.002259,
+  "llm_calls": 1,
+  "seconds": 16.87,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

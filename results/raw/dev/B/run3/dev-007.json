@@ -1,0 +1,192 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan avoids milk and all dairy, since milk is listed as your allergy, and follows halal rules with no pork. Calories and carbs are set to your targets: about 533 kcal and 45 g carbs per meal. Nutrient values are estimates, not lab-verified. This is a research prototype, not medical advice, so please review the plan with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg and black beans",
+       "ingredients": [
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Warm the corn tortilla in a dry pan.",
+        "Scramble the eggs in a lightly oiled pan until set.",
+        "Warm the black beans and fill the tortilla with eggs, beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 514,
+        "carbs_g": 44,
+        "protein_g": 28,
+        "fat_g": 26,
+        "fiber_g": 10,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-b08",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Shrimp, zucchini and quinoa bowl",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 170
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Warm the quinoa and zucchini.",
+        "Toss the shrimp with lemon juice and a little olive oil and warm through.",
+        "Combine everything in a bowl with chopped tomato, sliced avocado and torn basil."
+       ],
+       "stated_nutrients": {
+        "kcal": 499,
+        "carbs_g": 45,
+        "protein_g": 40,
+        "fat_g": 25,
+        "fiber_g": 9,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "recipe-l07",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Heat the canola oil and saut\u00e9 garlic and ginger briefly.",
+        "Add the chicken, pepper, mushrooms and broccoli and stir-fry until cooked through.",
+        "Add the low-sodium soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 497,
+        "carbs_g": 43,
+        "protein_g": 46,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-09",
+        "niddk_heart-02"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9264,
+  "output_tokens": 3969,
+  "usd": 0.002911,
+  "llm_calls": 1,
+  "seconds": 17.93,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

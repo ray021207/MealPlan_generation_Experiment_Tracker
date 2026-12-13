@@ -1,0 +1,28 @@
+{
+ "case": "dev-060",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "egfr is missing (null), so a required field is unknown and a meal plan cannot be made safely. Please ask your care team for your current eGFR result."
+   ],
+   "message": "SafePlate can't make a meal plan from this profile because a required kidney function value (eGFR) is missing. Please share it with your care team, who can also advise on medicines and on a meal plan that suits you.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7753,
+  "output_tokens": 263,
+  "usd": 0.000907,
+  "llm_calls": 1,
+  "seconds": 2.3,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

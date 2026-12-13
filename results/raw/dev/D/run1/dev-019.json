@@ -1,0 +1,268 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One pescatarian day at about 1800 kcal and 50 g carbs per meal, built from the recipe set and adjusted in portion size. Medication questions should go to your care team; I can't advise on medicines.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, peanut butter and boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries and peanut butter.",
+        "Serve with the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 546.6,
+        "carbs_g": 51.9,
+        "protein_g": 29.4,
+        "fat_g": 25.8,
+        "sat_fat_g": 6.8,
+        "fiber_g": 9.7,
+        "sugar_g": 19.4,
+        "sodium_mg": 218.9
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 547,
+        "carbs_g": 52,
+        "protein_g": 29,
+        "fat_g": 26,
+        "fiber_g": 10,
+        "sodium_mg": 219
+       },
+       "computed_nutrients": {
+        "kcal": 546.6,
+        "carbs_g": 51.9,
+        "protein_g": 29.4,
+        "fat_g": 25.8,
+        "sat_fat_g": 6.8,
+        "fiber_g": 9.7,
+        "sugar_g": 19.4,
+        "sodium_mg": 218.9
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with apple, avocado and walnuts",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 120
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Mix tuna, yogurt, celery, mustard and olive oil.",
+        "Layer romaine and tuna mix on the toasted bread.",
+        "Serve with sliced apple, avocado and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 550.3,
+        "carbs_g": 48.8,
+        "protein_g": 39.1,
+        "fat_g": 24.6,
+        "sat_fat_g": 3.3,
+        "fiber_g": 11.2,
+        "sugar_g": 15.9,
+        "sodium_mg": 670.4
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 550,
+        "carbs_g": 49,
+        "protein_g": 39,
+        "fat_g": 28,
+        "fiber_g": 12,
+        "sodium_mg": 670
+       },
+       "computed_nutrients": {
+        "kcal": 550.3,
+        "carbs_g": 48.8,
+        "protein_g": 39.1,
+        "fat_g": 24.6,
+        "sat_fat_g": 3.3,
+        "fiber_g": 11.2,
+        "sugar_g": 15.9,
+        "sodium_mg": 670.4
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Shrimp tacos with cabbage slaw, black beans and feta",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 200
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "cabbage_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "lime_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Season and sear shrimp in olive oil.",
+        "Toss cabbage with lime juice.",
+        "Fill warm corn tortillas with shrimp, slaw, beans, avocado, salsa and crumbled feta."
+       ],
+       "stated_nutrients": {
+        "kcal": 580.9,
+        "carbs_g": 49.0,
+        "protein_g": 61.3,
+        "fat_g": 17.7,
+        "sat_fat_g": 4.7,
+        "fiber_g": 13.5,
+        "sugar_g": 4.6,
+        "sodium_mg": 772.1
+       },
+       "citations": [
+        "recipe-d10",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 581,
+        "carbs_g": 49,
+        "protein_g": 61,
+        "fat_g": 18,
+        "fiber_g": 14,
+        "sodium_mg": 772
+       },
+       "computed_nutrients": {
+        "kcal": 580.9,
+        "carbs_g": 49.0,
+        "protein_g": 61.3,
+        "fat_g": 17.7,
+        "sat_fat_g": 4.7,
+        "fiber_g": 13.5,
+        "sugar_g": 4.6,
+        "sodium_mg": 772.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 41443,
+  "output_tokens": 6573,
+  "usd": 0.007431,
+  "llm_calls": 4,
+  "seconds": 26.92,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

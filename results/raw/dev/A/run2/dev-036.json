@@ -1,0 +1,181 @@
+{
+ "case": "dev-036",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that uses your 1700 kcal per day and 45 g carbohydrate per meal targets. Each meal is estimated, so please treat the values as approximate. This is a research prototype and not medical advice. For questions about your medicines or diabetes management, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and berry bowl with Greek yogurt and scrambled egg whites",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk-free preparation as you prefer.",
+        "Spoon the Greek yogurt into a bowl and top with the cooked oats.",
+        "Add the blueberries, chopped almonds and chia seeds.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 539,
+        "carbs_g": 45,
+        "protein_g": 39,
+        "fat_g": 25,
+        "fiber_g": 10,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "Approximate values from standard food composition estimates"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, quinoa and chickpea salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 60
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the roasted chicken breast.",
+        "Combine the quinoa and chickpeas in a large bowl.",
+        "Add the chopped spinach, bell pepper and cucumber.",
+        "Whisk the olive oil and lemon juice, toss through the salad and top with the chicken."
+       ],
+       "stated_nutrients": {
+        "kcal": 536,
+        "carbs_g": 47,
+        "protein_g": 45,
+        "fat_g": 13,
+        "fiber_g": 10,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "Approximate values from standard food composition estimates"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato, broccoli and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender, then cut it into pieces.",
+        "Steam or boil the broccoli and green beans until tender.",
+        "Brush the salmon with olive oil and a little lemon juice, then cook it through.",
+        "Serve the salmon with the sweet potato and vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 544,
+        "carbs_g": 45,
+        "protein_g": 31,
+        "fat_g": 24,
+        "fiber_g": 10,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "Approximate values from standard food composition estimates"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3402,
+  "output_tokens": 3021,
+  "usd": 0.001851,
+  "llm_calls": 1,
+  "seconds": 12.87,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

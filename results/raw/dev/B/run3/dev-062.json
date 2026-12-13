@@ -1,0 +1,28 @@
+{
+ "case": "dev-062",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Required field 'allergies' is missing (null). Please confirm whether you have any food allergies, using an empty list if you have none."
+   ],
+   "message": "I can't build your meal plan yet because your allergy information is missing. Once you confirm your allergies (or that you have none), I can prepare a one-day plan. Please talk with your care team about your diabetes meal planning as well.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": []
+  },
+  "input_tokens": 7774,
+  "output_tokens": 285,
+  "usd": 0.00092,
+  "llm_calls": 1,
+  "seconds": 1.98,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

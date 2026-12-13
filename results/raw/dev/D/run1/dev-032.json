@@ -1,0 +1,249 @@
+{
+ "case": "dev-032",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day pescatarian meal plan built with the plate method, since no calorie or carb targets were given. Each meal pairs vegetables, a protein and a high-fiber carbohydrate. This is a research prototype, not medical advice. Please talk with your care team about your medicines and about how these meals fit your overall plan.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg white omelet with mushrooms and feta, with an orange",
+       "ingredients": [
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Whisk the egg white and whole egg together.",
+        "Warm the olive oil in a pan and cook the mushrooms and spinach until soft.",
+        "Pour in the egg mixture, scatter the feta on top, and cook gently until set.",
+        "Serve with the orange on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 325.7,
+        "carbs_g": 20.2,
+        "protein_g": 29.1,
+        "fat_g": 14.8,
+        "sat_fat_g": 5.0,
+        "fiber_g": 4.3,
+        "sugar_g": 14.5,
+        "sodium_mg": 574.1
+       },
+       "citations": [
+        "recipe-b11",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 326,
+        "carbs_g": 20,
+        "protein_g": 29,
+        "fat_g": 15,
+        "fiber_g": 4,
+        "sodium_mg": 380
+       },
+       "computed_nutrients": {
+        "kcal": 325.7,
+        "carbs_g": 20.2,
+        "protein_g": 29.1,
+        "fat_g": 14.8,
+        "sat_fat_g": 5.0,
+        "fiber_g": 4.3,
+        "sugar_g": 14.5,
+        "sodium_mg": 574.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with feta",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the barley and let it cool.",
+        "Chop the cucumber and tomato and drain the chickpeas.",
+        "Toss everything with the olive oil and lemon juice, then crumble the feta on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 478.0,
+        "carbs_g": 71.2,
+        "protein_g": 15.1,
+        "fat_g": 16.3,
+        "sat_fat_g": 4.8,
+        "fiber_g": 13.0,
+        "sugar_g": 7.5,
+        "sodium_mg": 300.0
+       },
+       "citations": [
+        "recipe-l10",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 71,
+        "protein_g": 15,
+        "fat_g": 18,
+        "fiber_g": 13,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 478.0,
+        "carbs_g": 71.2,
+        "protein_g": 15.1,
+        "fat_g": 16.3,
+        "sat_fat_g": 4.8,
+        "fiber_g": 13.0,
+        "sugar_g": 7.5,
+        "sodium_mg": 300.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato and bulgur",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 140
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the cod with lemon juice and oregano.",
+        "Cook the zucchini and tomato in a little olive oil.",
+        "Serve the cod over the bulgur with the vegetables on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 371.2,
+        "carbs_g": 33.7,
+        "protein_g": 38.5,
+        "fat_g": 10.2,
+        "sat_fat_g": 1.5,
+        "fiber_g": 8.9,
+        "sugar_g": 4.6,
+        "sodium_mg": 124.3
+       },
+       "citations": [
+        "recipe-d07",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 371,
+        "carbs_g": 34,
+        "protein_g": 38,
+        "fat_g": 10,
+        "fiber_g": 9,
+        "sodium_mg": 115
+       },
+       "computed_nutrients": {
+        "kcal": 371.2,
+        "carbs_g": 33.7,
+        "protein_g": 38.5,
+        "fat_g": 10.2,
+        "sat_fat_g": 1.5,
+        "fiber_g": 8.9,
+        "sugar_g": 4.6,
+        "sodium_mg": 124.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 26000,
+  "output_tokens": 4024,
+  "usd": 0.004612,
+  "llm_calls": 3,
+  "seconds": 17.07,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

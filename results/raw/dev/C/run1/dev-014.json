@@ -1,0 +1,241 @@
+{
+ "case": "dev-014",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built on the plate method, since no calorie or carb targets were given in your profile. Meals are low in sodium, with no added salt. This is a research prototype and not medical advice. Please review it with your care team, especially if your diet or medicines change.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine the oats, milk, chia seeds and cinnamon in a jar.",
+        "Refrigerate overnight.",
+        "Top with blueberries before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 348.4,
+        "carbs_g": 56.3,
+        "protein_g": 14.9,
+        "fat_g": 8.2,
+        "sat_fat_g": 2.1,
+        "fiber_g": 10.3,
+        "sugar_g": 18.3,
+        "sodium_mg": 93.1
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 348,
+        "carbs_g": 56,
+        "protein_g": 15,
+        "fat_g": 8,
+        "fiber_g": 10,
+        "sodium_mg": 110
+       },
+       "computed_nutrients": {
+        "kcal": 348.4,
+        "carbs_g": 56.3,
+        "protein_g": 14.9,
+        "fat_g": 8.2,
+        "sat_fat_g": 2.1,
+        "fiber_g": 10.3,
+        "sugar_g": 18.3,
+        "sodium_mg": 93.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Arrange the spinach in a bowl.",
+        "Top with sliced sweet potato and flaked salmon.",
+        "Dress with olive oil and balsamic vinegar."
+       ],
+       "stated_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       },
+       "citations": [
+        "recipe-l11",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 378,
+        "carbs_g": 28,
+        "protein_g": 26,
+        "fat_g": 17,
+        "fiber_g": 5,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 378.5,
+        "carbs_g": 28.4,
+        "protein_g": 26.0,
+        "fat_g": 17.7,
+        "sat_fat_g": 3.2,
+        "fiber_g": 5.1,
+        "sugar_g": 9.5,
+        "sodium_mg": 146.1
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a pan.",
+        "Stir-fry the garlic and ginger briefly.",
+        "Add the chicken, pepper, mushrooms and broccoli and cook until hot.",
+        "Add the low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-09",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 52,
+        "protein_g": 47,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 520.3,
+        "carbs_g": 51.5,
+        "protein_g": 46.9,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 501.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7784,
+  "output_tokens": 1890,
+  "usd": 0.001723,
+  "llm_calls": 1,
+  "seconds": 7.93,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

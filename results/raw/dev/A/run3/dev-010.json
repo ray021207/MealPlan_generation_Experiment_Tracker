@@ -1,0 +1,175 @@
+{
+ "case": "dev-010",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built around your calorie target (about 700 kcal per meal) and carb target (55 g per meal). Egg is excluded because of your allergy. This is a research prototype, not medical advice. Please check portions with your care team, and ask them about any medication questions.",
+   "targets_used": {
+    "calories_per_day": 2100,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry Greek yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "almonds",
+         "grams": 30
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or mix them into the yogurt as a no-cook bowl.",
+        "Top with yogurt, blueberries, almonds, walnuts and a dusting of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 659,
+        "carbs_g": 57,
+        "protein_g": 36,
+        "fat_g": 32,
+        "fiber_g": 9,
+        "sodium_mg": 60
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, brown rice and black bean salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 160
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "lime_juice",
+         "grams": 10
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the rice and beans and let them cool slightly.",
+        "Chop the romaine and pepper and toss with the rice, beans and sliced chicken.",
+        "Whisk the olive oil, lime juice and cumin, then dress the salad."
+       ],
+       "stated_nutrients": {
+        "kcal": 650,
+        "carbs_g": 55,
+        "protein_g": 60,
+        "fat_g": 18,
+        "fiber_g": 9,
+        "sodium_mg": 100
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with quinoa, sweet potato and asparagus",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 110
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft, then cut it into pieces.",
+        "Warm the salmon and asparagus, and cook the quinoa.",
+        "Drizzle the salmon and asparagus with olive oil, lemon juice and minced garlic before serving with the quinoa and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 647,
+        "carbs_g": 56,
+        "protein_g": 40,
+        "fat_g": 24,
+        "fiber_g": 10,
+        "sodium_mg": 80
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3397,
+  "output_tokens": 3515,
+  "usd": 0.002097,
+  "llm_calls": 1,
+  "seconds": 14.53,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

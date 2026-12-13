@@ -1,0 +1,259 @@
+{
+ "case": "dev-006",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plate-method meal plan. No calorie or carb targets were given, so none are set. Build each plate roughly as half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate. Sodium and fat are estimates; check labels on canned and packaged items.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Warm the olive oil in a pan and saut\u00e9 the mushrooms and red bell pepper for about 3 minutes.",
+        "Add the spinach and cook until wilted.",
+        "Pour in the eggs and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 15,
+        "fiber_g": 4,
+        "sodium_mg": 600
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mix with the Greek yogurt, chopped celery and mustard.",
+        "Layer romaine on the whole-wheat bread, add the tuna salad and close the sandwich.",
+        "Serve with the apple on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 362.4,
+        "carbs_g": 50.4,
+        "protein_g": 33.4,
+        "fat_g": 4.1,
+        "sat_fat_g": 0.8,
+        "fiber_g": 8.6,
+        "sugar_g": 17.7,
+        "sodium_mg": 663.5
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 362,
+        "carbs_g": 50,
+        "protein_g": 33,
+        "fat_g": 5,
+        "fiber_g": 9,
+        "sodium_mg": 800
+       },
+       "computed_nutrients": {
+        "kcal": 362.4,
+        "carbs_g": 50.4,
+        "protein_g": 33.4,
+        "fat_g": 4.1,
+        "sat_fat_g": 0.8,
+        "fiber_g": 8.6,
+        "sugar_g": 17.7,
+        "sodium_mg": 663.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pot and soften the onion and red bell pepper.",
+        "Add the ground turkey and cook until browned.",
+        "Stir in the kidney beans, tomatoes, chili powder and cumin.",
+        "Simmer for about 20 minutes until thick, then serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 14,
+        "fiber_g": 14,
+        "sodium_mg": 250
+       },
+       "computed_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 25856,
+  "output_tokens": 3684,
+  "usd": 0.004428,
+  "llm_calls": 3,
+  "seconds": 16.0,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

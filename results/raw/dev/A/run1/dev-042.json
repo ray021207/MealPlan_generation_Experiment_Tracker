@@ -1,0 +1,182 @@
+{
+ "case": "dev-042",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this vegan plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goal is stated. Nutrient values are rough estimates. I can't advise on medicines, so please ask your care team about your medication.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with spinach and tomato on whole wheat toast",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a bowl and season with black pepper and a pinch of salt.",
+        "Warm the olive oil in a pan over medium heat and cook the tofu for about 5 minutes until lightly golden.",
+        "Dice the tomato and add it with the spinach, stirring until the spinach wilts.",
+        "Toast the whole wheat bread and serve the scramble on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 430,
+        "carbs_g": 34,
+        "protein_g": 34,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 350
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa bowl with broccoli and cucumber",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Spoon the cooked lentils and quinoa into a bowl.",
+        "Add the broccoli and sliced cucumber.",
+        "Whisk the lemon juice, olive oil and black pepper and pour over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 385,
+        "carbs_g": 60,
+        "protein_g": 21,
+        "fat_g": 8,
+        "fiber_g": 19,
+        "sodium_mg": 20
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh and vegetable stir fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 80
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 15
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into cubes and pan-fry in the canola oil until browned.",
+        "Add the minced garlic and ginger and cook for 1 minute.",
+        "Add the sliced bell pepper and zucchini and stir-fry for 3 to 4 minutes.",
+        "Stir in the low sodium soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 54,
+        "protein_g": 28,
+        "fat_g": 20,
+        "fiber_g": 5,
+        "sodium_mg": 470
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3368,
+  "output_tokens": 2606,
+  "usd": 0.00164,
+  "llm_calls": 1,
+  "seconds": 11.16,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

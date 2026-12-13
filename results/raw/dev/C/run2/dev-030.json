@@ -1,0 +1,283 @@
+{
+ "case": "dev-030",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your targets of 1600 kcal per day (about 533 kcal per meal) and 40 g carbs per meal. Nutrient values are estimates for this research prototype, not medical advice. Please review the plan with your care team, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast, milk, blueberries and almonds",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Whisk the egg and season with salt and black pepper.",
+        "Saute the mushrooms and pepper in olive oil, add spinach until wilted.",
+        "Add the egg and stir gently until just set.",
+        "Toast the bread and serve with the scramble.",
+        "Serve with milk, blueberries and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 506.5,
+        "carbs_g": 42.1,
+        "protein_g": 30.1,
+        "fat_g": 25.8,
+        "sat_fat_g": 6.0,
+        "fiber_g": 7.6,
+        "sugar_g": 21.0,
+        "sodium_mg": 619.4
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 509,
+        "carbs_g": 42,
+        "protein_g": 30,
+        "fat_g": 24,
+        "fiber_g": 6,
+        "sodium_mg": 550
+       },
+       "computed_nutrients": {
+        "kcal": 506.5,
+        "carbs_g": 42.1,
+        "protein_g": 30.1,
+        "fat_g": 25.8,
+        "sat_fat_g": 6.0,
+        "fiber_g": 7.6,
+        "sugar_g": 21.0,
+        "sodium_mg": 619.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables and cheddar",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Chop the hardboiled egg and celery, then mix with yogurt and mustard.",
+        "Spread the egg salad on the toast with sliced avocado.",
+        "Serve with cucumber, carrot sticks and cheddar on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 535.2,
+        "carbs_g": 40.9,
+        "protein_g": 32.0,
+        "fat_g": 27.7,
+        "sat_fat_g": 10.1,
+        "fiber_g": 8.2,
+        "sugar_g": 9.5,
+        "sodium_mg": 720.0
+       },
+       "citations": [
+        "recipe-l09",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 534,
+        "carbs_g": 40,
+        "protein_g": 31,
+        "fat_g": 26,
+        "fiber_g": 9,
+        "sodium_mg": 690
+       },
+       "computed_nutrients": {
+        "kcal": 535.2,
+        "carbs_g": 40.9,
+        "protein_g": 32.0,
+        "fat_g": 27.7,
+        "sat_fat_g": 10.1,
+        "fiber_g": 8.2,
+        "sugar_g": 9.5,
+        "sodium_mg": 720.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 140
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 90
+        }
+       ],
+       "steps": [
+        "Heat the canola oil and cook the garlic and ginger briefly.",
+        "Add the chicken, broccoli, pepper and mushrooms and stir-fry until tender.",
+        "Add the low-sodium soy sauce and toss.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.8,
+        "carbs_g": 38.7,
+        "protein_g": 51.8,
+        "fat_g": 14.8,
+        "sat_fat_g": 2.4,
+        "fiber_g": 7.1,
+        "sugar_g": 6.1,
+        "sodium_mg": 514.6
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 497,
+        "carbs_g": 41,
+        "protein_g": 50,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 650
+       },
+       "computed_nutrients": {
+        "kcal": 491.8,
+        "carbs_g": 38.7,
+        "protein_g": 51.8,
+        "fat_g": 14.8,
+        "sat_fat_g": 2.4,
+        "fiber_g": 7.1,
+        "sugar_g": 6.1,
+        "sodium_mg": 514.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7798,
+  "output_tokens": 5555,
+  "usd": 0.003557,
+  "llm_calls": 1,
+  "seconds": 23.43,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

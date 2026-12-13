@@ -1,0 +1,175 @@
+{
+ "case": "dev-028",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and sets no calorie or carb goal. Because of your milk allergy, all dairy foods are excluded. This is a research prototype, not medical advice. Please talk with your care team about your meal goals and any changes to your diet.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry walnut oatmeal with chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water according to package directions.",
+        "Stir in the chia seeds and cinnamon.",
+        "Top with the blueberries and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 358,
+        "carbs_g": 49,
+        "protein_g": 10,
+        "fat_g": 15,
+        "fiber_g": 10,
+        "sodium_mg": 5
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon salmon quinoa bowl",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Flake the cooked salmon over the quinoa.",
+        "Chop the cucumber and tomato and add them with the spinach.",
+        "Whisk the olive oil, lemon juice and black pepper and drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 498,
+        "carbs_g": 33,
+        "protein_g": 37,
+        "fat_g": 25,
+        "fiber_g": 6,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Roasted chicken with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "paprika",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the roasted chicken breast.",
+        "Bake or reheat the sweet potato until soft.",
+        "Steam the broccoli until tender.",
+        "Toss the broccoli with the olive oil, garlic and paprika, and serve with the chicken and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 412,
+        "carbs_g": 38,
+        "protein_g": 42,
+        "fat_g": 14,
+        "fiber_g": 7,
+        "sodium_mg": 235
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3389,
+  "output_tokens": 2478,
+  "usd": 0.001578,
+  "llm_calls": 1,
+  "seconds": 9.74,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

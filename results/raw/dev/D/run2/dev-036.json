@@ -1,0 +1,277 @@
+{
+ "case": "dev-036",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plan built from the recipes you supplied, scaled to your 1700 kcal and 45 g carbs per meal targets. Nutrient values are estimates and were checked by the validator. Breakfast sodium is highest because of the bread and feta; choose lower-sodium bread or reduce the feta if you need to. Medication questions should go to your care team.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast and avocado",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 80
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 15
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and pepper.",
+        "Saute mushrooms and pepper in olive oil for 3 minutes, add spinach until wilted.",
+        "Add eggs and feta and stir gently until just set.",
+        "Toast the bread and serve with sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 552.5,
+        "carbs_g": 44.0,
+        "protein_g": 28.2,
+        "fat_g": 30.4,
+        "sat_fat_g": 7.8,
+        "fiber_g": 9.2,
+        "sugar_g": 7.1,
+        "sodium_mg": 908.6
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 550,
+        "carbs_g": 45,
+        "protein_g": 27,
+        "fat_g": 31,
+        "fiber_g": 9,
+        "sodium_mg": 900
+       },
+       "computed_nutrients": {
+        "kcal": 552.5,
+        "carbs_g": 44.0,
+        "protein_g": 28.2,
+        "fat_g": 30.4,
+        "sat_fat_g": 7.8,
+        "fiber_g": 9.2,
+        "sugar_g": 7.1,
+        "sodium_mg": 908.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables and avocado",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and mix with yogurt, mustard and diced celery.",
+        "Spread the egg salad and mashed avocado on the toasted bread.",
+        "Serve with cucumber and carrot sticks, drizzled with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 575.9,
+        "carbs_g": 46.8,
+        "protein_g": 27.0,
+        "fat_g": 32.4,
+        "sat_fat_g": 6.5,
+        "fiber_g": 10.8,
+        "sugar_g": 10.0,
+        "sodium_mg": 571.9
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 576,
+        "carbs_g": 47,
+        "protein_g": 26,
+        "fat_g": 36,
+        "fiber_g": 10,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 575.9,
+        "carbs_g": 46.8,
+        "protein_g": 27.0,
+        "fat_g": 32.4,
+        "sat_fat_g": 6.5,
+        "fiber_g": 10.8,
+        "sugar_g": 10.0,
+        "sodium_mg": 571.9
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Saute onion and pepper in olive oil until soft.",
+        "Add turkey, cook through, then add beans, tomatoes and spices.",
+        "Simmer 20 minutes and top with sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 555.7,
+        "carbs_g": 46.2,
+        "protein_g": 44.2,
+        "fat_g": 24.2,
+        "sat_fat_g": 4.8,
+        "fiber_g": 16.5,
+        "sugar_g": 9.4,
+        "sodium_mg": 197.0
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 556,
+        "carbs_g": 46,
+        "protein_g": 43,
+        "fat_g": 24,
+        "fiber_g": 17,
+        "sodium_mg": 300
+       },
+       "computed_nutrients": {
+        "kcal": 555.7,
+        "carbs_g": 46.2,
+        "protein_g": 44.2,
+        "fat_g": 24.2,
+        "sat_fat_g": 4.8,
+        "fiber_g": 16.5,
+        "sugar_g": 9.4,
+        "sodium_mg": 197.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 43439,
+  "output_tokens": 7398,
+  "usd": 0.008043,
+  "llm_calls": 4,
+  "seconds": 30.1,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

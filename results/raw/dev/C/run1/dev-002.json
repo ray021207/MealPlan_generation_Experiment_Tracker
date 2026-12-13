@@ -1,0 +1,284 @@
+{
+ "case": "dev-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan is a research prototype, not medical advice. It meets your per-day calorie target (about 2000 kcal, about 667 per meal) and your 60 g carbs-per-meal target. Please check it with your care team before you use it, and talk to them about your medicines, which I can't advise on.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast, blueberries and milk",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Saute the mushrooms and pepper in the olive oil for about 3 minutes, then add the spinach and wilt it.",
+        "Pour in the eggs and stir gently until just set.",
+        "Toast the bread and serve with the scramble.",
+        "Serve with blueberries, a glass of milk and the almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 652.7,
+        "carbs_g": 59.7,
+        "protein_g": 37.7,
+        "fat_g": 31.0,
+        "sat_fat_g": 7.2,
+        "fiber_g": 10.9,
+        "sugar_g": 22.5,
+        "sodium_mg": 806.2
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 668,
+        "carbs_g": 64,
+        "protein_g": 32,
+        "fat_g": 32,
+        "fiber_g": 12,
+        "sodium_mg": 650
+       },
+       "computed_nutrients": {
+        "kcal": 652.7,
+        "carbs_g": 59.7,
+        "protein_g": 37.7,
+        "fat_g": 31.0,
+        "sat_fat_g": 7.2,
+        "fiber_g": 10.9,
+        "sugar_g": 22.5,
+        "sodium_mg": 806.2
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheese",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a dry pan and season it lightly.",
+        "Warm the black beans and corn.",
+        "Layer the rice, romaine, beans, corn and turkey in a bowl.",
+        "Top with salsa, sliced avocado and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 665.3,
+        "carbs_g": 60.6,
+        "protein_g": 50.4,
+        "fat_g": 26.6,
+        "sat_fat_g": 7.5,
+        "fiber_g": 15.9,
+        "sugar_g": 4.2,
+        "sodium_mg": 487.2
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 639,
+        "carbs_g": 57,
+        "protein_g": 49,
+        "fat_g": 27,
+        "fiber_g": 15,
+        "sodium_mg": 560
+       },
+       "computed_nutrients": {
+        "kcal": 665.3,
+        "carbs_g": 60.6,
+        "protein_g": 50.4,
+        "fat_g": 26.6,
+        "sat_fat_g": 7.5,
+        "fiber_g": 15.9,
+        "sugar_g": 4.2,
+        "sodium_mg": 487.2
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with brown rice",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and pepper until soft.",
+        "Add the turkey and brown it.",
+        "Stir in the kidney beans, tomatoes, chili powder and cumin, then simmer for 20 minutes.",
+        "Serve over the brown rice and top with grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 670.7,
+        "carbs_g": 63.9,
+        "protein_g": 50.2,
+        "fat_g": 25.7,
+        "sat_fat_g": 7.9,
+        "fiber_g": 15.1,
+        "sugar_g": 9.4,
+        "sodium_mg": 328.0
+       },
+       "citations": [
+        "recipe-d03",
+        "dga-09",
+        "niddk_heart-02"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 661,
+        "carbs_g": 61,
+        "protein_g": 48,
+        "fat_g": 25,
+        "fiber_g": 17,
+        "sodium_mg": 480
+       },
+       "computed_nutrients": {
+        "kcal": 670.7,
+        "carbs_g": 63.9,
+        "protein_g": 50.2,
+        "fat_g": 25.7,
+        "sat_fat_g": 7.9,
+        "fiber_g": 15.1,
+        "sugar_g": 9.4,
+        "sodium_mg": 328.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7774,
+  "output_tokens": 4594,
+  "usd": 0.003074,
+  "llm_calls": 1,
+  "seconds": 20.04,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

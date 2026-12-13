@@ -1,0 +1,150 @@
+{
+ "case": "dev-018",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile has no calorie or carbohydrate targets, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein, and a quarter high-fiber carbohydrate per meal, with no calorie or carb goal stated. Soy is excluded because of your listed allergy, so no tofu, tempeh, edamame, soymilk or soy sauce is used. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please talk with your care team about your medicines, your targets, and your meal goals.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl with walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or let them soak until soft.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add the blueberries and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 372,
+        "carbs_g": 43,
+        "protein_g": 23,
+        "fat_g": 13.5,
+        "fiber_g": 6.5,
+        "sodium_mg": 70
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, quinoa and broccoli bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the chicken and quinoa.",
+        "Steam or boil the broccoli until tender.",
+        "Dice the tomato and combine everything in a bowl.",
+        "Drizzle with olive oil and season with black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 430,
+        "carbs_g": 35,
+        "protein_g": 45,
+        "fat_g": 11.7,
+        "fiber_g": 6.7,
+        "sodium_mg": 135
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon garlic salmon with brown rice and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the salmon until it flakes easily.",
+        "Warm the brown rice.",
+        "Boil or steam the green beans.",
+        "Mince the garlic and mix with lemon juice, then spoon over the salmon, rice and beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 480,
+        "carbs_g": 44,
+        "protein_g": 38,
+        "fat_g": 16.6,
+        "fiber_g": 5.8,
+        "sodium_mg": 93
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3384,
+  "output_tokens": 2355,
+  "usd": 0.001516,
+  "llm_calls": 1,
+  "seconds": 9.67,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

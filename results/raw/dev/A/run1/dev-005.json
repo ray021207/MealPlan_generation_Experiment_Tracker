@@ -1,0 +1,162 @@
+{
+ "case": "dev-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. Nutrient values are rough estimates. Shellfish is excluded, and the plan is pescatarian. Please discuss your meal goals and any medicine questions with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oatmeal with blueberries and walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the milk over low heat for about 5 minutes, stirring often.",
+        "Top with blueberries and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 358,
+        "carbs_g": 48,
+        "protein_g": 13,
+        "fat_g": 15,
+        "fiber_g": 7,
+        "sodium_mg": 70
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable salad with feta",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 120
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber and tomato.",
+        "Toss with the lentils, crumbled feta, olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 317,
+        "carbs_g": 33,
+        "protein_g": 14,
+        "fat_g": 15,
+        "fiber_g": 11,
+        "sodium_mg": 243
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the salmon with garlic, lemon juice and black pepper until cooked through.",
+        "Steam the broccoli and serve it with the brown rice.",
+        "Drizzle the olive oil over the salmon and vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 466,
+        "carbs_g": 36,
+        "protein_g": 36,
+        "fat_g": 20,
+        "fiber_g": 5,
+        "sodium_mg": 100
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3392,
+  "output_tokens": 2489,
+  "usd": 0.001584,
+  "llm_calls": 1,
+  "seconds": 10.28,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

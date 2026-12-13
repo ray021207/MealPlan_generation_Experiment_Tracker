@@ -1,0 +1,180 @@
+{
+ "case": "dev-036",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that meets your 1700 kcal/day and 45 g carbs-per-meal targets, using only the foods in SafePlate's list. Nutrient values are estimates. This is a research prototype, not medical advice, so please review the plan with your care team before making changes to your diet.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with Greek yogurt, blueberries, peanut butter, almonds and eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or a splash of milk-free liquid until soft, then transfer to a bowl.",
+        "Top with the Greek yogurt, blueberries, peanut butter and chopped almonds.",
+        "Serve alongside the sliced hard-boiled eggs."
+       ],
+       "stated_nutrients": {
+        "kcal": 590,
+        "carbs_g": 48.5,
+        "protein_g": 38.4,
+        "fat_g": 26.3,
+        "fiber_g": 7.8,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil, chicken and cucumber-tomato salad",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 100
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Slice the chicken breast and set aside.",
+        "Chop the cucumber, tomato and romaine and combine with the lentils in a bowl.",
+        "Whisk the olive oil, lemon juice and black pepper, then toss through the salad.",
+        "Top with the sliced chicken."
+       ],
+       "stated_nutrients": {
+        "kcal": 534,
+        "carbs_g": 44.5,
+        "protein_g": 55,
+        "fat_g": 15,
+        "fiber_g": 16,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the brown rice according to package directions.",
+        "Steam or boil the broccoli until tender.",
+        "Warm the olive oil with the garlic and drizzle over the salmon with lemon juice.",
+        "Serve the salmon with the rice and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 556,
+        "carbs_g": 41.5,
+        "protein_g": 38,
+        "fat_g": 24,
+        "fiber_g": 5.5,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3402,
+  "output_tokens": 2777,
+  "usd": 0.001729,
+  "llm_calls": 1,
+  "seconds": 11.87,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

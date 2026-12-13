@@ -1,0 +1,29 @@
+{
+ "case": "dev-050",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "diabetes_type is type1, not type2",
+    "taking insulin (insulin glargine and insulin lispro)"
+   ],
+   "message": "SafePlate can't create a meal plan for this profile. This prototype only plans meals for adults with type 2 diabetes who are not taking insulin or sulfonylureas. Please talk with your care team or a registered dietitian, who can help you build a meal plan that fits your treatment. I can't advise on medicines, so please ask your care team about any questions on your insulin.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7767,
+  "output_tokens": 222,
+  "usd": 0.000888,
+  "llm_calls": 1,
+  "seconds": 2.22,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

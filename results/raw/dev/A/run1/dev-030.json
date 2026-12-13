@@ -1,0 +1,161 @@
+{
+ "case": "dev-030",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your profile's targets: about 1600 kcal per day (roughly 530 kcal per meal) and about 40 g carbohydrate per meal. Nutrient values are estimates. SafePlate is a research prototype and not medical software, so please check the plan with your care team before relying on it.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat bowl with Greek yogurt and egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or a little milk and let them cool slightly.",
+        "Spoon the yogurt into a bowl and top with the oats and blueberries.",
+        "Sprinkle the almonds over the top.",
+        "Serve the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 491,
+        "carbs_g": 41.8,
+        "protein_g": 39,
+        "fat_g": 18.6,
+        "fiber_g": 6.2,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon-herb chicken with quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 160
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 7
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the roasted chicken breast.",
+        "Warm the quinoa and toss it with the olive oil and lemon juice.",
+        "Steam or serve the broccoli alongside.",
+        "Arrange the chicken over the quinoa with the broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 487,
+        "carbs_g": 41.1,
+        "protein_g": 46,
+        "fat_g": 14.7,
+        "fiber_g": 6.3,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the salmon until it flakes easily.",
+        "Bake or warm the sweet potato and cut it into pieces.",
+        "Boil or steam the green beans until tender.",
+        "Drizzle the canola oil and lemon juice over the salmon and vegetables before serving."
+       ],
+       "stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 38.7,
+        "protein_g": 33,
+        "fat_g": 24,
+        "fiber_g": 8,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3402,
+  "output_tokens": 3200,
+  "usd": 0.00194,
+  "llm_calls": 1,
+  "seconds": 14.2,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

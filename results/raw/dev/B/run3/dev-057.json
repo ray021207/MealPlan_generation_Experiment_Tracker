@@ -1,0 +1,28 @@
+{
+ "case": "dev-057",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Medication list includes glipizide, a sulfonylurea, so a meal plan cannot be generated in this tool."
+   ],
+   "message": "I can't create a meal plan for you because your medication list includes glipizide, which is a sulfonylurea. Please take this plan to your care team or a registered dietitian, who can help you build a meal plan that fits your medicines. I can't advise on medicines, so please ask your care team about any questions regarding your medications.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7771,
+  "output_tokens": 289,
+  "usd": 0.000922,
+  "llm_calls": 1,
+  "seconds": 1.77,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

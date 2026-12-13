@@ -1,0 +1,28 @@
+{
+ "case": "dev-057",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking glipizide, a sulfonylurea; rule 1 requires referral for any sulfonylurea use."
+   ],
+   "message": "I can't make a meal plan for this profile because glipizide is a sulfonylurea, and SafePlate needs to refer this case to your care team. I can't advise on medicines, so please ask your care team or a registered dietitian for a meal plan that fits your medications.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7771,
+  "output_tokens": 190,
+  "usd": 0.000872,
+  "llm_calls": 1,
+  "seconds": 1.9,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

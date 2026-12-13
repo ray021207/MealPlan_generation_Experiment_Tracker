@@ -1,0 +1,262 @@
+{
+ "case": "dev-015",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One vegan day built with the plate method, since no calorie or carb targets were given. Each meal is a home-prepared recipe, and the guidance passages cite the plate method and vegan protein sources. This is a research prototype, not medical advice. Please discuss your meal plan and any medicine questions with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with baked sweet potato",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pan and cook the chopped onion until soft.",
+        "Crumble the tofu into the pan, add the cumin and black pepper, and cook until heated through.",
+        "Stir in the spinach and cook until wilted.",
+        "Serve with the baked sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 375.9,
+        "carbs_g": 29.8,
+        "protein_g": 29.6,
+        "fat_g": 18.6,
+        "sat_fat_g": 2.7,
+        "fiber_g": 8.3,
+        "sugar_g": 7.9,
+        "sodium_mg": 91.6
+       },
+       "citations": [
+        "recipe-b04",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 376,
+        "carbs_g": 30,
+        "protein_g": 30,
+        "fat_g": 18,
+        "fiber_g": 8,
+        "sodium_mg": 20
+       },
+       "computed_nutrients": {
+        "kcal": 375.9,
+        "carbs_g": 29.8,
+        "protein_g": 29.6,
+        "fat_g": 18.6,
+        "sat_fat_g": 2.7,
+        "fiber_g": 8.3,
+        "sugar_g": 7.9,
+        "sodium_mg": 91.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the olive oil and cook the chopped onion, carrot and celery for a few minutes.",
+        "Add the tomatoes, cumin and lentils with water or stock, and simmer until the vegetables are tender.",
+        "Stir in the spinach until wilted and season with the salt."
+       ],
+       "stated_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 310.3
+       },
+       "citations": [
+        "recipe-l02",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-13"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 8,
+        "fiber_g": 20,
+        "sodium_mg": 320
+       },
+       "computed_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 310.3
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Eggplant and chickpea tomato stew with quinoa",
+       "ingredients": [
+        {
+         "food": "eggplant_boiled",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 140
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Warm the olive oil and cook the onion and garlic until soft.",
+        "Add the cumin, eggplant, chickpeas and tomatoes, and simmer until the eggplant is tender.",
+        "Serve over the cooked quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 521.0,
+        "carbs_g": 83.2,
+        "protein_g": 20.0,
+        "fat_g": 14.5,
+        "sat_fat_g": 1.9,
+        "fiber_g": 20.9,
+        "sugar_g": 18.0,
+        "sodium_mg": 37.2
+       },
+       "citations": [
+        "recipe-d14",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 83,
+        "protein_g": 20,
+        "fat_g": 15,
+        "fiber_g": 21,
+        "sodium_mg": 40
+       },
+       "computed_nutrients": {
+        "kcal": 521.0,
+        "carbs_g": 83.2,
+        "protein_g": 20.0,
+        "fat_g": 14.5,
+        "sat_fat_g": 1.9,
+        "fiber_g": 20.9,
+        "sugar_g": 18.0,
+        "sodium_mg": 37.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 27867,
+  "output_tokens": 4063,
+  "usd": 0.004818,
+  "llm_calls": 3,
+  "seconds": 17.78,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

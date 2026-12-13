@@ -1,0 +1,195 @@
+{
+ "case": "dev-015",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a plate-method plan because no calorie or carbohydrate targets were given, so no numbers are stated for those. Each meal is about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate, and all foods are vegan. Nutrient values are rough estimates. SafePlate is a research prototype and not medical software, so please review the plan with your care team, especially before changing how you eat with your diabetes.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu spinach scramble with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a bowl with your hands.",
+        "Dice the onion and red bell pepper.",
+        "Heat the olive oil in a pan over medium heat and cook the onion and pepper for about 3 minutes.",
+        "Add the crumbled tofu and cook for 5 minutes, stirring.",
+        "Stir in the spinach until it wilts, then season with black pepper.",
+        "Toast the whole wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 418,
+        "carbs_g": 39,
+        "protein_g": 32,
+        "fat_g": 18,
+        "fiber_g": 9,
+        "sodium_mg": 345
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa power bowl",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Chop the cucumber, tomato and romaine into bite-sized pieces.",
+        "Layer the romaine in a bowl and top with the quinoa and lentils.",
+        "Add the cucumber, tomato and sliced avocado.",
+        "Whisk the lemon juice and olive oil together and drizzle over the bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 381,
+        "carbs_g": 58,
+        "protein_g": 17,
+        "fat_g": 12,
+        "fiber_g": 17,
+        "sodium_mg": 19
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into small cubes.",
+        "Heat the canola oil in a pan and brown the tempeh for about 5 minutes, then set aside.",
+        "Stir-fry the onion, garlic, ginger and bell pepper for 2 minutes.",
+        "Add the broccoli and a splash of water and cook for 3 minutes.",
+        "Return the tempeh to the pan, add the low-sodium soy sauce and toss.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 444,
+        "carbs_g": 50,
+        "protein_g": 29,
+        "fat_g": 18,
+        "fiber_g": 8,
+        "sodium_mg": 620
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3357,
+  "output_tokens": 3572,
+  "usd": 0.002122,
+  "llm_calls": 1,
+  "seconds": 13.94,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

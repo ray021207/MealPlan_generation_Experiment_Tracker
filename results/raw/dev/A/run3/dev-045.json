@@ -1,0 +1,165 @@
+{
+ "case": "dev-045",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built on the plate method because no calorie or carbohydrate targets were given, so none are stated. Fish and shellfish are excluded because of your allergies. Lean proteins and fiber-rich foods are chosen with saturated fat kept low. This is a research prototype, not medical advice. Please talk with your care team about your personal goals and any food questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with blueberries, almonds and chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the blueberries.",
+        "Sprinkle the almonds and chia seeds over the top and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 282,
+        "carbs_g": 28,
+        "protein_g": 22,
+        "fat_g": 11,
+        "fiber_g": 8,
+        "sodium_mg": 65
+       },
+       "citations": [
+        "Estimate based on USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken and quinoa salad with spinach and red pepper",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 7
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Slice the chicken into bite-sized pieces.",
+        "Combine the quinoa, spinach and chopped red pepper in a bowl.",
+        "Whisk the olive oil and lemon juice, then toss with the salad.",
+        "Add the chicken on top and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 428,
+        "carbs_g": 30,
+        "protein_g": 42,
+        "fat_g": 14,
+        "fiber_g": 6,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "Estimate based on USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pat dry.",
+        "Heat the canola oil in a pan and cook the tofu until golden, then set aside.",
+        "Add the garlic and broccoli to the pan and cook for 3 to 4 minutes.",
+        "Return the tofu, add the low-sodium soy sauce and toss.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 436,
+        "carbs_g": 46,
+        "protein_g": 29,
+        "fat_g": 18,
+        "fiber_g": 6,
+        "sodium_mg": 630
+       },
+       "citations": [
+        "Estimate based on USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3375,
+  "output_tokens": 2718,
+  "usd": 0.001697,
+  "llm_calls": 1,
+  "seconds": 11.43,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

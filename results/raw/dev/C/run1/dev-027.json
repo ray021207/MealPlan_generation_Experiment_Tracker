@@ -1,0 +1,296 @@
+{
+ "case": "dev-027",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan follows your calorie target (about 600 kcal per meal) and carb target (about 45 g per meal) and is vegetarian. It is a research prototype, not medical advice, so please review it with your care team or a registered dietitian. I can't advise on medicines, including metformin; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with feta, avocado, orange and whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the mushrooms and pepper and cook until soft, about 4 minutes.",
+        "Add the spinach and let it wilt.",
+        "Beat the eggs with salt and pepper, pour into the pan and gently scramble.",
+        "Crumble in the feta at the end.",
+        "Toast the whole-wheat bread and serve with the sliced avocado.",
+        "Serve with the orange on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 599.3,
+        "carbs_g": 42.7,
+        "protein_g": 32.6,
+        "fat_g": 34.9,
+        "sat_fat_g": 10.8,
+        "fiber_g": 11.0,
+        "sugar_g": 17.6,
+        "sodium_mg": 947.0
+       },
+       "citations": [
+        "recipe-b02",
+        "recipe-b11",
+        "dga-01",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 601,
+        "carbs_g": 41,
+        "protein_g": 33,
+        "fat_g": 22,
+        "fiber_g": 10,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 599.3,
+        "carbs_g": 42.7,
+        "protein_g": 32.6,
+        "fat_g": 34.9,
+        "sat_fat_g": 10.8,
+        "fiber_g": 11.0,
+        "sugar_g": 17.6,
+        "sodium_mg": 947.0
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with hummus and crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "hummus",
+         "grams": 30
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and mash with the yogurt and mustard.",
+        "Stir in the diced celery.",
+        "Spread hummus on one slice of toast, add the egg salad and cheddar, then close the sandwich.",
+        "Serve with sliced cucumber and carrot sticks dressed with the olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 587.4,
+        "carbs_g": 46.8,
+        "protein_g": 32.7,
+        "fat_g": 30.6,
+        "sat_fat_g": 9.1,
+        "fiber_g": 8.5,
+        "sugar_g": 9.9,
+        "sodium_mg": 826.0
+       },
+       "citations": [
+        "recipe-l09",
+        "dga-01",
+        "dga-05",
+        "dga-13",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 566,
+        "carbs_g": 46,
+        "protein_g": 33,
+        "fat_g": 22,
+        "fiber_g": 8,
+        "sodium_mg": 800
+       },
+       "computed_nutrients": {
+        "kcal": 587.4,
+        "carbs_g": 46.8,
+        "protein_g": 32.7,
+        "fat_g": 30.6,
+        "sat_fat_g": 9.1,
+        "fiber_g": 8.5,
+        "sugar_g": 9.9,
+        "sodium_mg": 826.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 200
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 10
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu, then pan-fry in half the canola oil until golden.",
+        "Remove the tofu and stir-fry the garlic and ginger briefly.",
+        "Add the broccoli, pepper and mushrooms and stir-fry until tender-crisp.",
+        "Return the tofu, add the soy sauce and toss.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 573.6,
+        "carbs_g": 45.7,
+        "protein_g": 42.9,
+        "fat_g": 29.2,
+        "sat_fat_g": 3.7,
+        "fiber_g": 11.5,
+        "sugar_g": 5.3,
+        "sodium_mg": 438.6
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "dga-07",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 577,
+        "carbs_g": 46,
+        "protein_g": 43,
+        "fat_g": 20,
+        "fiber_g": 11,
+        "sodium_mg": 600
+       },
+       "computed_nutrients": {
+        "kcal": 573.6,
+        "carbs_g": 45.7,
+        "protein_g": 42.9,
+        "fat_g": 29.2,
+        "sat_fat_g": 3.7,
+        "fiber_g": 11.5,
+        "sugar_g": 5.3,
+        "sodium_mg": 438.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8490,
+  "output_tokens": 4508,
+  "usd": 0.003103,
+  "llm_calls": 1,
+  "seconds": 20.09,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

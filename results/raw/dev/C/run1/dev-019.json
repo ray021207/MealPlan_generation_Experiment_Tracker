@@ -1,0 +1,261 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day meal plan from a research prototype, not medical advice. It meets your calorie target (about 600 kcal per meal) and carb target (about 50 g per meal) using estimates. Your medication was not considered for any dosing or timing; please talk with your care team about your medicines and meal plan.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with Greek yogurt, blueberries, chia and boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Mix oats, yogurt, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries and peanut butter.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 574.9,
+        "carbs_g": 47.6,
+        "protein_g": 43.0,
+        "fat_g": 24.6,
+        "sat_fat_g": 5.8,
+        "fiber_g": 9.5,
+        "sugar_g": 14.5,
+        "sodium_mg": 202.8
+       },
+       "citations": [
+        "recipe-b01",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 580,
+        "carbs_g": 46,
+        "protein_g": 42,
+        "fat_g": 23,
+        "fiber_g": 11,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 574.9,
+        "carbs_g": 47.6,
+        "protein_g": 43.0,
+        "fat_g": 24.6,
+        "sat_fat_g": 5.8,
+        "fiber_g": 9.5,
+        "sugar_g": 14.5,
+        "sodium_mg": 202.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with avocado, cheddar and an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Mix tuna, yogurt, celery and mustard.",
+        "Layer romaine, tuna mix, sliced avocado and cheddar on the whole-wheat bread.",
+        "Serve with the apple."
+       ],
+       "stated_nutrients": {
+        "kcal": 552.0,
+        "carbs_g": 48.1,
+        "protein_g": 42.1,
+        "fat_g": 22.9,
+        "sat_fat_g": 9.2,
+        "fiber_g": 10.2,
+        "sugar_g": 15.7,
+        "sodium_mg": 881.8
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 551,
+        "carbs_g": 47,
+        "protein_g": 40,
+        "fat_g": 22,
+        "fiber_g": 11,
+        "sodium_mg": 640
+       },
+       "computed_nutrients": {
+        "kcal": 552.0,
+        "carbs_g": 48.1,
+        "protein_g": 42.1,
+        "fat_g": 22.9,
+        "sat_fat_g": 9.2,
+        "fiber_g": 10.2,
+        "sugar_g": 15.7,
+        "sodium_mg": 881.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato, bulgur and feta",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 170
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 210
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Bake the cod with lemon juice, oregano and half the olive oil until flaky.",
+        "Steam or boil the zucchini and toss with chopped tomato.",
+        "Warm the bulgur, then combine with the vegetables, remaining olive oil and crumbled feta.",
+        "Serve the cod on top."
+       ],
+       "stated_nutrients": {
+        "kcal": 575.6,
+        "carbs_g": 47.9,
+        "protein_g": 51.7,
+        "fat_g": 21.1,
+        "sat_fat_g": 6.1,
+        "fiber_g": 12.1,
+        "sugar_g": 4.7,
+        "sodium_mg": 493.0
+       },
+       "citations": [
+        "recipe-d07",
+        "dga-06",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 577,
+        "carbs_g": 48,
+        "protein_g": 37,
+        "fat_g": 20,
+        "fiber_g": 11,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 575.6,
+        "carbs_g": 47.9,
+        "protein_g": 51.7,
+        "fat_g": 21.1,
+        "sat_fat_g": 6.1,
+        "fiber_g": 12.1,
+        "sugar_g": 4.7,
+        "sodium_mg": 493.0
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 16916,
+  "output_tokens": 5597,
+  "usd": 0.00449,
+  "llm_calls": 2,
+  "seconds": 24.16,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

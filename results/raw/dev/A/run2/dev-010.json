@@ -1,0 +1,173 @@
+{
+ "case": "dev-010",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that meets your calorie target (about 700 kcal per meal) and carb target (about 55 g per meal). Eggs are left out because of your egg allergy. Values are estimates, so please check them against the labels of the foods you buy. This plan is not medical advice. Please talk to your care team about your medicines and your overall diet.",
+   "targets_used": {
+    "calories_per_day": 2100,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and berry yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or add them to a bowl as they are.",
+        "Spoon the yogurt over the oats.",
+        "Top with blueberries, chopped almonds, walnuts and chia seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 637,
+        "carbs_g": 57,
+        "protein_g": 39,
+        "fat_g": 28,
+        "fiber_g": 13,
+        "sodium_mg": 60
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, brown rice and avocado bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 170
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken and warm it through.",
+        "Build the bowl with rice, steamed broccoli and chopped tomato.",
+        "Add sliced avocado.",
+        "Drizzle with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 672,
+        "carbs_g": 56,
+        "protein_g": 57,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 90
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato, quinoa and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 170
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the salmon with garlic and lemon juice until it flakes easily.",
+        "Bake the sweet potato until soft and serve it with the quinoa.",
+        "Steam the green beans and drizzle everything with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 679,
+        "carbs_g": 57,
+        "protein_g": 49,
+        "fat_g": 29,
+        "fiber_g": 11,
+        "sodium_mg": 80
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3397,
+  "output_tokens": 3259,
+  "usd": 0.001969,
+  "llm_calls": 1,
+  "seconds": 14.01,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

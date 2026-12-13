@@ -1,0 +1,159 @@
+{
+ "case": "dev-031",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No carb or calorie targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate. It avoids egg and dairy because of your allergies and stays vegetarian. Nutrient values are rough estimates. Please check any questions about your medicine with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and berry bowl with soymilk",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Top with blueberries and chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 403,
+        "carbs_g": 51,
+        "protein_g": 17,
+        "fat_g": 15,
+        "fiber_g": 10,
+        "sodium_mg": 95
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and spinach brown rice bowl",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Combine the warm lentils and brown rice in a bowl.",
+        "Add spinach, sliced cucumber and diced tomato.",
+        "Dress with olive oil and lemon juice, then season with black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 403,
+        "carbs_g": 60,
+        "protein_g": 15,
+        "fat_g": 12,
+        "fiber_g": 13,
+        "sodium_mg": 20
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Ginger tofu with broccoli and sweet potato",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cube the tofu and pan-fry until golden.",
+        "Stir in minced garlic and ginger, then add the low-sodium soy sauce.",
+        "Serve with steamed broccoli and baked sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 340,
+        "carbs_g": 37,
+        "protein_g": 28,
+        "fat_g": 12,
+        "fiber_g": 6,
+        "sodium_mg": 500
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3373,
+  "output_tokens": 2636,
+  "usd": 0.001655,
+  "llm_calls": 1,
+  "seconds": 10.99,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

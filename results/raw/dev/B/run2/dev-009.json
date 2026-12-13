@@ -1,0 +1,208 @@
+{
+ "case": "dev-009",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan using the plate method, since no calorie or carb targets were given in your profile, so no calorie or carb goals are stated. Meals are quick to prepare. This is a research prototype, not medical advice. Please talk with your care team about your meal plan and any questions about your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pan over medium heat.",
+        "Add the mushrooms and pepper and cook until soft, then add the spinach until wilted.",
+        "Beat the eggs with salt and pepper, pour into the pan and stir gently until just set.",
+        "Toast the bread and serve alongside the scramble."
+       ],
+       "stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 16,
+        "fiber_g": 4,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Shrimp, zucchini and quinoa bowl",
+       "ingredients": [
+        {
+         "food": "shrimp_cooked",
+         "grams": 110
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Warm the zucchini gently in a pan with half the olive oil.",
+        "Dice the tomato and combine with the zucchini, shrimp and quinoa.",
+        "Dress with the remaining olive oil, lemon juice and chopped basil.",
+        "Serve warm or at room temperature."
+       ],
+       "stated_nutrients": {
+        "kcal": 373,
+        "carbs_g": 35,
+        "protein_g": 34,
+        "fat_g": 14,
+        "fiber_g": 6,
+        "sodium_mg": 300
+       },
+       "citations": [
+        "recipe-l07",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a wok or large pan.",
+        "Add garlic and ginger for about 30 seconds.",
+        "Add the mushrooms, pepper and broccoli and stir-fry until tender.",
+        "Add the sliced chicken and low-sodium soy sauce, toss to heat through.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 52,
+        "protein_g": 47,
+        "fat_g": 16,
+        "fiber_g": 8,
+        "sodium_mg": 650
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06",
+        "dga-09"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7783,
+  "output_tokens": 2170,
+  "usd": 0.001863,
+  "llm_calls": 1,
+  "seconds": 9.19,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

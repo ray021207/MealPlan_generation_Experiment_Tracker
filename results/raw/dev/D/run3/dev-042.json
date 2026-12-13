@@ -1,0 +1,245 @@
+{
+ "case": "dev-042",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One vegan day built with the plate method because no calorie or carb targets were given, so no calorie or carb goal is stated. Protein is high at each meal, per your preference. Your protein serving goal from the guidance is about 118\u2013157 g per day at your body weight, and this day provides about 91 g, so you may want to discuss a higher-protein target with your care team or a registered dietitian. I can't advise on your metformin; please ask your care team about medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with baked sweet potato",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Crumble the tofu and cook with the chopped onion in olive oil until golden.",
+        "Add the spinach and cumin and cook until wilted.",
+        "Season with black pepper and serve with the baked sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 375.9,
+        "carbs_g": 29.8,
+        "protein_g": 29.6,
+        "fat_g": 18.6,
+        "sat_fat_g": 2.7,
+        "fiber_g": 8.3,
+        "sugar_g": 7.9,
+        "sodium_mg": 91.6
+       },
+       "citations": [
+        "recipe-b04",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 376,
+        "carbs_g": 30,
+        "protein_g": 30,
+        "fat_g": 11,
+        "fiber_g": 8,
+        "sodium_mg": 30
+       },
+       "computed_nutrients": {
+        "kcal": 375.9,
+        "carbs_g": 29.8,
+        "protein_g": 29.6,
+        "fat_g": 18.6,
+        "sat_fat_g": 2.7,
+        "fiber_g": 8.3,
+        "sugar_g": 7.9,
+        "sodium_mg": 91.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tempeh and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Heat the canola oil and stir-fry the tempeh until browned.",
+        "Add garlic, ginger, pepper and broccoli and stir-fry briefly.",
+        "Add the low-sodium soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 478.1,
+        "carbs_g": 51.6,
+        "protein_g": 27.4,
+        "fat_g": 21.2,
+        "sat_fat_g": 4.4,
+        "fiber_g": 6.7,
+        "sugar_g": 4.4,
+        "sodium_mg": 423.2
+       },
+       "citations": [
+        "recipe-l06",
+        "dga-01",
+        "niddk_healthy_living-03",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 52,
+        "protein_g": 27,
+        "fat_g": 27,
+        "fiber_g": 7,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 478.1,
+        "carbs_g": 51.6,
+        "protein_g": 27.4,
+        "fat_g": 21.2,
+        "sat_fat_g": 4.4,
+        "fiber_g": 6.7,
+        "sugar_g": 4.4,
+        "sodium_mg": 423.2
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cut the zucchini and pepper and roast or saut\u00e9 them in olive oil.",
+        "Warm the tempeh and serve it with the quinoa and roasted vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 33,
+        "fiber_g": 7,
+        "sodium_mg": 20
+       },
+       "computed_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 27235,
+  "output_tokens": 4091,
+  "usd": 0.004769,
+  "llm_calls": 3,
+  "seconds": 18.4,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

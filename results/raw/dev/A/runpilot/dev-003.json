@@ -1,0 +1,171 @@
+{
+ "case": "dev-003",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb targets were given, so this plan follows the plate method and states no calorie or carb goals. Peanut has been left out and all meals are vegetarian. Nutrient values are rough estimates. This is a research prototype, not medical advice, and it does not cover medication questions. Please check meal choices with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and berry bowl with Greek yogurt",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or add them to a bowl as they are.",
+        "Top with the Greek yogurt, blueberries and chia seeds.",
+        "Stir and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 334,
+        "carbs_g": 48,
+        "protein_g": 22,
+        "fat_g": 7,
+        "fiber_g": 9,
+        "sodium_mg": 68
+       },
+       "citations": [
+        "SafePlate estimate from allowed food list"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil, quinoa and spinach salad",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 90
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Chop the pepper and cucumber.",
+        "Combine the lentils, quinoa, spinach, pepper and cucumber in a bowl.",
+        "Whisk the olive oil and lemon juice, pour over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 341,
+        "carbs_g": 49,
+        "protein_g": 16,
+        "fat_g": 11,
+        "fiber_g": 14,
+        "sodium_mg": 59
+       },
+       "citations": [
+        "SafePlate estimate from allowed food list"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pat dry.",
+        "Heat the canola oil and cook the tofu until golden, then set aside.",
+        "Stir-fry the garlic, broccoli and zucchini for about 3 minutes.",
+        "Return the tofu, add the soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 451,
+        "carbs_g": 52,
+        "protein_g": 28,
+        "fat_g": 17,
+        "fiber_g": 7,
+        "sodium_mg": 580
+       },
+       "citations": [
+        "SafePlate estimate from allowed food list"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3368,
+  "output_tokens": 2944,
+  "usd": 0.001809,
+  "llm_calls": 1,
+  "seconds": 11.94,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

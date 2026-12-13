@@ -1,0 +1,167 @@
+{
+ "case": "dev-018",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal, with no calorie or carb goal stated. Soy is excluded because of your listed allergy, so no tofu, tempeh, edamame, soymilk or soy sauce is used. This is a research prototype, not medical advice. Please check any meal plan with your care team, especially around your medications.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and pepper egg scramble with whole wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the red pepper and cook for 2 minutes, then add the spinach until it wilts.",
+        "Beat the eggs with black pepper, pour into the pan and stir gently until just set.",
+        "Toast the whole wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 375,
+        "carbs_g": 32,
+        "protein_g": 23,
+        "fat_g": 18,
+        "fiber_g": 8,
+        "sodium_mg": 380
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken with quinoa, broccoli and carrots",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the quinoa according to package directions and keep warm.",
+        "Steam or boil the broccoli for about 4 minutes.",
+        "Slice the chicken and the carrots.",
+        "Toss the quinoa, broccoli and carrots with olive oil and lemon juice, and top with the chicken."
+       ],
+       "stated_nutrients": {
+        "kcal": 485,
+        "carbs_g": 46,
+        "protein_g": 47,
+        "fat_g": 13,
+        "fiber_g": 8,
+        "sodium_mg": 175
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked cod with sweet potato and garlic green beans",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut it into wedges.",
+        "Flake the cooked cod and set aside with a squeeze of lemon juice.",
+        "Boil the green beans for about 5 minutes, then toss with olive oil and minced garlic.",
+        "Serve the cod with the sweet potato and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 386,
+        "carbs_g": 40,
+        "protein_g": 41,
+        "fat_g": 7,
+        "fiber_g": 8,
+        "sodium_mg": 210
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3384,
+  "output_tokens": 2854,
+  "usd": 0.001765,
+  "llm_calls": 1,
+  "seconds": 11.62,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

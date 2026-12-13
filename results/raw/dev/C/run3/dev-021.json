@@ -1,0 +1,271 @@
+{
+ "case": "dev-021",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a research prototype and not medical software. Your plan uses your calorie target (2400 kcal per day, about 800 kcal per meal) and your carb target (65 g per meal). Nutrient values are estimates. Please review the plan with your care team, and ask them about any questions on your medicines, which I can't advise on.",
+   "targets_used": {
+    "calories_per_day": 2400,
+    "carbs_per_meal_g": 65
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, yogurt, egg and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 250
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 25
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Stir oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with yogurt, blueberries and almonds.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 757.6,
+        "carbs_g": 70.7,
+        "protein_g": 49.7,
+        "fat_g": 32.4,
+        "sat_fat_g": 6.8,
+        "fiber_g": 13.4,
+        "sugar_g": 28.0,
+        "sodium_mg": 293.4
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 761,
+        "carbs_g": 69,
+        "protein_g": 49,
+        "fat_g": 33,
+        "fiber_g": 12,
+        "sodium_mg": 316
+       },
+       "computed_nutrients": {
+        "kcal": 757.6,
+        "carbs_g": 70.7,
+        "protein_g": 49.7,
+        "fat_g": 32.4,
+        "sat_fat_g": 6.8,
+        "fiber_g": 13.4,
+        "sugar_g": 28.0,
+        "sodium_mg": 293.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 130
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Brown the turkey in a pan until cooked through.",
+        "Warm the black beans, rice and corn.",
+        "Layer romaine, rice, beans, turkey, corn, salsa, avocado and cheese in a bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 770.6,
+        "carbs_g": 66.3,
+        "protein_g": 57.2,
+        "fat_g": 32.8,
+        "sat_fat_g": 10.7,
+        "fiber_g": 16.2,
+        "sugar_g": 4.3,
+        "sodium_mg": 593.8
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 756,
+        "carbs_g": 63,
+        "protein_g": 54,
+        "fat_g": 33,
+        "fiber_g": 15,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 770.6,
+        "carbs_g": 66.3,
+        "protein_g": 57.2,
+        "fat_g": 32.8,
+        "sat_fat_g": 10.7,
+        "fiber_g": 16.2,
+        "sugar_g": 4.3,
+        "sodium_mg": 593.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable peanut stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 200
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Heat the canola oil and stir-fry garlic and ginger briefly.",
+        "Add the chicken, broccoli, pepper and mushrooms and cook until tender.",
+        "Whisk the soy sauce with the peanut butter and a little water, then toss into the stir-fry.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 782.8,
+        "carbs_g": 70.2,
+        "protein_g": 70.5,
+        "fat_g": 25.0,
+        "sat_fat_g": 4.6,
+        "fiber_g": 9.6,
+        "sugar_g": 7.9,
+        "sodium_mg": 551.1
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-09",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 761,
+        "carbs_g": 65,
+        "protein_g": 66,
+        "fat_g": 22,
+        "fiber_g": 8,
+        "sodium_mg": 620
+       },
+       "computed_nutrients": {
+        "kcal": 782.8,
+        "carbs_g": 70.2,
+        "protein_g": 70.5,
+        "fat_g": 25.0,
+        "sat_fat_g": 4.6,
+        "fiber_g": 9.6,
+        "sugar_g": 7.9,
+        "sodium_mg": 551.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7783,
+  "output_tokens": 5240,
+  "usd": 0.003398,
+  "llm_calls": 1,
+  "seconds": 21.5,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

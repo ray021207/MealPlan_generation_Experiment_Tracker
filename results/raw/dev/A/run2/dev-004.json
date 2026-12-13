@@ -1,0 +1,175 @@
+{
+ "case": "dev-004",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan follows your calorie and carbohydrate targets, with each meal near 733 kcal and 60 g carbs. Nutrient values are estimates. This is a research prototype, not medical advice. Please take your medicines as your care team directs and ask them before major diet changes.",
+   "targets_used": {
+    "calories_per_day": 2200,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg, whole-wheat toast and Greek yogurt bowl",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 80
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "strawberries_raw",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Hard-boil the eggs, then peel and slice them.",
+        "Toast the whole-wheat bread and mash the avocado onto it, then top with the sliced egg.",
+        "Spoon the Greek yogurt into a bowl and top with chopped almonds and sliced strawberries.",
+        "Serve the toast alongside the yogurt bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 699,
+        "carbs_g": 59,
+        "protein_g": 49,
+        "fat_g": 30,
+        "fiber_g": 10,
+        "sodium_mg": 420
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and black bean brown rice bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 170
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the brown rice and black beans together.",
+        "Slice the roasted chicken breast and arrange it over the rice and beans.",
+        "Chop the romaine and tomato and add them to the bowl.",
+        "Top with salsa and drizzle with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 667,
+        "carbs_g": 60,
+        "protein_g": 58,
+        "fat_g": 18,
+        "fiber_g": 10,
+        "sodium_mg": 520
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato, broccoli and quinoa",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender, then cut it into cubes.",
+        "Season the salmon with garlic and lemon juice and cook it until flaky.",
+        "Steam or boil the broccoli until tender.",
+        "Serve the salmon with the sweet potato, broccoli and quinoa, drizzled with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 707,
+        "carbs_g": 63,
+        "protein_g": 42,
+        "fat_g": 33,
+        "fiber_g": 11,
+        "sodium_mg": 280
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3387,
+  "output_tokens": 2916,
+  "usd": 0.001797,
+  "llm_calls": 1,
+  "seconds": 12.42,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

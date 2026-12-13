@@ -1,0 +1,247 @@
+{
+ "case": "dev-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb targets were given, so this one-day plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and does not state calorie or carb goals. It is a vegetarian plan with no allergies listed. This is a research prototype, not medical software, so please check it with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the mushrooms and pepper and cook for 3 to 4 minutes.",
+        "Add the spinach and cook until wilted.",
+        "Beat the eggs with the salt and black pepper, pour into the pan and stir gently until just set.",
+        "Toast the whole-wheat bread and serve with the scramble."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 17,
+        "fiber_g": 4,
+        "sodium_mg": 420
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 530.8
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and celery.",
+        "Mix the eggs with the yogurt and mustard and season to taste.",
+        "Spread the egg salad on the whole-wheat bread.",
+        "Serve with sliced cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 391.5,
+        "carbs_g": 41.6,
+        "protein_g": 25.8,
+        "fat_g": 13.6,
+        "sat_fat_g": 3.9,
+        "fiber_g": 6.8,
+        "sugar_g": 9.6,
+        "sodium_mg": 567.5
+       },
+       "citations": [
+        "recipe-l09",
+        "dga-02",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 392,
+        "carbs_g": 42,
+        "protein_g": 26,
+        "fat_g": 15,
+        "fiber_g": 7,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 391.5,
+        "carbs_g": 41.6,
+        "protein_g": 25.8,
+        "fat_g": 13.6,
+        "sat_fat_g": 3.9,
+        "fiber_g": 6.8,
+        "sugar_g": 9.6,
+        "sodium_mg": 567.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into strips and pan-fry in half the olive oil until golden.",
+        "Roast the zucchini and pepper with the remaining olive oil until tender.",
+        "Warm the quinoa and serve with the tempeh and roasted vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-13",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 25,
+        "fiber_g": 7,
+        "sodium_mg": 60
+       },
+       "computed_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8617,
+  "output_tokens": 2376,
+  "usd": 0.00205,
+  "llm_calls": 1,
+  "seconds": 10.36,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,243 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your targets: each meal's carbohydrate is close to your 45 g per-meal target, and each meal's energy is close to your 1600 kcal/day target divided across three meals. It avoids milk and all dairy, and uses no pork. Estimates are approximate. This is a research prototype, not medical advice. Please review it with your care team or a registered dietitian, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg, black beans and avocado",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Scramble the eggs in a pan over medium heat until just set.",
+        "Warm the corn tortillas and black beans.",
+        "Fill the tortillas with eggs, beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 511.8,
+        "carbs_g": 45.6,
+        "protein_g": 28.8,
+        "fat_g": 24.9,
+        "sat_fat_g": 6.3,
+        "fiber_g": 13.1,
+        "sugar_g": 2.8,
+        "sodium_mg": 454.5
+       },
+       "citations": [
+        "recipe-b08",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 510,
+        "carbs_g": 43,
+        "protein_g": 31,
+        "fat_g": 22,
+        "fiber_g": 12,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 511.8,
+        "carbs_g": 45.6,
+        "protein_g": 28.8,
+        "fat_g": 24.9,
+        "sat_fat_g": 6.3,
+        "fiber_g": 13.1,
+        "sugar_g": 2.8,
+        "sodium_mg": 454.5
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 190
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato and cut it into cubes.",
+        "Place spinach in a bowl and top with the salmon and sweet potato.",
+        "Dress with olive oil and balsamic vinegar."
+       ],
+       "stated_nutrients": {
+        "kcal": 526.9,
+        "carbs_g": 42.9,
+        "protein_g": 31.8,
+        "fat_g": 25.3,
+        "sat_fat_g": 4.4,
+        "fiber_g": 7.4,
+        "sugar_g": 14.0,
+        "sodium_mg": 183.6
+       },
+       "citations": [
+        "recipe-l11",
+        "niddk_healthy_living-01",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 526,
+        "carbs_g": 42,
+        "protein_g": 31,
+        "fat_g": 22,
+        "fiber_g": 8,
+        "sodium_mg": 200
+       },
+       "computed_nutrients": {
+        "kcal": 526.9,
+        "carbs_g": 42.9,
+        "protein_g": 31.8,
+        "fat_g": 25.3,
+        "sat_fat_g": 4.4,
+        "fiber_g": 7.4,
+        "sugar_g": 14.0,
+        "sodium_mg": 183.6
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a wok and cook garlic and ginger briefly.",
+        "Add chicken and stir-fry until cooked through.",
+        "Add the vegetables and cook until tender-crisp.",
+        "Stir in low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 483.4,
+        "carbs_g": 43.9,
+        "protein_g": 46.1,
+        "fat_g": 14.2,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 500.6
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 485,
+        "carbs_g": 45,
+        "protein_g": 47,
+        "fat_g": 18,
+        "fiber_g": 7,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 483.4,
+        "carbs_g": 43.9,
+        "protein_g": 46.1,
+        "fat_g": 14.2,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.4,
+        "sugar_g": 6.1,
+        "sodium_mg": 500.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 19853,
+  "output_tokens": 5323,
+  "usd": 0.004647,
+  "llm_calls": 2,
+  "seconds": 22.29,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

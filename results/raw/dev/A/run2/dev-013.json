@@ -1,0 +1,175 @@
+{
+ "case": "dev-013",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that fits your 1700 kcal/day and 45 g carbs per meal targets. Tree nuts (almonds, walnuts) are left out because of your allergy. Please confirm the estimates with your care team or a dietitian, and ask them about any medicine questions, since I can't advise on medicines.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with Greek yogurt, peanut butter and strawberries",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "strawberries_raw",
+         "grams": 120
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk until soft.",
+        "Stir in the Greek yogurt and cinnamon.",
+        "Top with sliced strawberries and peanut butter.",
+        "Serve with the sliced hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 572,
+        "carbs_g": 42.3,
+        "protein_g": 43,
+        "fat_g": 27,
+        "fiber_g": 4.5,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Quinoa chickpea salad with chicken",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 60
+        },
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 50
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber and tomato.",
+        "Slice the chicken breast.",
+        "Combine the quinoa, chickpeas and vegetables in a bowl.",
+        "Whisk the olive oil and lemon juice, pour over, and top with the chicken."
+       ],
+       "stated_nutrients": {
+        "kcal": 533,
+        "carbs_g": 43.2,
+        "protein_g": 47,
+        "fat_g": 14,
+        "fiber_g": 9,
+        "sodium_mg": 250
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 160
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut it into pieces.",
+        "Steam or boil the broccoli until just tender.",
+        "Brush the salmon with olive oil and lemon juice, and add garlic.",
+        "Bake the salmon until it flakes easily and serve with the vegetables and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 551,
+        "carbs_g": 43.5,
+        "protein_g": 40,
+        "fat_g": 26,
+        "fiber_g": 8,
+        "sodium_mg": 100
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3398,
+  "output_tokens": 3488,
+  "usd": 0.002084,
+  "llm_calls": 1,
+  "seconds": 14.79,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,187 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your plan avoids milk and dairy because of your milk allergy, contains no pork, and meets your targets of 1600 kcal per day and 45 g carbs per meal. The calorie and carb figures are estimates, so check them with your care team or a dietitian. This is a research prototype and not medical advice; please talk with your care team about your medicines and any changes to your diet.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg and black beans",
+       "ingredients": [
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Warm the corn tortillas in a dry pan.",
+        "Scramble the egg in a lightly oiled pan until just set.",
+        "Warm the black beans and mash them slightly.",
+        "Fill the tortillas with egg, beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 514,
+        "carbs_g": 46,
+        "protein_g": 29,
+        "fat_g": 24,
+        "fiber_g": 12,
+        "sodium_mg": 420
+       },
+       "citations": [
+        "recipe-b08",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 50
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in the olive oil over medium heat and season with cumin.",
+        "Warm the black beans and corn.",
+        "Layer the brown rice, turkey, beans, corn and shredded romaine in a bowl.",
+        "Top with salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 508,
+        "carbs_g": 44,
+        "protein_g": 46,
+        "fat_g": 16,
+        "fiber_g": 10,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and red pepper until soft.",
+        "Add the turkey and brown it.",
+        "Stir in the tomatoes, kidney beans, chili powder and cumin.",
+        "Simmer for about 20 minutes until thickened."
+       ],
+       "stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 15,
+        "fiber_g": 14,
+        "sodium_mg": 300
+       },
+       "citations": [
+        "recipe-d03",
+        "dga-09",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9264,
+  "output_tokens": 3181,
+  "usd": 0.002517,
+  "llm_calls": 1,
+  "seconds": 13.58,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

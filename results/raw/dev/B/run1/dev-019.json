@@ -1,0 +1,216 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day pescatarian plan aimed at your 1800 kcal/day and 50 g carbs per meal targets. Nutrient values are estimates, and this is a research prototype, not medical advice. Please review the plan with your care team or a registered dietitian, and ask them about any questions on your medications.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast and blueberries",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Warm the olive oil in a pan, then soften the mushrooms and pepper for about 3 minutes.",
+        "Add the spinach and stir until wilted.",
+        "Pour in the eggs and gently scramble, adding the cheddar near the end.",
+        "Toast the whole-wheat bread and serve with the scramble and blueberries."
+       ],
+       "stated_nutrients": {
+        "kcal": 555,
+        "carbs_g": 47,
+        "protein_g": 26,
+        "fat_g": 26,
+        "fiber_g": 7,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with avocado, almonds and apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mix with the yogurt, chopped celery and mustard.",
+        "Layer the romaine and tuna mix on the whole-wheat bread, adding sliced avocado.",
+        "Drizzle the romaine with olive oil before closing the sandwich.",
+        "Serve with the apple and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 549,
+        "carbs_g": 52,
+        "protein_g": 33,
+        "fat_g": 22,
+        "fiber_g": 12,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon salmon with zucchini, tomato and bulgur",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 220
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Season the salmon with lemon juice and oregano, then bake or pan-sear until cooked through.",
+        "Steam or boil the zucchini until tender.",
+        "Chop the tomato and toss with the zucchini, olive oil and lemon juice.",
+        "Serve over warm bulgur with the salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 558,
+        "carbs_g": 49,
+        "protein_g": 40,
+        "fat_g": 24,
+        "fiber_g": 12,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "recipe-d07",
+        "dga-05",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7770,
+  "output_tokens": 4685,
+  "usd": 0.003119,
+  "llm_calls": 1,
+  "seconds": 20.1,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

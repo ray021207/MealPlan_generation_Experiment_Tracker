@@ -1,0 +1,297 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One vegetarian day planned to your targets of 2500 kcal per day and 70 g carbs per meal. Each meal is built on a recipe from the list and adjusted by grams. This is a research prototype, not medical advice. Please review it with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with yogurt, nuts and walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "almonds",
+         "grams": 30
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk until thick.",
+        "Slice the banana and stir it in with the peanut butter.",
+        "Top with the Greek yogurt, almonds and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 763.0,
+        "carbs_g": 70.6,
+        "protein_g": 39.7,
+        "fat_g": 39.4,
+        "sat_fat_g": 4.7,
+        "fiber_g": 12.3,
+        "sugar_g": 23.8,
+        "sodium_mg": 162.2
+       },
+       "citations": [
+        "recipe-b05",
+        "recipe-b03",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 765,
+        "carbs_g": 68,
+        "protein_g": 39,
+        "fat_g": 38,
+        "fiber_g": 13,
+        "sodium_mg": 120
+       },
+       "computed_nutrients": {
+        "kcal": 763.0,
+        "carbs_g": 70.6,
+        "protein_g": 39.7,
+        "fat_g": 39.4,
+        "sat_fat_g": 4.7,
+        "fiber_g": 12.3,
+        "sugar_g": 23.8,
+        "sodium_mg": 162.2
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea and tofu bowl with tahini and avocado",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "tahini",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Warm the chickpeas and brown rice together.",
+        "Press and cube the tofu, then pan-fry until golden.",
+        "Toss the cucumber, tomato and spinach with lemon juice and olive oil.",
+        "Build the bowl with rice, chickpeas, tofu and vegetables.",
+        "Top with feta, sliced avocado, almonds and tahini."
+       ],
+       "stated_nutrients": {
+        "kcal": 895.8,
+        "carbs_g": 72.6,
+        "protein_g": 42.8,
+        "fat_g": 53.6,
+        "sat_fat_g": 10.2,
+        "fiber_g": 21.5,
+        "sugar_g": 10.0,
+        "sodium_mg": 416.7
+       },
+       "citations": [
+        "recipe-l04",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 840,
+        "carbs_g": 66,
+        "protein_g": 35,
+        "fat_g": 48,
+        "fiber_g": 15,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 895.8,
+        "carbs_g": 72.6,
+        "protein_g": 42.8,
+        "fat_g": 53.6,
+        "sat_fat_g": 10.2,
+        "fiber_g": 21.5,
+        "sugar_g": 10.0,
+        "sodium_mg": 416.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice, quinoa and edamame",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 60
+        },
+        {
+         "food": "edamame_prepared",
+         "grams": 50
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu, then stir-fry in canola oil until browned.",
+        "Add garlic, ginger, mushrooms, pepper and broccoli and stir-fry until tender.",
+        "Add the soy sauce and edamame.",
+        "Serve over brown rice and quinoa, topped with pumpkin seeds and a drizzle of olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 781.3,
+        "carbs_g": 70.8,
+        "protein_g": 48.3,
+        "fat_g": 39.3,
+        "sat_fat_g": 5.4,
+        "fiber_g": 16.0,
+        "sugar_g": 7.2,
+        "sodium_mg": 441.2
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 782,
+        "carbs_g": 71,
+        "protein_g": 48,
+        "fat_g": 28,
+        "fiber_g": 10,
+        "sodium_mg": 600
+       },
+       "computed_nutrients": {
+        "kcal": 781.3,
+        "carbs_g": 70.8,
+        "protein_g": 48.3,
+        "fat_g": 39.3,
+        "sat_fat_g": 5.4,
+        "fiber_g": 16.0,
+        "sugar_g": 7.2,
+        "sodium_mg": 441.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 32188,
+  "output_tokens": 8473,
+  "usd": 0.007455,
+  "llm_calls": 3,
+  "seconds": 36.48,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

@@ -1,0 +1,255 @@
+{
+ "case": "dev-015",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegan plan built with the plate method, since no calorie or carbohydrate targets were given, so I have not set any calorie or carb goal. Each meal is based on a recipe from the provided list and includes non-starchy vegetables, a protein food and a high-fiber carb. The nutrient values are estimates. This is a research prototype and not medical advice. Please ask your care team about your medicines and about any targets for your meal plan.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Chia pudding with strawberries and pumpkin seeds",
+       "ingredients": [
+        {
+         "food": "chia_seeds",
+         "grams": 25
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 240
+        },
+        {
+         "food": "strawberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Stir chia seeds into soymilk and refrigerate for at least 2 hours or overnight until thickened.",
+        "Slice the strawberries and spoon them over the pudding.",
+        "Sprinkle the pumpkin seeds on top and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 339.0,
+        "carbs_g": 34.4,
+        "protein_g": 15.7,
+        "fat_g": 17.1,
+        "sat_fat_g": 2.2,
+        "fiber_g": 12.6,
+        "sugar_g": 14.6,
+        "sodium_mg": 128.1
+       },
+       "citations": [
+        "recipe-b09",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 339,
+        "carbs_g": 34,
+        "protein_g": 16,
+        "fat_g": 22,
+        "fiber_g": 13,
+        "sodium_mg": 120
+       },
+       "computed_nutrients": {
+        "kcal": 339.0,
+        "carbs_g": 34.4,
+        "protein_g": 15.7,
+        "fat_g": 17.1,
+        "sat_fat_g": 2.2,
+        "fiber_g": 12.6,
+        "sugar_g": 14.6,
+        "sodium_mg": 128.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Edamame and wild rice bowl with crunchy slaw",
+       "ingredients": [
+        {
+         "food": "edamame_prepared",
+         "grams": 120
+        },
+        {
+         "food": "wild_rice_cooked",
+         "grams": 140
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "cabbage_raw",
+         "grams": 60
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 8
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the wild rice and let it cool slightly.",
+        "Shred the carrots and cabbage finely.",
+        "Whisk the soy sauce, grated ginger and canola oil into a dressing and toss with the slaw.",
+        "Divide the rice into a bowl, top with edamame and slaw."
+       ],
+       "stated_nutrients": {
+        "kcal": 373.3,
+        "carbs_g": 49.8,
+        "protein_g": 21.9,
+        "fat_g": 11.9,
+        "sat_fat_g": 1.2,
+        "fiber_g": 11.8,
+        "sugar_g": 8.0,
+        "sodium_mg": 344.9
+       },
+       "citations": [
+        "recipe-l12",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-13",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 373,
+        "carbs_g": 50,
+        "protein_g": 22,
+        "fat_g": 13,
+        "fiber_g": 12,
+        "sodium_mg": 520
+       },
+       "computed_nutrients": {
+        "kcal": 373.3,
+        "carbs_g": 49.8,
+        "protein_g": 21.9,
+        "fat_g": 11.9,
+        "sat_fat_g": 1.2,
+        "fiber_g": 11.8,
+        "sugar_g": 8.0,
+        "sodium_mg": 344.9
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Lentil and cauliflower curry with brown rice",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 160
+        },
+        {
+         "food": "cauliflower_boiled",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 2
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Heat the canola oil and soften the chopped onion, garlic and ginger.",
+        "Add the cumin, tomatoes, cauliflower and lentils, and simmer until the cauliflower is tender.",
+        "Stir in the spinach until wilted.",
+        "Serve over the cooked brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 468.0,
+        "carbs_g": 74.8,
+        "protein_g": 22.8,
+        "fat_g": 11.1,
+        "sat_fat_g": 1.1,
+        "fiber_g": 21.4,
+        "sugar_g": 10.7,
+        "sodium_mg": 82.6
+       },
+       "citations": [
+        "recipe-d04",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-13",
+        "dga-07"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 468,
+        "carbs_g": 75,
+        "protein_g": 23,
+        "fat_g": 11,
+        "fiber_g": 21,
+        "sodium_mg": 60
+       },
+       "computed_nutrients": {
+        "kcal": 468.0,
+        "carbs_g": 74.8,
+        "protein_g": 22.8,
+        "fat_g": 11.1,
+        "sat_fat_g": 1.1,
+        "fiber_g": 21.4,
+        "sugar_g": 10.7,
+        "sodium_mg": 82.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8492,
+  "output_tokens": 2637,
+  "usd": 0.002168,
+  "llm_calls": 1,
+  "seconds": 11.61,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

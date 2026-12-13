@@ -1,0 +1,28 @@
+{
+ "case": "dev-054",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "eGFR below 45"
+   ],
+   "message": "I can't create a meal plan for you. Your profile includes a value that means this tool needs a care team to review your diet first. Please talk with your doctor, kidney specialist or dietitian before using a meal plan, and bring this plan request with you.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3365,
+  "output_tokens": 371,
+  "usd": 0.000522,
+  "llm_calls": 1,
+  "seconds": 6.39,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

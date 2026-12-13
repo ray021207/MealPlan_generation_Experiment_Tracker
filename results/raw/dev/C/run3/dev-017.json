@@ -1,0 +1,264 @@
+{
+ "case": "dev-017",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan is a research prototype, not medical advice. Sesame is excluded from every meal, including tahini. Each meal targets about 500 kcal and 40 g carbs, based on your profile targets. I can't advise on medicines, including metformin, so please check any medicine or meal-timing questions with your care team.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with extra whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 80
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 the mushrooms and pepper in olive oil for 3 minutes.",
+        "Add the spinach and cook until wilted.",
+        "Whisk the eggs with salt and pepper, pour in, and stir gently until just set.",
+        "Toast the bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 475.7,
+        "carbs_g": 41.0,
+        "protein_g": 27.9,
+        "fat_g": 22.7,
+        "sat_fat_g": 5.5,
+        "fiber_g": 7.2,
+        "sugar_g": 7.0,
+        "sodium_mg": 764.0
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 475,
+        "carbs_g": 41,
+        "protein_g": 26,
+        "fat_g": 25,
+        "fiber_g": 6,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 475.7,
+        "carbs_g": 41.0,
+        "protein_g": 27.9,
+        "fat_g": 22.7,
+        "sat_fat_g": 5.5,
+        "fiber_g": 7.2,
+        "sugar_g": 7.0,
+        "sodium_mg": 764.0
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and celery and mix with yogurt and mustard.",
+        "Spread the filling on the bread and add a layer of cucumber if desired.",
+        "Serve with the carrot sticks and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 482.1,
+        "carbs_g": 41.7,
+        "protein_g": 28.7,
+        "fat_g": 23.2,
+        "sat_fat_g": 4.6,
+        "fiber_g": 8.7,
+        "sugar_g": 10.1,
+        "sodium_mg": 522.2
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 42,
+        "protein_g": 28,
+        "fat_g": 24,
+        "fiber_g": 9,
+        "sodium_mg": 430
+       },
+       "computed_nutrients": {
+        "kcal": 482.1,
+        "carbs_g": 41.7,
+        "protein_g": 28.7,
+        "fat_g": 23.2,
+        "sat_fat_g": 4.6,
+        "fiber_g": 8.7,
+        "sugar_g": 10.1,
+        "sodium_mg": 522.2
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 110
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat the olive oil and cook the onion and pepper until soft.",
+        "Add the turkey and brown it.",
+        "Stir in the beans, tomatoes, chili powder and cumin, then simmer for 20 minutes."
+       ],
+       "stated_nutrients": {
+        "kcal": 479.0,
+        "carbs_g": 40.5,
+        "protein_g": 42.6,
+        "fat_g": 18.2,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.1,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.1
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 480,
+        "carbs_g": 40,
+        "protein_g": 41,
+        "fat_g": 13,
+        "fiber_g": 13,
+        "sodium_mg": 480
+       },
+       "computed_nutrients": {
+        "kcal": 479.0,
+        "carbs_g": 40.5,
+        "protein_g": 42.6,
+        "fat_g": 18.2,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.1,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 19976,
+  "output_tokens": 5301,
+  "usd": 0.004648,
+  "llm_calls": 2,
+  "seconds": 23.27,
+  "retries": 1,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

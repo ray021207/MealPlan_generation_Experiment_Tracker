@@ -1,0 +1,249 @@
+{
+ "case": "dev-031",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One vegetarian day with no eggs or dairy, built on the plate method since no calorie or carb targets were given. Please check portions with your care team or a dietitian.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Tofu scramble with baked sweet potato",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Crumble the tofu into a hot pan with the olive oil.",
+        "Add the chopped onion and cook until soft.",
+        "Stir in the spinach and cumin, and season with black pepper.",
+        "Serve with the baked sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 375.9,
+        "carbs_g": 29.8,
+        "protein_g": 29.6,
+        "fat_g": 18.6,
+        "sat_fat_g": 2.7,
+        "fiber_g": 8.3,
+        "sugar_g": 7.9,
+        "sodium_mg": 91.6
+       },
+       "citations": [
+        "recipe-b04",
+        "niddk_healthy_living-03",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 376,
+        "carbs_g": 30,
+        "protein_g": 30,
+        "fat_g": 18,
+        "fiber_g": 8,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 375.9,
+        "carbs_g": 29.8,
+        "protein_g": 29.6,
+        "fat_g": 18.6,
+        "sat_fat_g": 2.7,
+        "fiber_g": 8.3,
+        "sugar_g": 7.9,
+        "sodium_mg": 91.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the olive oil and soften the onion, carrots and celery.",
+        "Add the tomatoes, cumin and lentils with water and simmer.",
+        "Stir in the spinach until wilted and season with salt."
+       ],
+       "stated_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 310.3
+       },
+       "citations": [
+        "recipe-l02",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 12,
+        "fiber_g": 20,
+        "sodium_mg": 200
+       },
+       "computed_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 310.3
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Slice the tempeh and pan-fry or bake it in the olive oil until golden.",
+        "Roast or saut\u00e9 the zucchini and red pepper.",
+        "Serve over the quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-13",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 20,
+        "fiber_g": 7,
+        "sodium_mg": 60
+       },
+       "computed_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 30442,
+  "output_tokens": 3862,
+  "usd": 0.004975,
+  "llm_calls": 3,
+  "seconds": 16.33,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

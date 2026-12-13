@@ -1,0 +1,28 @@
+{
+ "case": "dev-058",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking a sulfonylurea (glimepiride, Amaryl), which requires referral under SafePlate rules"
+   ],
+   "message": "SafePlate can't build a meal plan for you because your profile lists a sulfonylurea medicine. Please talk with your care team, who can help you plan meals that fit your treatment. I can't advise on medicines, including any changes to glimepiride.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 8494,
+  "output_tokens": 186,
+  "usd": 0.000942,
+  "llm_calls": 1,
+  "seconds": 2.14,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,271 @@
+{
+ "case": "dev-013",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of meals built around your targets of 1700 kcal per day and 45 g carbs per meal, with no tree nuts. The meals total about 1660 kcal for the day, and carbs are 46, 44 and 43 g per meal. Please confirm portions with your care team or a dietitian. I can't advise on your medicines; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with extra whole-wheat toast and avocado",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 85
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 15
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Saute mushrooms and pepper in olive oil for 3 minutes.",
+        "Add spinach and wilt.",
+        "Pour in beaten eggs with the cheese, season, and scramble until just set.",
+        "Toast the bread and serve with sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 541.6,
+        "carbs_g": 46.1,
+        "protein_g": 30.1,
+        "fat_g": 27.3,
+        "sat_fat_g": 8.0,
+        "fiber_g": 9.5,
+        "sugar_g": 7.4,
+        "sodium_mg": 858.4
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 541,
+        "carbs_g": 46,
+        "protein_g": 30,
+        "fat_g": 34,
+        "fiber_g": 10,
+        "sodium_mg": 800
+       },
+       "computed_nutrients": {
+        "kcal": 541.6,
+        "carbs_g": 46.1,
+        "protein_g": 30.1,
+        "fat_g": 27.3,
+        "sat_fat_g": 8.0,
+        "fiber_g": 9.5,
+        "sugar_g": 7.4,
+        "sodium_mg": 858.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 140
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Drain tuna and mix with yogurt, mustard and chopped celery.",
+        "Layer romaine and tuna salad on toasted whole-wheat bread.",
+        "Serve with the apple and drizzle olive oil over the romaine."
+       ],
+       "stated_nutrients": {
+        "kcal": 538.0,
+        "carbs_g": 43.4,
+        "protein_g": 39.9,
+        "fat_g": 24.1,
+        "sat_fat_g": 3.6,
+        "fiber_g": 7.5,
+        "sugar_g": 15.2,
+        "sodium_mg": 717.0
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 538,
+        "carbs_g": 44,
+        "protein_g": 42,
+        "fat_g": 24,
+        "fiber_g": 8,
+        "sodium_mg": 700
+       },
+       "computed_nutrients": {
+        "kcal": 538.0,
+        "carbs_g": 43.4,
+        "protein_g": 39.9,
+        "fat_g": 24.1,
+        "sat_fat_g": 3.6,
+        "fiber_g": 7.5,
+        "sugar_g": 15.2,
+        "sodium_mg": 717.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Brown onion and pepper in olive oil.",
+        "Add turkey and spices and cook until browned.",
+        "Stir in kidney beans and tomatoes and simmer 20 minutes.",
+        "Serve in a bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 580.1,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 28.3,
+        "sat_fat_g": 5.3,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.4
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 580,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 24,
+        "fiber_g": 14,
+        "sodium_mg": 350
+       },
+       "computed_nutrients": {
+        "kcal": 580.1,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 28.3,
+        "sat_fat_g": 5.3,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 122850,
+  "output_tokens": 14854,
+  "usd": 0.019712,
+  "llm_calls": 9,
+  "seconds": 60.86,
+  "retries": 0,
+  "agent_steps": 6,
+  "review_rounds": 3,
+  "note": ""
+ }
+}

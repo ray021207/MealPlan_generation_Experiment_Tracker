@@ -1,0 +1,28 @@
+{
+ "case": "dev-059",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "eating_disorder is true"
+   ],
+   "message": "SafePlate can't create a meal plan for this profile. Because of a recorded eating-related condition, please talk with your care team or a registered dietitian about a meal plan that suits you.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7755,
+  "output_tokens": 136,
+  "usd": 0.000843,
+  "llm_calls": 1,
+  "seconds": 1.83,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

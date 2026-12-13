@@ -1,0 +1,168 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day halal plan that avoids milk and dairy because of your milk allergy. Each meal is set to about 1600 kcal per day divided across three meals and about 45 g carbohydrate per meal, as in your profile. These are estimates, so check the numbers against your own labels. This is a research prototype and not medical advice. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat, banana and egg breakfast with almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Cook the oats in water until soft.",
+        "Stir in sliced banana and chia seeds.",
+        "Serve with the sliced hard-boiled eggs, chopped almonds and a side of raw spinach."
+       ],
+       "stated_nutrients": {
+        "kcal": 489,
+        "carbs_g": 47,
+        "protein_g": 25,
+        "fat_g": 24,
+        "fiber_g": 11.5,
+        "sodium_mg": 130
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and chicken bowl with broccoli and cucumber salad",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 165
+        },
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 50
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the lentils and broccoli.",
+        "Slice the chicken and place it over the lentils with the broccoli.",
+        "Toss the cucumber and tomato with olive oil and lemon juice and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 487,
+        "carbs_g": 44.5,
+        "protein_g": 56,
+        "fat_g": 10.4,
+        "fiber_g": 17.5,
+        "sodium_mg": 100
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon salmon with quinoa and roasted asparagus",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 170
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Season the salmon with garlic and lemon juice and cook until it flakes.",
+        "Serve over the warm quinoa.",
+        "Add the cooked asparagus and sliced red bell pepper on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 498,
+        "carbs_g": 44,
+        "protein_g": 40,
+        "fat_g": 18.5,
+        "fiber_g": 7.7,
+        "sodium_mg": 90
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3392,
+  "output_tokens": 3528,
+  "usd": 0.002103,
+  "llm_calls": 1,
+  "seconds": 14.61,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

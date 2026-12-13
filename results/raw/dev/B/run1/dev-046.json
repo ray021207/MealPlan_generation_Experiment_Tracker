@@ -1,0 +1,234 @@
+{
+ "case": "dev-046",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan is built to your 1900 kcal/day and 50 g carbs-per-meal targets, and follows your pescatarian diet. Nutrient values are estimates, so check them against your labels. This is a research prototype, not medical advice. Please review the plan with your care team, and ask them about your medicines, since I can't advise on those.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast, blueberries, Greek yogurt and almonds",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 mushrooms and red pepper in olive oil for 3 minutes.",
+        "Add spinach and wilt it.",
+        "Beat the eggs with salt and pepper, pour into the pan and scramble until just set.",
+        "Serve with toasted whole-wheat bread, a bowl of Greek yogurt topped with blueberries, and the almonds on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 620,
+        "carbs_g": 52,
+        "protein_g": 38,
+        "fat_g": 28,
+        "fiber_g": 9,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup with tuna and cottage cheese",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 120
+        },
+        {
+         "food": "cottage_cheese_1pct",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 onion, carrot and celery in olive oil for 5 minutes.",
+        "Add tomatoes, cumin, lentils and a little water, then simmer for 15 minutes.",
+        "Stir in spinach until wilted and season with salt.",
+        "Serve the soup with the tuna and cottage cheese on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 590,
+        "carbs_g": 52,
+        "protein_g": 38,
+        "fat_g": 12,
+        "fiber_g": 15,
+        "sodium_mg": 450
+       },
+       "citations": [
+        "recipe-l02",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato, bulgur and edamame",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 170
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 200
+        },
+        {
+         "food": "olive_oil",
+         "grams": 13
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        },
+        {
+         "food": "edamame_prepared",
+         "grams": 60
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Season the cod with lemon juice and oregano and bake until it flakes.",
+        "Steam or boil the zucchini and edamame.",
+        "Warm the bulgur, then toss with tomato, olive oil, zucchini and edamame.",
+        "Serve with the cod and sprinkle with almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 611,
+        "carbs_g": 52,
+        "protein_g": 40,
+        "fat_g": 22,
+        "fiber_g": 14,
+        "sodium_mg": 450
+       },
+       "citations": [
+        "recipe-d07",
+        "dga-06",
+        "dga-05",
+        "niddk_healthy_living-01",
+        "niddk_heart-02"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7767,
+  "output_tokens": 5022,
+  "usd": 0.003288,
+  "llm_calls": 1,
+  "seconds": 22.55,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

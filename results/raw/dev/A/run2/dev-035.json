@@ -1,0 +1,177 @@
+{
+ "case": "dev-035",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this one-day plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. The nutrient values are rough estimates, not exact figures. This plan is a research prototype and not medical advice. Please talk with your care team about your meal goals and any changes to your diet or medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or add them dry to a bowl of yogurt, following package directions.",
+        "Stir in the yogurt and top with blueberries, chopped almonds and a pinch of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 418,
+        "carbs_g": 54,
+        "protein_g": 25,
+        "fat_g": 12,
+        "fiber_g": 9,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "Estimates based on USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken quinoa salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool slightly.",
+        "Chop the vegetables and slice the chicken.",
+        "Toss everything with olive oil and lemon juice, then season with a little black pepper if desired."
+       ],
+       "stated_nutrients": {
+        "kcal": 510,
+        "carbs_g": 45,
+        "protein_g": 47,
+        "fat_g": 16,
+        "fiber_g": 7,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimates based on USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and greens",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender.",
+        "Roast or bake the salmon with garlic and a little olive oil.",
+        "Steam the broccoli and asparagus until tender-crisp and serve with the salmon and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 513,
+        "carbs_g": 48,
+        "protein_g": 41,
+        "fat_g": 20,
+        "fiber_g": 11,
+        "sodium_mg": 90
+       },
+       "citations": [
+        "Estimates based on USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3356,
+  "output_tokens": 2693,
+  "usd": 0.001682,
+  "llm_calls": 1,
+  "seconds": 11.01,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,234 @@
+{
+ "case": "dev-012",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan uses the plate method because no calorie or carbohydrate targets were given in your profile, so no numbers are set. It is a research prototype and not medical advice. Please talk with your care team or a registered dietitian before changing your eating plan, and ask them about any questions on your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt with raspberries and walnuts",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the raspberries and walnuts.",
+        "Sprinkle with cinnamon and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 289.7,
+        "carbs_g": 21.4,
+        "protein_g": 28.8,
+        "fat_g": 11.3,
+        "sat_fat_g": 1.2,
+        "fiber_g": 6.7,
+        "sugar_g": 12.0,
+        "sodium_mg": 91.2
+       },
+       "citations": [
+        "recipe-b03",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-02"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 290,
+        "carbs_g": 22,
+        "protein_g": 30,
+        "fat_g": 10,
+        "fiber_g": 7,
+        "sodium_mg": 90
+       },
+       "computed_nutrients": {
+        "kcal": 289.7,
+        "carbs_g": 21.4,
+        "protein_g": 28.8,
+        "fat_g": 11.3,
+        "sat_fat_g": 1.2,
+        "fiber_g": 6.7,
+        "sugar_g": 12.0,
+        "sodium_mg": 91.2
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and mash them with the yogurt and mustard.",
+        "Stir in the chopped celery.",
+        "Spread the egg salad on the whole-wheat bread.",
+        "Serve with the cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 391.5,
+        "carbs_g": 41.6,
+        "protein_g": 25.8,
+        "fat_g": 13.6,
+        "sat_fat_g": 3.9,
+        "fiber_g": 6.8,
+        "sugar_g": 9.6,
+        "sodium_mg": 567.5
+       },
+       "citations": [
+        "recipe-l09",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 392,
+        "carbs_g": 42,
+        "protein_g": 26,
+        "fat_g": 13,
+        "fiber_g": 7,
+        "sodium_mg": 480
+       },
+       "computed_nutrients": {
+        "kcal": 391.5,
+        "carbs_g": 41.6,
+        "protein_g": 25.8,
+        "fat_g": 13.6,
+        "sat_fat_g": 3.9,
+        "fiber_g": 6.8,
+        "sugar_g": 9.6,
+        "sodium_mg": 567.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cut the tempeh into strips and brown them in the olive oil.",
+        "Warm the quinoa.",
+        "Add the zucchini and red bell pepper and cook until just tender.",
+        "Serve the tempeh over the quinoa with the vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       },
+       "citations": [
+        "recipe-d15",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-05",
+        "dga-13"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 528,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 25,
+        "fiber_g": 7,
+        "sodium_mg": 25
+       },
+       "computed_nutrients": {
+        "kcal": 528.0,
+        "carbs_g": 47.2,
+        "protein_g": 34.0,
+        "fat_g": 26.1,
+        "sat_fat_g": 6.0,
+        "fiber_g": 6.6,
+        "sugar_g": 6.3,
+        "sodium_mg": 34.4
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8617,
+  "output_tokens": 2330,
+  "usd": 0.002027,
+  "llm_calls": 1,
+  "seconds": 9.9,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

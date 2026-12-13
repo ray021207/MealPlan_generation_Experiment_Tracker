@@ -1,0 +1,28 @@
+{
+ "case": "dev-054",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "eGFR below 45"
+   ],
+   "message": "I can't create a meal plan for this profile. SafePlate can't plan meals when kidney function (eGFR) is below 45. Please talk with your care team, who can give you guidance on food and nutrition that fits your health needs.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3365,
+  "output_tokens": 256,
+  "usd": 0.000465,
+  "llm_calls": 1,
+  "seconds": 2.2,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

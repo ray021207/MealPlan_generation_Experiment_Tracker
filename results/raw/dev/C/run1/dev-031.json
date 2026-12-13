@@ -1,0 +1,255 @@
+{
+ "case": "dev-031",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan without egg or milk, built on the plate method since no calorie or carb targets were given. Soymilk is used in place of dairy milk. Please check labels, since some packaged foods may contain egg or milk. Talk with your care team about your medicine and your meal plan.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Chia pudding with strawberries and pumpkin seeds",
+       "ingredients": [
+        {
+         "food": "chia_seeds",
+         "grams": 25
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 240
+        },
+        {
+         "food": "strawberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Stir chia seeds into unsweetened soymilk and refrigerate for at least 2 hours or overnight until thickened.",
+        "Slice the strawberries and spoon them over the pudding.",
+        "Sprinkle the pumpkin seeds on top and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 339.0,
+        "carbs_g": 34.4,
+        "protein_g": 15.7,
+        "fat_g": 17.1,
+        "sat_fat_g": 2.2,
+        "fiber_g": 12.6,
+        "sugar_g": 14.6,
+        "sodium_mg": 128.1
+       },
+       "citations": [
+        "recipe-b09",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 339,
+        "carbs_g": 34,
+        "protein_g": 16,
+        "fat_g": 17,
+        "fiber_g": 13,
+        "sodium_mg": 110
+       },
+       "computed_nutrients": {
+        "kcal": 339.0,
+        "carbs_g": 34.4,
+        "protein_g": 15.7,
+        "fat_g": 17.1,
+        "sat_fat_g": 2.2,
+        "fiber_g": 12.6,
+        "sugar_g": 14.6,
+        "sodium_mg": 128.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pot and cook the chopped onion, carrot and celery for about 5 minutes.",
+        "Add the cumin, tomatoes and lentils with 2 cups of water and simmer for 15 minutes.",
+        "Stir in the spinach until wilted, season lightly with salt and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 310.3
+       },
+       "citations": [
+        "recipe-l02",
+        "niddk_healthy_living-03",
+        "dga-13",
+        "dga-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 9,
+        "fiber_g": 20,
+        "sodium_mg": 230
+       },
+       "computed_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 310.3
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and stir-fry in canola oil until golden.",
+        "Add the garlic, ginger, pepper and mushrooms and stir-fry for 3 minutes.",
+        "Add the broccoli and low-sodium soy sauce and cook until tender.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520.8,
+        "carbs_g": 51.9,
+        "protein_g": 35.1,
+        "fat_g": 23.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 10.8,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.8
+       },
+       "citations": [
+        "recipe-d08",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 52,
+        "protein_g": 35,
+        "fat_g": 22,
+        "fiber_g": 11,
+        "sodium_mg": 560
+       },
+       "computed_nutrients": {
+        "kcal": 520.8,
+        "carbs_g": 51.9,
+        "protein_g": 35.1,
+        "fat_g": 23.2,
+        "sat_fat_g": 3.0,
+        "fiber_g": 10.8,
+        "sugar_g": 5.3,
+        "sodium_mg": 432.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 10017,
+  "output_tokens": 2242,
+  "usd": 0.002123,
+  "llm_calls": 1,
+  "seconds": 9.62,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

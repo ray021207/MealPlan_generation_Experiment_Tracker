@@ -1,0 +1,224 @@
+{
+ "case": "dev-021",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your targets: about 2400 kcal per day (roughly 800 kcal per meal) and about 65 g carbohydrate per meal. Calories and carbs are estimates and may vary with portion sizes. This is a research prototype, not medical advice. Please talk with your care team before changing your eating plan. I can't advise on your medicines (metformin or tirzepatide), so ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 2400,
+    "carbs_per_meal_g": 65
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, egg and yogurt",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 100
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Soak the oats, milk, chia seeds, cinnamon and half the blueberries in a jar overnight in the fridge.",
+        "In the morning, top with the yogurt, remaining blueberries, peanut butter and walnuts.",
+        "Serve with the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 750,
+        "carbs_g": 66,
+        "protein_g": 42,
+        "fat_g": 35,
+        "fiber_g": 12,
+        "sodium_mg": 260
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "corn_tortilla",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Brown the turkey in the olive oil and season with cumin-free salsa for flavor.",
+        "Warm the beans, rice and corn, then build the bowl over shredded romaine.",
+        "Top with turkey, salsa, sliced avocado and cheddar; serve with the warmed corn tortilla."
+       ],
+       "stated_nutrients": {
+        "kcal": 800,
+        "carbs_g": 69,
+        "protein_g": 49,
+        "fat_g": 39,
+        "fiber_g": 19,
+        "sodium_mg": 700
+       },
+       "citations": [
+        "recipe-l05",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with brown rice and avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 90
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 the onion and pepper in the olive oil, then brown the turkey.",
+        "Add the beans, tomatoes, chili powder and cumin and simmer for about 20 minutes.",
+        "Serve over the brown rice, topped with cheddar and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 793,
+        "carbs_g": 67,
+        "protein_g": 52,
+        "fat_g": 33,
+        "fiber_g": 19,
+        "sodium_mg": 700
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7783,
+  "output_tokens": 4678,
+  "usd": 0.003117,
+  "llm_calls": 1,
+  "seconds": 19.54,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

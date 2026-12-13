@@ -1,0 +1,189 @@
+{
+ "case": "dev-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day research plan with three meals, each set to about 667 kcal and 60 g carbohydrate to match your targets. Estimates are approximate and this is not medical advice. I can't advise on your medicines (metformin or atorvastatin), so please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat, yogurt and berry bowl with egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk until soft.",
+        "Spoon the yogurt into a bowl and top with the oats.",
+        "Add the blueberries, sliced banana and walnuts.",
+        "Serve with the sliced hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 645,
+        "carbs_g": 61,
+        "protein_g": 37,
+        "fat_g": 27,
+        "fiber_g": 12,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea quinoa salad with chicken",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 130
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 100
+        },
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Rinse the cooked quinoa and chickpeas and place them in a large bowl.",
+        "Slice the chicken, spinach, bell pepper and cucumber and add them to the bowl.",
+        "Whisk the olive oil with the lemon juice and black pepper, then toss through the salad.",
+        "Sprinkle with chopped almonds before serving."
+       ],
+       "stated_nutrients": {
+        "kcal": 677,
+        "carbs_g": 60,
+        "protein_g": 52,
+        "fat_g": 18,
+        "fiber_g": 13,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato, broccoli and brown rice",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut into pieces.",
+        "Steam or boil the broccoli until just tender.",
+        "Rub the salmon with olive oil, garlic, lemon juice and black pepper, then bake until it flakes.",
+        "Serve the salmon with the sweet potato, broccoli and brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 632,
+        "carbs_g": 60,
+        "protein_g": 38,
+        "fat_g": 26,
+        "fiber_g": 11,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3378,
+  "output_tokens": 3067,
+  "usd": 0.001871,
+  "llm_calls": 1,
+  "seconds": 13.21,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

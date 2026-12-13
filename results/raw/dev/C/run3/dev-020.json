@@ -1,0 +1,254 @@
+{
+ "case": "dev-020",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan uses the plate method: half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal. No calorie or carb goal is set. Salt is left out of the recipes and soy sauce is kept small to fit your low-sodium preference. Please review the plan with your care team, and ask them about any medicine questions, since I can't advise on medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Stir the oats, chia seeds and milk together in a jar.",
+        "Cover and refrigerate overnight.",
+        "Top with blueberries and cinnamon before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 348.4,
+        "carbs_g": 56.3,
+        "protein_g": 14.9,
+        "fat_g": 8.2,
+        "sat_fat_g": 2.1,
+        "fiber_g": 10.3,
+        "sugar_g": 18.3,
+        "sodium_mg": 93.1
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 348,
+        "carbs_g": 56,
+        "protein_g": 15,
+        "fat_g": 8,
+        "fiber_g": 10,
+        "sodium_mg": 110
+       },
+       "computed_nutrients": {
+        "kcal": 348.4,
+        "carbs_g": 56.3,
+        "protein_g": 14.9,
+        "fat_g": 8.2,
+        "sat_fat_g": 2.1,
+        "fiber_g": 10.3,
+        "sugar_g": 18.3,
+        "sodium_mg": 93.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and vegetable soup",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 180
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "celery_raw",
+         "grams": 40
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pot and soften the onion, carrots and celery.",
+        "Add the lentils, tomatoes and cumin with water to cover.",
+        "Simmer 15 minutes, then stir in the spinach until wilted.",
+        "Season with black pepper instead of salt."
+       ],
+       "stated_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 116.5
+       },
+       "citations": [
+        "recipe-l02",
+        "niddk_healthy_living-01",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 360,
+        "carbs_g": 54,
+        "protein_g": 20,
+        "fat_g": 9,
+        "fiber_g": 20,
+        "sodium_mg": 80
+       },
+       "computed_nutrients": {
+        "kcal": 359.6,
+        "carbs_g": 53.5,
+        "protein_g": 19.6,
+        "fat_g": 9.6,
+        "sat_fat_g": 1.3,
+        "fiber_g": 20.4,
+        "sugar_g": 11.9,
+        "sodium_mg": 116.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Heat the canola oil and cook the garlic and ginger briefly.",
+        "Add the chicken, mushrooms and pepper and stir-fry until hot.",
+        "Add the broccoli, then the low-sodium soy sauce, and toss.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 517.4,
+        "carbs_g": 51.3,
+        "protein_g": 46.5,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 321.9
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-05",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 510,
+        "carbs_g": 52,
+        "protein_g": 47,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 517.4,
+        "carbs_g": 51.3,
+        "protein_g": 46.5,
+        "fat_g": 14.5,
+        "sat_fat_g": 2.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 321.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7756,
+  "output_tokens": 2319,
+  "usd": 0.001935,
+  "llm_calls": 1,
+  "seconds": 11.88,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

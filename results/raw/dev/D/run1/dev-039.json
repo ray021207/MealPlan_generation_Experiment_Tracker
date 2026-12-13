@@ -1,0 +1,248 @@
+{
+ "case": "dev-039",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day halal plan built with the plate method, since no calorie or carb targets were given. Each meal pairs non-starchy vegetables with a protein and a high-fiber carbohydrate. No pork is included. This is a research prototype and not medical advice; please check the plan with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg white omelet with mushrooms and feta, with an orange",
+       "ingredients": [
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 mushrooms and spinach in olive oil until soft.",
+        "Whisk egg whites and whole egg, pour over vegetables and cook gently.",
+        "Sprinkle feta on the omelet and serve with the orange."
+       ],
+       "stated_nutrients": {
+        "kcal": 325.7,
+        "carbs_g": 20.2,
+        "protein_g": 29.1,
+        "fat_g": 14.8,
+        "sat_fat_g": 5.0,
+        "fiber_g": 4.3,
+        "sugar_g": 14.5,
+        "sodium_mg": 574.1
+       },
+       "citations": [
+        "recipe-b11",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 326,
+        "carbs_g": 20,
+        "protein_g": 29,
+        "fat_g": 12,
+        "fiber_g": 4,
+        "sodium_mg": 420
+       },
+       "computed_nutrients": {
+        "kcal": 325.7,
+        "carbs_g": 20.2,
+        "protein_g": 29.1,
+        "fat_g": 14.8,
+        "sat_fat_g": 5.0,
+        "fiber_g": 4.3,
+        "sugar_g": 14.5,
+        "sodium_mg": 574.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Brown the cooked turkey and warm the black beans.",
+        "Build the bowl with brown rice, romaine and corn.",
+        "Top with turkey, beans and salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 463.9,
+        "carbs_g": 55.9,
+        "protein_g": 37.8,
+        "fat_g": 11.1,
+        "sat_fat_g": 2.8,
+        "fiber_g": 12.5,
+        "sugar_g": 3.8,
+        "sodium_mg": 362.4
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 464,
+        "carbs_g": 56,
+        "protein_g": 38,
+        "fat_g": 12,
+        "fiber_g": 12,
+        "sodium_mg": 520
+       },
+       "computed_nutrients": {
+        "kcal": 463.9,
+        "carbs_g": 55.9,
+        "protein_g": 37.8,
+        "fat_g": 11.1,
+        "sat_fat_g": 2.8,
+        "fiber_g": 12.5,
+        "sugar_g": 3.8,
+        "sodium_mg": 362.4
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Eggplant and chickpea tomato stew with quinoa",
+       "ingredients": [
+        {
+         "food": "eggplant_boiled",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 140
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 onion and garlic in olive oil.",
+        "Add eggplant, chickpeas, tomatoes and cumin and simmer.",
+        "Serve over quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 521.0,
+        "carbs_g": 83.2,
+        "protein_g": 20.0,
+        "fat_g": 14.5,
+        "sat_fat_g": 1.9,
+        "fiber_g": 20.9,
+        "sugar_g": 18.0,
+        "sodium_mg": 37.2
+       },
+       "citations": [
+        "recipe-d14",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 83,
+        "protein_g": 20,
+        "fat_g": 15,
+        "fiber_g": 21,
+        "sodium_mg": 300
+       },
+       "computed_nutrients": {
+        "kcal": 521.0,
+        "carbs_g": 83.2,
+        "protein_g": 20.0,
+        "fat_g": 14.5,
+        "sat_fat_g": 1.9,
+        "fiber_g": 20.9,
+        "sugar_g": 18.0,
+        "sodium_mg": 37.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 24909,
+  "output_tokens": 3604,
+  "usd": 0.004293,
+  "llm_calls": 3,
+  "seconds": 15.04,
+  "retries": 0,
+  "agent_steps": 2,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

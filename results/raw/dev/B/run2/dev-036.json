@@ -1,0 +1,219 @@
+{
+ "case": "dev-036",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your 1700 kcal/day and 45 g carbs per meal targets. Each meal is estimated, so please check portions with your care team or a dietitian. This is a research prototype, not medical software, and it does not advise on your medicines. Please ask your care team about any medicine questions.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg white and egg omelet with mushrooms, spinach, feta, avocado, whole-wheat toast and an orange",
+       "ingredients": [
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 55
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        }
+       ],
+       "steps": [
+        "Wilt the spinach and mushrooms in the olive oil over medium heat.",
+        "Whisk the egg whites and whole egg, pour over the vegetables, and cook gently.",
+        "Crumble the feta over the omelet and fold it.",
+        "Toast the whole-wheat bread and serve with sliced avocado, the omelet and the orange."
+       ],
+       "stated_nutrients": {
+        "kcal": 532,
+        "carbs_g": 46,
+        "protein_g": 33,
+        "fat_g": 24,
+        "fiber_g": 7,
+        "sodium_mg": 650
+       },
+       "citations": [
+        "recipe-b11",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with crunchy vegetables, avocado and walnuts",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "walnuts",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled eggs and mash with the yogurt and mustard.",
+        "Stir in the chopped celery and chopped walnuts.",
+        "Spread the mixture on the whole-wheat bread with the sliced avocado.",
+        "Serve with cucumber and carrot sticks dressed with the olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 565,
+        "carbs_g": 47,
+        "protein_g": 26,
+        "fat_g": 30,
+        "fiber_g": 9,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-l09",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 12
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a pan and cook the garlic and ginger briefly.",
+        "Add the chicken and vegetables and stir-fry until hot.",
+        "Add the low-sodium soy sauce.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 522,
+        "carbs_g": 45,
+        "protein_g": 47,
+        "fat_g": 20,
+        "fiber_g": 7,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7798,
+  "output_tokens": 4932,
+  "usd": 0.003246,
+  "llm_calls": 1,
+  "seconds": 21.23,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,241 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your targets of about 533 kcal and 45 g carbs per meal, which totals about 1600 kcal. Milk is excluded, so the dairy items in the guidance and food list are not used. All meals follow halal rules with no pork. This is a research prototype, not medical advice. Please talk with your care team about your medicines and your meal plan.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Breakfast tacos with egg, black beans and avocado",
+       "ingredients": [
+        {
+         "food": "corn_tortilla",
+         "grams": 52
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 60
+        },
+        {
+         "food": "salsa",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the corn tortilla.",
+        "Scramble the egg in olive oil over medium heat.",
+        "Warm the black beans.",
+        "Fill the tortilla with egg, beans, salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 484.5,
+        "carbs_g": 45.3,
+        "protein_g": 22.5,
+        "fat_g": 25.2,
+        "sat_fat_g": 5.4,
+        "fiber_g": 13.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 383.6
+       },
+       "citations": [
+        "recipe-b08",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 504,
+        "carbs_g": 47,
+        "protein_g": 24,
+        "fat_g": 24,
+        "fiber_g": 15,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 484.5,
+        "carbs_g": 45.3,
+        "protein_g": 22.5,
+        "fat_g": 25.2,
+        "sat_fat_g": 5.4,
+        "fiber_g": 13.1,
+        "sugar_g": 2.6,
+        "sodium_mg": 383.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 13
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cut the baked sweet potato into cubes.",
+        "Place spinach in a bowl and top with salmon and sweet potato.",
+        "Dress with olive oil and balsamic vinegar."
+       ],
+       "stated_nutrients": {
+        "kcal": 503.2,
+        "carbs_g": 40.8,
+        "protein_g": 27.2,
+        "fat_g": 25.8,
+        "sat_fat_g": 4.3,
+        "fiber_g": 7.0,
+        "sugar_g": 13.4,
+        "sodium_mg": 167.9
+       },
+       "citations": [
+        "recipe-l11",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 501,
+        "carbs_g": 43,
+        "protein_g": 26,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 150
+       },
+       "computed_nutrients": {
+        "kcal": 503.2,
+        "carbs_g": 40.8,
+        "protein_g": 27.2,
+        "fat_g": 25.8,
+        "sat_fat_g": 4.3,
+        "fiber_g": 7.0,
+        "sugar_g": 13.4,
+        "sodium_mg": 167.9
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat olive oil and cook the onion and pepper until soft.",
+        "Add the ground turkey and brown it.",
+        "Add the kidney beans, tomatoes, chili powder and cumin.",
+        "Simmer for about 20 minutes."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 20,
+        "fiber_g": 14,
+        "sodium_mg": 300
+       },
+       "computed_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9264,
+  "output_tokens": 3147,
+  "usd": 0.0025,
+  "llm_calls": 1,
+  "seconds": 14.01,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

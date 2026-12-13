@@ -1,0 +1,204 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day pescatarian plan built to your 1800 kcal/day and 50 g carbs per meal targets. Nutrient values are rough estimates, so please check them against labels. I can't advise on your medicine (Synjardy), including dose or timing; please ask your care team about it.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with soymilk and a scrambled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Simmer the oats in the soymilk for about 5 minutes, stirring often.",
+        "Stir in the sliced banana and peanut butter.",
+        "Scramble the egg in a lightly oiled pan until set and serve alongside.",
+        "Sprinkle the almonds on the oatmeal."
+       ],
+       "stated_nutrients": {
+        "kcal": 556,
+        "carbs_g": 46,
+        "protein_g": 31,
+        "fat_g": 29,
+        "fiber_g": 9,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "recipe-b05",
+        "dga-06",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with avocado and an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mix with the yogurt, chopped celery and mustard.",
+        "Mash the avocado and spread it on the toast.",
+        "Layer the tuna mix and romaine between the bread slices.",
+        "Serve with the apple and almonds; drizzle the olive oil over the romaine."
+       ],
+       "stated_nutrients": {
+        "kcal": 553,
+        "carbs_g": 54,
+        "protein_g": 40,
+        "fat_g": 17,
+        "fiber_g": 11,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-l03",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato, bulgur and feta",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 140
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 220
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the cod and flake it into pieces.",
+        "Steam the zucchini and chop the tomato.",
+        "Toss the bulgur with the vegetables, olive oil, lemon juice and oregano.",
+        "Top with the cod and crumbled feta."
+       ],
+       "stated_nutrients": {
+        "kcal": 553,
+        "carbs_g": 50,
+        "protein_g": 47,
+        "fat_g": 20,
+        "fiber_g": 10,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-d07",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7770,
+  "output_tokens": 5051,
+  "usd": 0.003302,
+  "llm_calls": 1,
+  "seconds": 21.64,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

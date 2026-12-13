@@ -1,0 +1,212 @@
+{
+ "case": "dev-041",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that meets your 2000 kcal/day and 55 g carbs per meal targets, is kosher, and avoids tree nuts. It is a research prototype, not medical advice. Please check it with your care team, especially if your medicines or blood glucose plan depend on your meal timing or carbohydrate intake. I can't advise on medicines; please ask your care team about metformin.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, peanut butter and egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 80
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries, peanut butter and greek yogurt.",
+        "Serve with the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 618,
+        "carbs_g": 57,
+        "protein_g": 41,
+        "fat_g": 27,
+        "fiber_g": 9,
+        "sodium_mg": 450
+       },
+       "citations": [
+        "recipe-b01",
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with apple and cheddar",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 150
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 40
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mix with greek yogurt, chopped celery, mustard and olive oil.",
+        "Layer romaine and sliced cheddar on the toasted whole-wheat bread, add the tuna mix and close the sandwich.",
+        "Serve with the apple."
+       ],
+       "stated_nutrients": {
+        "kcal": 654,
+        "carbs_g": 55,
+        "protein_g": 60,
+        "fat_g": 24,
+        "fiber_g": 10,
+        "sodium_mg": 950
+       },
+       "citations": [
+        "recipe-l03",
+        "dga-05",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with brown rice",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 140
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 60
+        }
+       ],
+       "steps": [
+        "Warm the olive oil and cook the onion and pepper until soft.",
+        "Add the cooked turkey, beans, tomatoes, chili powder and cumin, and simmer for 15 minutes.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 653,
+        "carbs_g": 55,
+        "protein_g": 52,
+        "fat_g": 26,
+        "fiber_g": 16,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "recipe-d03",
+        "dga-05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9277,
+  "output_tokens": 5318,
+  "usd": 0.003587,
+  "llm_calls": 1,
+  "seconds": 22.5,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

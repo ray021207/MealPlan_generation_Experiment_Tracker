@@ -1,0 +1,173 @@
+{
+ "case": "dev-007",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that matches your calorie target (1600 kcal/day, about 533 kcal per meal) and your carbohydrate target (45 g per meal). It avoids milk and all dairy because of your milk allergy, and it follows halal guidance with no pork. Nutrient values are estimates. This is a research prototype and not medical advice. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry oat bowl with almonds and egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring until creamy.",
+        "Top with blueberries and chopped almonds.",
+        "Serve with the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 494,
+        "carbs_g": 47,
+        "protein_g": 25,
+        "fat_g": 18,
+        "fiber_g": 8,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "Estimated from standard food composition values for each listed food"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and brown rice bowl with avocado",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Slice the chicken and warm it gently.",
+        "Combine the brown rice, chicken, and boiled green beans in a bowl.",
+        "Add sliced red pepper and avocado.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 541,
+        "carbs_g": 44,
+        "protein_g": 42,
+        "fat_g": 21,
+        "fiber_g": 9,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "Estimated from standard food composition values for each listed food"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or cook the salmon until it flakes easily.",
+        "Cook the quinoa according to package directions.",
+        "Steam the broccoli until tender.",
+        "Toss the broccoli and quinoa with olive oil, minced garlic and lemon juice.",
+        "Serve with the salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 524,
+        "carbs_g": 42,
+        "protein_g": 33,
+        "fat_g": 21,
+        "fiber_g": 8,
+        "sodium_mg": 160
+       },
+       "citations": [
+        "Estimated from standard food composition values for each listed food"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3392,
+  "output_tokens": 2789,
+  "usd": 0.001734,
+  "llm_calls": 1,
+  "seconds": 12.36,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

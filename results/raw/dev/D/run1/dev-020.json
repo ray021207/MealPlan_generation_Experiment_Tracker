@@ -1,0 +1,253 @@
+{
+ "case": "dev-020",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plan built on the plate method, with about half of each meal from nonstarchy vegetables, a quarter from protein and a quarter from high-fiber carbohydrate. No calorie or carb targets were set in your profile, so none are stated. Meals use no added salt to keep sodium low. This is not a medical prescription; review it with your care team or a registered dietitian. I can't advise on your medicines (metformin, losartan); please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Heat olive oil in a pan over medium heat.",
+        "Cook red pepper and mushrooms until soft, then add spinach and wilt.",
+        "Pour in beaten eggs and stir gently until just set. Season with black pepper only.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 337.0
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 16,
+        "fiber_g": 4.5,
+        "sodium_mg": 337
+       },
+       "computed_nutrients": {
+        "kcal": 307.2,
+        "carbs_g": 21.6,
+        "protein_g": 19.8,
+        "fat_g": 16.2,
+        "sat_fat_g": 4.1,
+        "fiber_g": 4.5,
+        "sugar_g": 5.0,
+        "sodium_mg": 337.0
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Salmon and sweet potato spinach salad with cucumber",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 150
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "balsamic_vinegar",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cube the baked sweet potato and flake the salmon.",
+        "Toss spinach and sliced cucumber with olive oil and balsamic vinegar.",
+        "Top with sweet potato and salmon and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 413.5,
+        "carbs_g": 34.9,
+        "protein_g": 29.4,
+        "fat_g": 18.2,
+        "sat_fat_g": 3.3,
+        "fiber_g": 7.7,
+        "sugar_g": 11.2,
+        "sodium_mg": 226.7
+       },
+       "citations": [
+        "recipe-l11",
+        "niddk_healthy_living-03",
+        "dga-05",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 414,
+        "carbs_g": 35,
+        "protein_g": 29,
+        "fat_g": 18,
+        "fiber_g": 7.7,
+        "sodium_mg": 227
+       },
+       "computed_nutrients": {
+        "kcal": 413.5,
+        "carbs_g": 34.9,
+        "protein_g": 29.4,
+        "fat_g": 18.2,
+        "sat_fat_g": 3.3,
+        "fiber_g": 7.7,
+        "sugar_g": 11.2,
+        "sodium_mg": 226.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Heat olive oil and cook onion and red pepper until soft.",
+        "Add ground turkey and cook through.",
+        "Stir in kidney beans, no-salt tomatoes, chili powder and cumin.",
+        "Simmer until thick and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-09",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 492,
+        "carbs_g": 43,
+        "protein_g": 43,
+        "fat_g": 18,
+        "fiber_g": 14,
+        "sodium_mg": 194
+       },
+       "computed_nutrients": {
+        "kcal": 491.7,
+        "carbs_g": 42.8,
+        "protein_g": 43.4,
+        "fat_g": 18.3,
+        "sat_fat_g": 3.9,
+        "fiber_g": 13.8,
+        "sugar_g": 9.1,
+        "sodium_mg": 194.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 59034,
+  "output_tokens": 8101,
+  "usd": 0.009954,
+  "llm_calls": 6,
+  "seconds": 34.86,
+  "retries": 0,
+  "agent_steps": 4,
+  "review_rounds": 2,
+  "note": ""
+ }
+}

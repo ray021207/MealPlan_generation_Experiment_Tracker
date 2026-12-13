@@ -1,0 +1,164 @@
+{
+ "case": "dev-005",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built on the plate method, since no calorie or carbohydrate targets were given, so no calorie or carb goals are stated. Each meal is about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate, where the ingredients allow. Shellfish is excluded because of your allergy, and the plan follows your pescatarian diet. Nutrient values are rough estimates. This is a research prototype, not medical advice. For questions about your medicines or your diabetes care, please talk with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Raspberry yogurt and oat bowl",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Stir in the dry oats and chia seeds and let sit for a few minutes to soften.",
+        "Top with the raspberries."
+       ],
+       "stated_nutrients": {
+        "kcal": 361,
+        "carbs_g": 46,
+        "protein_g": 28,
+        "fat_g": 7,
+        "fiber_g": 13,
+        "sodium_mg": 80
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna, chickpea and quinoa salad",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 50
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Drain the tuna and flake it into a bowl.",
+        "Add the chickpeas, quinoa, chopped romaine, cucumber and tomato.",
+        "Whisk the olive oil with the lemon juice, pour over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 549,
+        "carbs_g": 61,
+        "protein_g": 35,
+        "fat_g": 16,
+        "fiber_g": 13,
+        "sodium_mg": 320
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender and cut it into pieces.",
+        "Brush the salmon with olive oil mixed with minced garlic and lemon juice, then bake until it flakes.",
+        "Steam or boil the broccoli until just tender and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 39,
+        "protein_g": 37,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 120
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3392,
+  "output_tokens": 3094,
+  "usd": 0.001886,
+  "llm_calls": 1,
+  "seconds": 12.42,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

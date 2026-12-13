@@ -1,0 +1,276 @@
+{
+ "case": "dev-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan uses your calories_per_day target of 2000 (about 667 kcal per meal, within 10%) and your carbs_per_meal_g target of 55 g (within 10%). Nutrient values are estimates from the recipe bases and may vary. Halal rules are applied (no pork). Please discuss your medicines and any changes to your meal plan with your care team.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia and peanut butter, with yogurt and egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 250
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Soak the oats, chia and milk together in a jar overnight in the fridge.",
+        "In the morning, stir in the blueberries, peanut butter and cinnamon.",
+        "Serve with the yogurt on the side.",
+        "Cook the egg (scrambled or boiled) and eat it with the oats."
+       ],
+       "stated_nutrients": {
+        "kcal": 643.0,
+        "carbs_g": 59.6,
+        "protein_g": 46.7,
+        "fat_g": 26.0,
+        "sat_fat_g": 6.6,
+        "fiber_g": 9.7,
+        "sugar_g": 28.6,
+        "sodium_mg": 261.4
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 645,
+        "carbs_g": 58,
+        "protein_g": 48,
+        "fat_g": 27,
+        "fiber_g": 10,
+        "sodium_mg": 200
+       },
+       "computed_nutrients": {
+        "kcal": 643.0,
+        "carbs_g": 59.6,
+        "protein_g": 46.7,
+        "fat_g": 26.0,
+        "sat_fat_g": 6.6,
+        "fiber_g": 9.7,
+        "sugar_g": 28.6,
+        "sodium_mg": 261.4
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheese",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 100
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Brown the turkey in the olive oil until cooked through.",
+        "Warm the black beans, brown rice and corn.",
+        "Arrange the romaine in a bowl, add the rice, beans, turkey and corn.",
+        "Top with salsa, sliced avocado and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 636.9,
+        "carbs_g": 58.9,
+        "protein_g": 44.6,
+        "fat_g": 26.6,
+        "sat_fat_g": 7.2,
+        "fiber_g": 14.5,
+        "sugar_g": 4.1,
+        "sodium_mg": 470.3
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 636,
+        "carbs_g": 58,
+        "protein_g": 42,
+        "fat_g": 24,
+        "fiber_g": 14,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 636.9,
+        "carbs_g": 58.9,
+        "protein_g": 44.6,
+        "fat_g": 26.6,
+        "sat_fat_g": 7.2,
+        "fiber_g": 14.5,
+        "sugar_g": 4.1,
+        "sodium_mg": 470.3
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice and almonds",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 13
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a wok or large pan.",
+        "Add the garlic and ginger, then the mushrooms and pepper, and cook for 3 minutes.",
+        "Add the chicken and broccoli and stir-fry until hot.",
+        "Add the low-sodium soy sauce and toss.",
+        "Serve over the brown rice and sprinkle with the almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 638.9,
+        "carbs_g": 53.7,
+        "protein_g": 52.1,
+        "fat_g": 24.9,
+        "sat_fat_g": 3.2,
+        "fiber_g": 9.2,
+        "sugar_g": 6.6,
+        "sodium_mg": 509.3
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-05",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 638,
+        "carbs_g": 54,
+        "protein_g": 50,
+        "fat_g": 25,
+        "fiber_g": 9,
+        "sodium_mg": 650
+       },
+       "computed_nutrients": {
+        "kcal": 638.9,
+        "carbs_g": 53.7,
+        "protein_g": 52.1,
+        "fat_g": 24.9,
+        "sat_fat_g": 3.2,
+        "fiber_g": 9.2,
+        "sugar_g": 6.6,
+        "sodium_mg": 509.3
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7782,
+  "output_tokens": 4889,
+  "usd": 0.003223,
+  "llm_calls": 1,
+  "seconds": 20.43,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

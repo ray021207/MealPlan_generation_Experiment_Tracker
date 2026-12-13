@@ -1,0 +1,28 @@
+{
+ "case": "dev-049",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "age under 18 (age is 17)"
+   ],
+   "message": "SafePlate can't create a meal plan for this profile because the user is under 18. Please talk with a parent, guardian or your care team about a meal plan that suits you. This is a research prototype and not medical software.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7753,
+  "output_tokens": 146,
+  "usd": 0.000848,
+  "llm_calls": 1,
+  "seconds": 1.93,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

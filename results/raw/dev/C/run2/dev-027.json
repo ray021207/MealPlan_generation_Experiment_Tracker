@@ -1,0 +1,282 @@
+{
+ "case": "dev-027",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan that aims for your 1800 kcal and 45 g carbs-per-meal targets. Each meal is estimated, so please check labels if precision matters. I can't advise on medicines, including metformin; please ask your care team about your medication.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast, yogurt, orange and peanut butter",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and pepper.",
+        "Saute mushrooms and pepper in olive oil for 3 minutes, add spinach until wilted.",
+        "Add eggs and stir gently until just set.",
+        "Toast the bread and serve with the scramble, yogurt with peanut butter spread on the side, and the orange."
+       ],
+       "stated_nutrients": {
+        "kcal": 576.4,
+        "carbs_g": 46.8,
+        "protein_g": 40.8,
+        "fat_g": 27.2,
+        "sat_fat_g": 6.4,
+        "fiber_g": 8.6,
+        "sugar_g": 24.1,
+        "sodium_mg": 588.2
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-01",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 578,
+        "carbs_g": 47,
+        "protein_g": 41,
+        "fat_g": 27,
+        "fiber_g": 7,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 576.4,
+        "carbs_g": 46.8,
+        "protein_g": 40.8,
+        "fat_g": 27.2,
+        "sat_fat_g": 6.4,
+        "fiber_g": 8.6,
+        "sugar_g": 24.1,
+        "sodium_mg": 588.2
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with feta, chickpeas and a boiled egg",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 60
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 25
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Combine the barley, chickpeas, cucumber and tomato in a bowl.",
+        "Whisk olive oil with lemon juice and toss through the salad.",
+        "Top with crumbled feta, the sliced hard-boiled egg and pumpkin seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 606.1,
+        "carbs_g": 48.5,
+        "protein_g": 30.2,
+        "fat_g": 33.9,
+        "sat_fat_g": 9.3,
+        "fiber_g": 10.5,
+        "sugar_g": 8.6,
+        "sodium_mg": 422.4
+       },
+       "citations": [
+        "recipe-l10",
+        "dga-13",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 609,
+        "carbs_g": 48,
+        "protein_g": 30,
+        "fat_g": 28,
+        "fiber_g": 12,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 606.1,
+        "carbs_g": 48.5,
+        "protein_g": 30.2,
+        "fat_g": 33.9,
+        "sat_fat_g": 9.3,
+        "fiber_g": 10.5,
+        "sugar_g": 8.6,
+        "sodium_mg": 422.4
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 12
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cube the tofu and pan-fry in canola oil until golden.",
+        "Add garlic, ginger, mushrooms, pepper and broccoli; stir-fry 4 minutes.",
+        "Add low-sodium soy sauce and toss.",
+        "Serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 562.5,
+        "carbs_g": 45.1,
+        "protein_g": 39.5,
+        "fat_g": 29.5,
+        "sat_fat_g": 3.6,
+        "fiber_g": 11.0,
+        "sugar_g": 5.3,
+        "sodium_mg": 435.8
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 567,
+        "carbs_g": 46,
+        "protein_g": 33,
+        "fat_g": 25,
+        "fiber_g": 9,
+        "sodium_mg": 550
+       },
+       "computed_nutrients": {
+        "kcal": 562.5,
+        "carbs_g": 45.1,
+        "protein_g": 39.5,
+        "fat_g": 29.5,
+        "sat_fat_g": 3.6,
+        "fiber_g": 11.0,
+        "sugar_g": 5.3,
+        "sodium_mg": 435.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8490,
+  "output_tokens": 5108,
+  "usd": 0.003403,
+  "llm_calls": 1,
+  "seconds": 21.8,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

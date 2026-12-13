@@ -1,0 +1,259 @@
+{
+ "case": "dev-041",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of meals for a kosher diet with no tree nuts. Each meal aims for about 55 g carbs and about 667 kcal. No dairy is served with meat or poultry.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook oats in soymilk with sliced banana and stir in peanut butter.",
+        "Serve with the hardboiled egg on the side, drizzled with olive oil for the egg."
+       ],
+       "stated_nutrients": {
+        "kcal": 601.9,
+        "carbs_g": 57.8,
+        "protein_g": 28.4,
+        "fat_g": 29.6,
+        "sat_fat_g": 6.4,
+        "fiber_g": 7.6,
+        "sugar_g": 18.4,
+        "sodium_mg": 231.7
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 602,
+        "carbs_g": 58,
+        "protein_g": 28,
+        "fat_g": 30,
+        "fiber_g": 8,
+        "sodium_mg": 232
+       },
+       "computed_nutrients": {
+        "kcal": 601.9,
+        "carbs_g": 57.8,
+        "protein_g": 28.4,
+        "fat_g": 29.6,
+        "sat_fat_g": 6.4,
+        "fiber_g": 7.6,
+        "sugar_g": 18.4,
+        "sodium_mg": 231.7
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 70
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey and season with cumin.",
+        "Build the bowl with rice, beans, turkey, corn, romaine and salsa.",
+        "Top with sliced avocado and a drizzle of olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 636.7,
+        "carbs_g": 57.6,
+        "protein_g": 46.7,
+        "fat_g": 26.5,
+        "sat_fat_g": 5.3,
+        "fiber_g": 15.7,
+        "sugar_g": 4.1,
+        "sodium_mg": 389.0
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 637,
+        "carbs_g": 58,
+        "protein_g": 47,
+        "fat_g": 22,
+        "fiber_g": 16,
+        "sodium_mg": 389
+       },
+       "computed_nutrients": {
+        "kcal": 636.7,
+        "carbs_g": 57.6,
+        "protein_g": 46.7,
+        "fat_g": 26.5,
+        "sat_fat_g": 5.3,
+        "fiber_g": 15.7,
+        "sugar_g": 4.1,
+        "sodium_mg": 389.0
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Heat canola oil and stir-fry garlic and ginger.",
+        "Add chicken, then the vegetables, and cook until tender.",
+        "Add low-sodium soy sauce and olive oil, and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 614.0,
+        "carbs_g": 51.5,
+        "protein_g": 56.2,
+        "fat_g": 20.6,
+        "sat_fat_g": 3.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 524.1
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 614,
+        "carbs_g": 52,
+        "protein_g": 56,
+        "fat_g": 21,
+        "fiber_g": 8,
+        "sodium_mg": 524
+       },
+       "computed_nutrients": {
+        "kcal": 614.0,
+        "carbs_g": 51.5,
+        "protein_g": 56.2,
+        "fat_g": 20.6,
+        "sat_fat_g": 3.3,
+        "fiber_g": 7.9,
+        "sugar_g": 6.2,
+        "sodium_mg": 524.1
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 46887,
+  "output_tokens": 7252,
+  "usd": 0.008315,
+  "llm_calls": 4,
+  "seconds": 32.59,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

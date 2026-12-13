@@ -1,0 +1,205 @@
+{
+ "case": "dev-039",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile has no calorie or carbohydrate targets, so this plan uses the plate method: half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal. No calorie or carb goal is stated. All meals are halal and contain no pork. This is a research prototype, not medical advice, so please review the plan with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with a pinch of salt and black pepper.",
+        "Heat the olive oil in a pan and cook the mushrooms and pepper for about 3 minutes.",
+        "Add the spinach and cook until wilted.",
+        "Pour in the eggs and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 18,
+        "fiber_g": 4,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-b02",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mix with the Greek yogurt, chopped celery and mustard.",
+        "Layer the romaine on the whole-wheat bread and add the tuna mixture.",
+        "Close the sandwich and serve with the apple."
+       ],
+       "stated_nutrients": {
+        "kcal": 362,
+        "carbs_g": 50,
+        "protein_g": 33,
+        "fat_g": 9,
+        "fiber_g": 9,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 140
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a wok over medium-high heat.",
+        "Add the garlic and ginger and stir for 30 seconds.",
+        "Add the chicken and cook until done, then remove.",
+        "Stir-fry the broccoli, pepper and mushrooms until tender-crisp.",
+        "Return the chicken, add the low-sodium soy sauce and toss.",
+        "Serve over the cooked brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 52,
+        "protein_g": 47,
+        "fat_g": 14,
+        "fiber_g": 8,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7776,
+  "output_tokens": 2324,
+  "usd": 0.00194,
+  "llm_calls": 1,
+  "seconds": 10.23,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

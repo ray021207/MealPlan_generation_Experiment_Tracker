@@ -1,0 +1,165 @@
+{
+ "case": "dev-032",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan uses the plate method because no calorie or carbohydrate targets were given, so no numeric goals are stated. Nutrient values are rough estimates. SafePlate is a research prototype, not medical software. Please talk with your care team about your diabetes plan and medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt with blueberries, chia and almonds",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the blueberries, chia seeds and almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 300,
+        "carbs_g": 26,
+        "protein_g": 25,
+        "fat_g": 11,
+        "fiber_g": 7,
+        "sodium_mg": 80
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna quinoa bowl with broccoli and peppers",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Combine the warm quinoa with the spinach in a bowl.",
+        "Add the flaked tuna, chopped broccoli and sliced pepper.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 340,
+        "carbs_g": 33,
+        "protein_g": 33,
+        "fat_g": 8,
+        "fiber_g": 8,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the salmon and sweet potato until cooked through.",
+        "Boil the green beans until tender.",
+        "Drizzle the salmon and beans with olive oil and lemon juice, and season with black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 465,
+        "carbs_g": 39,
+        "protein_g": 35,
+        "fat_g": 19,
+        "fiber_g": 8,
+        "sodium_mg": 160
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3383,
+  "output_tokens": 2644,
+  "usd": 0.00166,
+  "llm_calls": 1,
+  "seconds": 11.31,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

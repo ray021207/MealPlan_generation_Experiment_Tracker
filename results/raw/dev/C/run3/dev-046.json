@@ -1,0 +1,255 @@
+{
+ "case": "dev-046",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day pescatarian plan that matches your 1900 kcal/day and 50 g carbs-per-meal targets. These are estimates, not medical advice. Please review the plan with your care team, especially before changing your meals around your medicines.",
+   "targets_used": {
+    "calories_per_day": 1900,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with egg and egg whites",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Stir in the peanut butter and top with sliced banana.",
+        "Serve alongside the sliced hard-boiled egg and the egg whites, cooked in a nonstick pan until set."
+       ],
+       "stated_nutrients": {
+        "kcal": 597.8,
+        "carbs_g": 52.1,
+        "protein_g": 43.4,
+        "fat_g": 24.2,
+        "sat_fat_g": 5.6,
+        "fiber_g": 6.5,
+        "sugar_g": 19.4,
+        "sodium_mg": 479.9
+       },
+       "citations": [
+        "recipe-b05",
+        "dga-06",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 597,
+        "carbs_g": 52,
+        "protein_g": 44,
+        "fat_g": 26,
+        "fiber_g": 6,
+        "sodium_mg": 440
+       },
+       "computed_nutrients": {
+        "kcal": 597.8,
+        "carbs_g": 52.1,
+        "protein_g": 43.4,
+        "fat_g": 24.2,
+        "sat_fat_g": 5.6,
+        "fiber_g": 6.5,
+        "sugar_g": 19.4,
+        "sodium_mg": 479.9
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with cheddar and an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 120
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mix with the yogurt, chopped celery and mustard.",
+        "Spread the avocado on the bread, then add the tuna mix, romaine and sliced cheddar.",
+        "Serve with the apple."
+       ],
+       "stated_nutrients": {
+        "kcal": 579.6,
+        "carbs_g": 50.9,
+        "protein_g": 46.0,
+        "fat_g": 23.1,
+        "sat_fat_g": 9.2,
+        "fiber_g": 10.7,
+        "sugar_g": 17.7,
+        "sodium_mg": 931.4
+       },
+       "citations": [
+        "recipe-l03",
+        "dga-06",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 620,
+        "carbs_g": 50,
+        "protein_g": 48,
+        "fat_g": 23,
+        "fiber_g": 12,
+        "sodium_mg": 900
+       },
+       "computed_nutrients": {
+        "kcal": 579.6,
+        "carbs_g": 50.9,
+        "protein_g": 46.0,
+        "fat_g": 23.1,
+        "sat_fat_g": 9.2,
+        "fiber_g": 10.7,
+        "sugar_g": 17.7,
+        "sodium_mg": 931.4
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon salmon with zucchini, tomato and bulgur",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 220
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Season the salmon with lemon juice and oregano, then bake or pan-cook until it flakes.",
+        "Steam the zucchini and chop the tomato.",
+        "Toss the bulgur with the olive oil, vegetables and lemon juice, and serve with the salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 599.6,
+        "carbs_g": 48.6,
+        "protein_g": 42.1,
+        "fat_g": 27.7,
+        "sat_fat_g": 4.9,
+        "fiber_g": 12.5,
+        "sugar_g": 4.7,
+        "sodium_mg": 110.6
+       },
+       "citations": [
+        "recipe-d07",
+        "dga-05",
+        "niddk_heart-02",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 631,
+        "carbs_g": 49,
+        "protein_g": 45,
+        "fat_g": 33,
+        "fiber_g": 13,
+        "sodium_mg": 180
+       },
+       "computed_nutrients": {
+        "kcal": 599.6,
+        "carbs_g": 48.6,
+        "protein_g": 42.1,
+        "fat_g": 27.7,
+        "sat_fat_g": 4.9,
+        "fiber_g": 12.5,
+        "sugar_g": 4.7,
+        "sodium_mg": 110.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7767,
+  "output_tokens": 6078,
+  "usd": 0.003816,
+  "llm_calls": 1,
+  "seconds": 26.51,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

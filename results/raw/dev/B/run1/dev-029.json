@@ -1,0 +1,200 @@
+{
+ "case": "dev-029",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate target was given in your profile, so this plan uses the plate method: about half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal. No calorie or carb goal is stated. Ask your care team or a registered dietitian if you want numeric targets. This is a research prototype, not medical advice, and I can't advise on your medicines; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with whole-wheat toast",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a pan over medium heat.",
+        "Add mushrooms and red bell pepper and cook until soft, then add spinach until wilted.",
+        "Beat the eggs with salt and black pepper, pour into the pan and stir gently until just set.",
+        "Toast the whole-wheat bread and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 307,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 18,
+        "fiber_g": 4,
+        "sodium_mg": 450
+       },
+       "citations": [
+        "recipe-b02",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        }
+       ],
+       "steps": [
+        "Drain the tuna and mix with the Greek yogurt, chopped celery and mustard.",
+        "Layer the tuna mix and romaine on the whole-wheat bread.",
+        "Serve with the apple on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 362,
+        "carbs_g": 50,
+        "protein_g": 33,
+        "fat_g": 5,
+        "fiber_g": 9,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Eggplant and chickpea tomato stew with quinoa",
+       "ingredients": [
+        {
+         "food": "eggplant_boiled",
+         "grams": 150
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 140
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Soften the onion and garlic in olive oil.",
+        "Add eggplant, chickpeas, tomatoes and cumin and simmer until the eggplant is tender.",
+        "Serve over the cooked quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 521,
+        "carbs_g": 83,
+        "protein_g": 20,
+        "fat_g": 14,
+        "fiber_g": 21,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "recipe-d14",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7755,
+  "output_tokens": 2133,
+  "usd": 0.001842,
+  "llm_calls": 1,
+  "seconds": 8.79,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

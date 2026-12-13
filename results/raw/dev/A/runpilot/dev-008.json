@@ -1,0 +1,161 @@
+{
+ "case": "dev-008",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate. It has no calorie or carb goal. It follows kosher rules: no pork or shellfish, and no meat or poultry with dairy. This is a research prototype, not medical advice. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry bowl with walnuts and soymilk",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 240
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Top with the blueberries and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 374,
+        "carbs_g": 44.5,
+        "protein_g": 14.9,
+        "fat_g": 17.1,
+        "fiber_g": 8,
+        "sodium_mg": 101
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna and quinoa salad with lemon-olive oil dressing",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 150
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 90
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber and tomato and place them in a bowl.",
+        "Add the quinoa and the drained tuna.",
+        "Whisk the olive oil and lemon juice, then toss everything together."
+       ],
+       "stated_nutrients": {
+        "kcal": 365,
+        "carbs_g": 29.4,
+        "protein_g": 32.5,
+        "fat_g": 13.3,
+        "fiber_g": 6.6,
+        "sodium_mg": 324
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with broccoli and brown rice",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the salmon in the olive oil with the minced garlic until it is cooked through.",
+        "Steam the broccoli until tender.",
+        "Serve the salmon with the broccoli and brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 464,
+        "carbs_g": 35.5,
+        "protein_g": 36.8,
+        "fat_g": 20.5,
+        "fiber_g": 5.8,
+        "sodium_mg": 130
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3357,
+  "output_tokens": 2675,
+  "usd": 0.001673,
+  "llm_calls": 1,
+  "seconds": 15.84,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,172 @@
+{
+ "case": "dev-004",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day research prototype plan, not medical advice. Meals are sized to your calorie and per-meal carb targets. For questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 2200,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and Berry Bowl with Egg and Peanut Butter",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 60
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk-free preparation as preferred and let them cool slightly.",
+        "Spoon the oats into a bowl and top with the yogurt, blueberries and walnuts.",
+        "Serve with the hard-boiled egg and stir the peanut butter into the yogurt or spread it on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 715,
+        "carbs_g": 61,
+        "protein_g": 45,
+        "fat_g": 30,
+        "fiber_g": 10,
+        "sodium_mg": 250
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Herbed Chicken Quinoa Bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the chicken and quinoa together in a bowl.",
+        "Add the chickpeas, broccoli and sliced red pepper.",
+        "Drizzle with olive oil and lemon juice, then toss before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 680,
+        "carbs_g": 58,
+        "protein_g": 62,
+        "fat_g": 18,
+        "fiber_g": 13,
+        "sodium_mg": 200
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon Salmon with Brown Rice and Asparagus",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 100
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the salmon and finish with lemon juice.",
+        "Serve over the brown rice with the asparagus and baked sweet potato on the side.",
+        "Drizzle with olive oil and sprinkle with the chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 750,
+        "carbs_g": 61,
+        "protein_g": 40,
+        "fat_g": 38,
+        "fiber_g": 8,
+        "sodium_mg": 200
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3387,
+  "output_tokens": 3234,
+  "usd": 0.001956,
+  "llm_calls": 1,
+  "seconds": 13.7,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

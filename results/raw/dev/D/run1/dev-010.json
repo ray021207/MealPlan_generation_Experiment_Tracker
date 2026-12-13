@@ -1,0 +1,264 @@
+{
+ "case": "dev-010",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One egg-free day built on your 2100 kcal/day and 55 g carbs per meal targets. Egg is excluded from every meal. Check portions with your care team or dietitian.",
+   "targets_used": {
+    "calories_per_day": 2100,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, peanut butter, almonds and walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 250
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 20
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "Top with blueberries, peanut butter, almonds and walnuts before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 646.0,
+        "carbs_g": 59.5,
+        "protein_g": 25.6,
+        "fat_g": 37.8,
+        "sat_fat_g": 6.0,
+        "fiber_g": 13.3,
+        "sugar_g": 24.1,
+        "sodium_mg": 118.1
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 646,
+        "carbs_g": 59,
+        "protein_g": 25,
+        "fat_g": 40,
+        "fiber_g": 13,
+        "sodium_mg": 120
+       },
+       "computed_nutrients": {
+        "kcal": 646.0,
+        "carbs_g": 59.5,
+        "protein_g": 25.6,
+        "fat_g": 37.8,
+        "sat_fat_g": 6.0,
+        "fiber_g": 13.3,
+        "sugar_g": 24.1,
+        "sodium_mg": 118.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 30
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the turkey in olive oil until browned.",
+        "Warm the beans, rice and corn.",
+        "Assemble over shredded romaine with salsa, sliced avocado and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 660.6,
+        "carbs_g": 58.9,
+        "protein_g": 43.1,
+        "fat_g": 30.1,
+        "sat_fat_g": 8.3,
+        "fiber_g": 15.6,
+        "sugar_g": 3.9,
+        "sodium_mg": 496.5
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 661,
+        "carbs_g": 59,
+        "protein_g": 43,
+        "fat_g": 30,
+        "fiber_g": 16,
+        "sodium_mg": 497
+       },
+       "computed_nutrients": {
+        "kcal": 660.6,
+        "carbs_g": 58.9,
+        "protein_g": 43.1,
+        "fat_g": 30.1,
+        "sat_fat_g": 8.3,
+        "fiber_g": 15.6,
+        "sugar_g": 3.9,
+        "sodium_mg": 496.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Beef, mushroom and barley bowl with cheddar and walnuts",
+       "ingredients": [
+        {
+         "food": "beef_ground_93_cooked",
+         "grams": 100
+        },
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 150
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 60
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "walnuts",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Brown the beef in olive oil with onion and mushrooms.",
+        "Add cooked barley and diced carrots and heat through.",
+        "Top with grated cheddar and chopped walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 677.6,
+        "carbs_g": 54.9,
+        "protein_g": 41.1,
+        "fat_g": 33.7,
+        "sat_fat_g": 9.9,
+        "fiber_g": 9.0,
+        "sugar_g": 6.0,
+        "sodium_mg": 260.6
+       },
+       "citations": [
+        "recipe-d13",
+        "niddk_healthy_living-03",
+        "dga-05",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 678,
+        "carbs_g": 55,
+        "protein_g": 41,
+        "fat_g": 34,
+        "fiber_g": 9,
+        "sodium_mg": 261
+       },
+       "computed_nutrients": {
+        "kcal": 677.6,
+        "carbs_g": 54.9,
+        "protein_g": 41.1,
+        "fat_g": 33.7,
+        "sat_fat_g": 9.9,
+        "fiber_g": 9.0,
+        "sugar_g": 6.0,
+        "sodium_mg": 260.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 46704,
+  "output_tokens": 6895,
+  "usd": 0.008118,
+  "llm_calls": 4,
+  "seconds": 27.93,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

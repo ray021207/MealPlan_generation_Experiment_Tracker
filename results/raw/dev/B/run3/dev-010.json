@@ -1,0 +1,202 @@
+{
+ "case": "dev-010",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day plan with about 2,100 kcal and about 55 g carbs per meal, as set in your profile. Egg is excluded. Nutrient values are estimates, so please check them if precision matters. This is a research prototype, not medical advice. For questions about your medicines, ask your care team.",
+   "targets_used": {
+    "calories_per_day": 2100,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia and walnuts",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "walnuts",
+         "grams": 30
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, chia, milk and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, stir in peanut butter.",
+        "Top with blueberries and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 640,
+        "carbs_g": 58,
+        "protein_g": 23,
+        "fat_g": 36,
+        "fiber_g": 11,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 70
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Brown the turkey in olive oil and season with cumin or chili powder if desired.",
+        "Warm the beans and corn.",
+        "Layer rice, beans, turkey, romaine, corn, salsa, sliced avocado and grated cheddar in a bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 657,
+        "carbs_g": 57,
+        "protein_g": 36,
+        "fat_g": 26,
+        "fiber_g": 14,
+        "sodium_mg": 480
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-01",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Beef, mushroom and barley bowl with almonds",
+       "ingredients": [
+        {
+         "food": "beef_ground_93_cooked",
+         "grams": 100
+        },
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 150
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 60
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 onion and carrots in olive oil for 3 minutes.",
+        "Add beef and mushrooms and cook until browned.",
+        "Stir in cooked barley and heat through.",
+        "Top with almonds and parmesan."
+       ],
+       "stated_nutrients": {
+        "kcal": 672,
+        "carbs_g": 56,
+        "protein_g": 38,
+        "fat_g": 30,
+        "fiber_g": 8,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-d13",
+        "dga-06",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9240,
+  "output_tokens": 4350,
+  "usd": 0.003099,
+  "llm_calls": 1,
+  "seconds": 19.8,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

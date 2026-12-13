@@ -1,0 +1,204 @@
+{
+ "case": "dev-027",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan built to your targets: about 600 kcal and 45 g carbs per meal (your 1800 kcal/day and 45 g carbs per meal). Nutrient values are estimates. I can't advise on medicines such as metformin; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia and peanut butter, with scrambled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 30
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 65
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Mix oats, milk, chia and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top the oats with blueberries and peanut butter.",
+        "Scramble the egg in a lightly oiled pan until set and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 557,
+        "carbs_g": 47.5,
+        "protein_g": 31,
+        "fat_g": 27,
+        "fiber_g": 9,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Egg salad sandwich with avocado, cheddar and crunchy vegetables",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "celery_raw",
+         "grams": 20
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Chop the hard-boiled egg and mix with Greek yogurt, mustard and diced celery.",
+        "Spread the egg mixture on the bread with sliced avocado and cheddar.",
+        "Serve with cucumber and carrot sticks."
+       ],
+       "stated_nutrients": {
+        "kcal": 592,
+        "carbs_g": 46.4,
+        "protein_g": 33,
+        "fat_g": 24,
+        "fiber_g": 10,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-l09",
+        "dga-13",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 13
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Press and cube the tofu, then stir-fry in canola oil until golden.",
+        "Add garlic, ginger, pepper and mushrooms and cook for 3 minutes.",
+        "Add broccoli and low-sodium soy sauce, toss, and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 575,
+        "carbs_g": 46,
+        "protein_g": 38,
+        "fat_g": 24,
+        "fiber_g": 11,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-d08",
+        "dga-01",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8490,
+  "output_tokens": 4212,
+  "usd": 0.002955,
+  "llm_calls": 1,
+  "seconds": 18.25,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

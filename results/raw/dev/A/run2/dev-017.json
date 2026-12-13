@@ -1,0 +1,164 @@
+{
+ "case": "dev-017",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that fits your 1,500 kcal per day target (about 500 kcal per meal) and your 40 g carbs per meal target. Hummus and tahini are left out because of your sesame allergy. This is a research prototype, not medical advice. Please check any changes with your care team.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat, yogurt and blueberry bowl with almonds and boiled eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 50
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or low-fat milk substitute as preferred, or eat them dry-soaked, and spoon into a bowl.",
+        "Top with the yogurt, blueberries and chopped almonds.",
+        "Serve the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 522,
+        "carbs_g": 40,
+        "protein_g": 36,
+        "fat_g": 23,
+        "fiber_g": 7,
+        "sodium_mg": 190
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Roast chicken with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the chicken breast and slice it.",
+        "Serve over the brown rice with the steamed broccoli and sliced red pepper.",
+        "Drizzle with the olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 502,
+        "carbs_g": 38,
+        "protein_g": 46,
+        "fat_g": 16,
+        "fiber_g": 6,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "onion_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the salmon and season with lemon juice and black pepper.",
+        "Bake the sweet potato until soft and serve alongside.",
+        "Steam the green beans and toss with the sliced onion and olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 474,
+        "carbs_g": 40,
+        "protein_g": 28,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 150
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3368,
+  "output_tokens": 3414,
+  "usd": 0.002044,
+  "llm_calls": 1,
+  "seconds": 14.75,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

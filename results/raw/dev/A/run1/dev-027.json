@@ -1,0 +1,175 @@
+{
+ "case": "dev-027",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan that fits your 1800 kcal per day and 45 g carbs per meal targets (kcal per meal is about 600 and carbs are within 10% of 45 g). Nutrient values are rough estimates. SafePlate is a research prototype and not medical software, so please check this plan with your care team or a registered dietitian. I can't advise on your medicine, including its dose or timing; please ask your care team about that.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Yogurt, oat and blueberry bowl with walnuts and boiled egg",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or prepare them as desired.",
+        "Spoon the yogurt into a bowl and top with the cooked oats and blueberries.",
+        "Sprinkle the walnuts over the top.",
+        "Serve the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 572,
+        "carbs_g": 48.5,
+        "protein_g": 40.7,
+        "fat_g": 24.3,
+        "fiber_g": 7.7,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil, quinoa and tofu salad with feta and spinach",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 100
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 80
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 80
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 40
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the lentils and quinoa, then let them cool slightly.",
+        "Cube the tofu and cook it in a pan until lightly browned.",
+        "Chop the spinach and cucumber and place them in a bowl with the lentils and quinoa.",
+        "Add the tofu and crumble the feta over the top.",
+        "Dress with the olive oil and mix well."
+       ],
+       "stated_nutrients": {
+        "kcal": 595,
+        "carbs_g": 46.4,
+        "protein_g": 34.5,
+        "fat_g": 32,
+        "fiber_g": 12,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Whole wheat pasta with tempeh, broccoli and mozzarella marinara",
+       "ingredients": [
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 80
+        },
+        {
+         "food": "tempeh_cooked",
+         "grams": 100
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "mozzarella_part_skim",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 8
+        }
+       ],
+       "steps": [
+        "Cook the pasta according to package directions and drain.",
+        "Cut the tempeh into pieces and brown them in the olive oil.",
+        "Warm the marinara sauce and add the tempeh.",
+        "Steam or boil the broccoli until tender.",
+        "Toss the pasta with the sauce, broccoli and tempeh, then top with the mozzarella."
+       ],
+       "stated_nutrients": {
+        "kcal": 573,
+        "carbs_g": 47.2,
+        "protein_g": 38.8,
+        "fat_g": 28.6,
+        "fiber_g": 6.5,
+        "sodium_mg": 400
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3361,
+  "output_tokens": 4424,
+  "usd": 0.002548,
+  "llm_calls": 1,
+  "seconds": 17.78,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

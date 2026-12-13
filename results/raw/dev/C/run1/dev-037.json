@@ -1,0 +1,267 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian plan aimed at your 2,500 kcal/day and 70 g carbs/meal targets, with high protein. Nutrient values are estimates and can vary with brands and portions. I can't advise on medicines, including metformin, so please ask your care team about your medication. Plan your meals with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oats with blueberries, Greek yogurt and a hard-boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 30
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 30
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 100
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk, or soak them overnight, then stir in the cinnamon.",
+        "Top with sliced banana, peanut butter, walnuts, blueberries and the Greek yogurt.",
+        "Serve with the hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 833.4,
+        "carbs_g": 72.8,
+        "protein_g": 45.0,
+        "fat_g": 42.9,
+        "sat_fat_g": 8.4,
+        "fiber_g": 11.0,
+        "sugar_g": 26.0,
+        "sodium_mg": 271.1
+       },
+       "citations": [
+        "recipe-b05",
+        "recipe-b01",
+        "dga-01",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 806,
+        "carbs_g": 68,
+        "protein_g": 46,
+        "fat_g": 37,
+        "fiber_g": 11,
+        "sodium_mg": 250
+       },
+       "computed_nutrients": {
+        "kcal": 833.4,
+        "carbs_g": 72.8,
+        "protein_g": 45.0,
+        "fat_g": 42.9,
+        "sat_fat_g": 8.4,
+        "fiber_g": 11.0,
+        "sugar_g": 26.0,
+        "sodium_mg": 271.1
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Mediterranean barley salad with chickpeas, feta and almonds",
+       "ingredients": [
+        {
+         "food": "barley_pearled_cooked",
+         "grams": 140
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 70
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 70
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 16
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "almonds",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Combine the cooked barley and chickpeas in a bowl.",
+        "Dice the cucumber and tomato and add them with the crumbled feta.",
+        "Dress with olive oil and lemon juice, then top with the almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 802.8,
+        "carbs_g": 76.2,
+        "protein_g": 26.2,
+        "fat_g": 46.8,
+        "sat_fat_g": 11.7,
+        "fiber_g": 16.4,
+        "sugar_g": 8.8,
+        "sodium_mg": 698.8
+       },
+       "citations": [
+        "recipe-l10",
+        "dga-01",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 905,
+        "carbs_g": 73,
+        "protein_g": 28,
+        "fat_g": 50,
+        "fiber_g": 14,
+        "sodium_mg": 560
+       },
+       "computed_nutrients": {
+        "kcal": 802.8,
+        "carbs_g": 76.2,
+        "protein_g": 26.2,
+        "fat_g": 46.8,
+        "sat_fat_g": 11.7,
+        "fiber_g": 16.4,
+        "sugar_g": 8.8,
+        "sodium_mg": 698.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Whole-wheat pasta with marinara, chickpeas, spinach and mozzarella",
+       "ingredients": [
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 125
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 120
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "mozzarella_part_skim",
+         "grams": 50
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Warm the marinara and stir in the chickpeas and spinach until the spinach wilts.",
+        "Toss with the cooked whole-wheat pasta and olive oil.",
+        "Top with mozzarella and parmesan, then sprinkle with pumpkin seeds."
+       ],
+       "stated_nutrients": {
+        "kcal": 759.3,
+        "carbs_g": 75.9,
+        "protein_g": 38.7,
+        "fat_g": 36.7,
+        "sat_fat_g": 10.5,
+        "fiber_g": 15.4,
+        "sugar_g": 12.4,
+        "sodium_mg": 577.6
+       },
+       "citations": [
+        "recipe-d09",
+        "dga-02",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 778,
+        "carbs_g": 74,
+        "protein_g": 33,
+        "fat_g": 40,
+        "fiber_g": 17,
+        "sodium_mg": 600
+       },
+       "computed_nutrients": {
+        "kcal": 759.3,
+        "carbs_g": 75.9,
+        "protein_g": 38.7,
+        "fat_g": 36.7,
+        "sat_fat_g": 10.5,
+        "fiber_g": 15.4,
+        "sugar_g": 12.4,
+        "sodium_mg": 577.6
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 30329,
+  "output_tokens": 10572,
+  "usd": 0.008319,
+  "llm_calls": 3,
+  "seconds": 44.56,
+  "retries": 2,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

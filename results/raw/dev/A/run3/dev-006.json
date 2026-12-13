@@ -1,0 +1,171 @@
+{
+ "case": "dev-006",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given in your profile, so this one-day plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate. It states no calorie or carb goal. Nutrient values are rough estimates. Please talk with your care team about targets that suit you.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt with raspberries, chia and walnuts",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "raspberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the raspberries, chia seeds and walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 317,
+        "carbs_g": 25,
+        "protein_g": 25,
+        "fat_g": 14,
+        "fiber_g": 11,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and quinoa salad with fresh vegetables",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 80
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the quinoa if needed and let it cool slightly.",
+        "Chop the pepper, cucumber and tomato. Place the spinach in a bowl.",
+        "Slice the chicken and add it with the quinoa and vegetables.",
+        "Whisk the olive oil and lemon juice, then dress the salad."
+       ],
+       "stated_nutrients": {
+        "kcal": 406,
+        "carbs_g": 32,
+        "protein_g": 45,
+        "fat_g": 12,
+        "fiber_g": 6,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with broccoli and brown rice",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the salmon until it flakes easily.",
+        "Steam or boil the broccoli until tender.",
+        "Cook the brown rice if needed.",
+        "Mix the minced garlic, olive oil and lemon juice, and spoon over the salmon, broccoli and rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 483,
+        "carbs_g": 34,
+        "protein_g": 36,
+        "fat_g": 23,
+        "fiber_g": 6,
+        "sodium_mg": 140
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3391,
+  "output_tokens": 2605,
+  "usd": 0.001642,
+  "llm_calls": 1,
+  "seconds": 10.25,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

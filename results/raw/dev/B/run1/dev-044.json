@@ -1,0 +1,188 @@
+{
+ "case": "dev-044",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan for your 1600 kcal and 45 g carbs-per-meal targets. The estimates are approximate, so check them against your own food labels. This is a research prototype and not medical advice. Please talk with your care team about your meal plan.",
+   "targets_used": {
+    "calories_per_day": 1600,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with a scrambled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 25
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat for about 5 minutes, stirring often.",
+        "Stir in the mashed banana and peanut butter.",
+        "Scramble the egg in a small pan and serve alongside the oatmeal."
+       ],
+       "stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 47,
+        "protein_g": 27,
+        "fat_g": 19,
+        "fiber_g": 6,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "recipe-b05",
+        "dga-06",
+        "niddk_healthy_living-01"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 40
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in the olive oil and season with a pinch of cumin if desired.",
+        "Warm the beans and corn.",
+        "Build the bowl with rice, romaine, turkey, beans, corn and salsa."
+       ],
+       "stated_nutrients": {
+        "kcal": 505,
+        "carbs_g": 45,
+        "protein_g": 45,
+        "fat_g": 14,
+        "fiber_g": 11,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-09"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 12
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 110
+        }
+       ],
+       "steps": [
+        "Heat the canola oil and stir-fry the garlic and ginger briefly.",
+        "Add the mushrooms, pepper and broccoli and cook until tender.",
+        "Add the sliced chicken and low-sodium soy sauce, then serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 515,
+        "carbs_g": 45,
+        "protein_g": 46,
+        "fat_g": 16,
+        "fiber_g": 7,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7737,
+  "output_tokens": 3966,
+  "usd": 0.002757,
+  "llm_calls": 1,
+  "seconds": 17.69,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,220 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This plan follows your vegetarian diet and the 2,500 kcal/day and 70 g carbs-per-meal targets from your profile. Each meal is about 770 kcal and 67-72 g carbs, within 10% of those targets. Nutrient values are rough estimates. This is a research prototype, not medical advice, so please review the plan with your care team, especially about carbohydrate intake and any changes to your medicines, which I can't advise on.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, peanut butter and Greek yogurt",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 25
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine the oats, milk, chia seeds and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries, peanut butter and almonds.",
+        "Serve with the Greek yogurt and one hard-boiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 773,
+        "carbs_g": 71,
+        "protein_g": 51,
+        "fat_g": 35,
+        "fiber_g": 14,
+        "sodium_mg": 240
+       },
+       "citations": [
+        "recipe-b01",
+        "recipe-b03",
+        "niddk_healthy_living-03",
+        "dga-01",
+        "dga-02"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chickpea and tofu bowl with brown rice and tahini dressing",
+       "ingredients": [
+        {
+         "food": "chickpeas_boiled",
+         "grams": 140
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 120
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 60
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 40
+        },
+        {
+         "food": "tahini",
+         "grams": 15
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the chickpeas and brown rice.",
+        "Pan-fry the cubed tofu in the olive oil until golden.",
+        "Arrange rice, chickpeas, tofu, spinach, cucumber and tomato in a bowl.",
+        "Top with crumbled feta and a dressing of tahini and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 773,
+        "carbs_g": 70,
+        "protein_g": 45,
+        "fat_g": 30,
+        "fiber_g": 16,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-l04",
+        "niddk_healthy_living-01",
+        "dga-01",
+        "niddk_healthy_living-03",
+        "dga-13"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tempeh with quinoa and roasted vegetables, with sunflower seeds",
+       "ingredients": [
+        {
+         "food": "tempeh_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 220
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "sunflower_seeds",
+         "grams": 15
+        },
+        {
+         "food": "olive_oil",
+         "grams": 13
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "basil_fresh",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cube the tempeh and pan-fry in 5 g olive oil until browned.",
+        "Roast the zucchini and bell pepper with the remaining olive oil and garlic.",
+        "Toss the quinoa with the vegetables and tempeh.",
+        "Sprinkle with sunflower seeds and chopped basil."
+       ],
+       "stated_nutrients": {
+        "kcal": 755,
+        "carbs_g": 67,
+        "protein_g": 40,
+        "fat_g": 33,
+        "fiber_g": 12,
+        "sodium_mg": 30
+       },
+       "citations": [
+        "recipe-d15",
+        "dga-01",
+        "dga-05",
+        "dga-13",
+        "niddk_healthy_living-01"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8619,
+  "output_tokens": 5631,
+  "usd": 0.003677,
+  "llm_calls": 1,
+  "seconds": 24.84,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

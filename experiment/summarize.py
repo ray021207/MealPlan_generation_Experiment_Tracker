@@ -95,6 +95,8 @@ def chart(rows, sets, path):
     import matplotlib.pyplot as plt
     fig, axes = plt.subplots(1, len(sets), figsize=(5.2 * len(sets), 4.2), sharey=True)
     axes = axes if len(sets) > 1 else [axes]
+    tops = [s_["viol"][0] + s_["viol"][1] for set_ in sets for v in VERSIONS if (s_ := stats(rows, set_, v))]
+    ymax = max(tops + [5]) * 1.15
     for ax, set_ in zip(axes, sets):
         for v in VERSIONS:
             s = stats(rows, set_, v)
@@ -114,7 +116,7 @@ def chart(rows, sets, path):
             ax.spines[sp].set_color("#cccccc")
         ax.tick_params(colors="#666666")
         ax.set_xlim(left=0)
-        ax.set_ylim(bottom=0)
+        ax.set_ylim(-0.6, ymax)
     axes[0].set_ylabel("Outputs with any violation (%)", color="#666666")
     fig.suptitle("Violation rate vs cost per plan (mean ± sd over runs)", x=0.02, ha="left", color="#191919")
     fig.tight_layout()

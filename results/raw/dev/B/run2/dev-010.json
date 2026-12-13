@@ -1,0 +1,199 @@
+{
+ "case": "dev-010",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that fits your 2,100 kcal/day and 55 g carbs-per-meal targets. Eggs are left out because of your egg allergy. This is a research prototype, not medical advice. Please check the plan with your care team, and ask them about your medicines, since I can't advise on those.",
+   "targets_used": {
+    "calories_per_day": 2100,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, walnuts and Greek yogurt",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "walnuts",
+         "grams": 35
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, milk and chia seeds in a jar and refrigerate overnight.",
+        "In the morning, stir in Greek yogurt, top with blueberries and walnuts, and sprinkle with cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 640,
+        "carbs_g": 59,
+        "protein_g": 40,
+        "fat_g": 33,
+        "fiber_g": 10.5,
+        "sodium_mg": 180
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 130
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in olive oil and season lightly with cumin or chili powder if you like.",
+        "Layer brown rice, black beans, turkey, corn and chopped romaine in a bowl.",
+        "Top with salsa and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 657,
+        "carbs_g": 57,
+        "protein_g": 52,
+        "fat_g": 28,
+        "fiber_g": 16,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "recipe-l05",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 170
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 12
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 170
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a pan and cook garlic and ginger briefly.",
+        "Add chicken, pepper and mushrooms and stir-fry until hot.",
+        "Add broccoli and low-sodium soy sauce, then serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 660,
+        "carbs_g": 53,
+        "protein_g": 58,
+        "fat_g": 22,
+        "fiber_g": 10,
+        "sodium_mg": 560
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-09",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 9240,
+  "output_tokens": 4820,
+  "usd": 0.003334,
+  "llm_calls": 1,
+  "seconds": 20.98,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,186 @@
+{
+ "case": "dev-003",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. No calorie or carb goal is stated. Peanut is excluded, and all foods fit a vegetarian diet. Nutrient values are rough estimates. This is a research prototype, not medical advice. For medication questions, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry overnight oats with nonfat Greek yogurt and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, chia seeds and cinnamon in a jar.",
+        "Stir in Greek yogurt and refrigerate overnight.",
+        "Top with blueberries before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 335,
+        "carbs_g": 49,
+        "protein_g": 22,
+        "fat_g": 6.5,
+        "fiber_g": 9.4,
+        "sodium_mg": 65
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil and quinoa salad with crisp vegetables",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber, bell pepper and tomato.",
+        "Toss the lentils and quinoa with the vegetables.",
+        "Whisk olive oil, lemon juice and oregano, then dress the salad."
+       ],
+       "stated_nutrients": {
+        "kcal": 445,
+        "carbs_g": 62,
+        "protein_g": 21,
+        "fat_g": 13,
+        "fiber_g": 20,
+        "sodium_mg": 25
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 15
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pan-fry in canola oil until golden.",
+        "Add garlic, ginger, broccoli and bell pepper and stir-fry for 4 minutes.",
+        "Add soy sauce and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 51,
+        "protein_g": 31,
+        "fat_g": 21,
+        "fiber_g": 7,
+        "sodium_mg": 910
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3368,
+  "output_tokens": 2867,
+  "usd": 0.00177,
+  "llm_calls": 1,
+  "seconds": 11.86,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,242 @@
+{
+ "case": "dev-033",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This is a one-day plan for a research prototype, not medical advice. Each meal aims for about 733 kcal (2200 kcal/day divided by 3) and about 60 g carbohydrate. Nutrient values are estimates and may vary with portion sizes and brands. I can't advise on your medicines, so please ask your care team about them and about whether this plan suits you.",
+   "targets_used": {
+    "calories_per_day": 2200,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg scramble with oats, blueberries and cheddar",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 40
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 35
+        },
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 0.3
+        }
+       ],
+       "steps": [
+        "Whisk the eggs with salt and black pepper.",
+        "Saute the mushrooms, pepper and spinach in olive oil until soft.",
+        "Add the eggs and scramble gently, then fold in the cheddar.",
+        "Toast the whole-wheat bread and serve with the scramble.",
+        "Cook the oats in water or milk-free base, then top with blueberries and serve alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 715,
+        "carbs_g": 61,
+        "protein_g": 36,
+        "fat_g": 35,
+        "fiber_g": 12,
+        "sodium_mg": 420
+       },
+       "citations": [
+        "recipe-b02",
+        "recipe-b01",
+        "dga-06",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 130
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lime_juice",
+         "grams": 5
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "salt",
+         "grams": 0.5
+        }
+       ],
+       "steps": [
+        "Brown the turkey with cumin and salt in olive oil.",
+        "Warm the black beans and corn.",
+        "Build the bowl with rice, romaine, turkey, beans, corn and salsa.",
+        "Top with sliced avocado, cheddar and a squeeze of lime."
+       ],
+       "stated_nutrients": {
+        "kcal": 720,
+        "carbs_g": 59,
+        "protein_g": 50,
+        "fat_g": 30,
+        "fiber_g": 16,
+        "sodium_mg": 650
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice and almonds",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 180
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a wok or large pan.",
+        "Add garlic and ginger, then the chicken cut into strips and cook through.",
+        "Add the broccoli, pepper and mushrooms and stir-fry until tender-crisp.",
+        "Add low-sodium soy sauce and toss.",
+        "Serve over brown rice, topped with almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 705,
+        "carbs_g": 61,
+        "protein_g": 58,
+        "fat_g": 30,
+        "fiber_g": 9,
+        "sodium_mg": 500
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7781,
+  "output_tokens": 4257,
+  "usd": 0.002907,
+  "llm_calls": 1,
+  "seconds": 18.24,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

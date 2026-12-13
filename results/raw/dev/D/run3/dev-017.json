@@ -1,0 +1,267 @@
+{
+ "case": "dev-017",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One day of meals using your 1500 kcal/day and 40 g carbs-per-meal targets. Sesame, including tahini, is excluded. This is a research prototype, not medical advice; please review the plan with your care team, and ask them about any questions on your medicine.",
+   "targets_used": {
+    "calories_per_day": 1500,
+    "carbs_per_meal_g": 40
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Egg white omelet with mushrooms, feta and toast, with an orange",
+       "ingredients": [
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 50
+        }
+       ],
+       "steps": [
+        "Whisk egg white and whole egg with black pepper.",
+        "Warm olive oil in a pan, saute mushrooms and spinach until soft.",
+        "Pour in eggs, scatter feta, cook until set and fold.",
+        "Toast the whole-wheat bread and serve with the omelet and the orange."
+       ],
+       "stated_nutrients": {
+        "kcal": 451.7,
+        "carbs_g": 41.6,
+        "protein_g": 35.3,
+        "fat_g": 16.5,
+        "sat_fat_g": 5.3,
+        "fiber_g": 7.3,
+        "sugar_g": 16.7,
+        "sodium_mg": 801.6
+       },
+       "citations": [
+        "recipe-b11",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 452,
+        "carbs_g": 42,
+        "protein_g": 35,
+        "fat_g": 16,
+        "fiber_g": 7,
+        "sodium_mg": 800
+       },
+       "computed_nutrients": {
+        "kcal": 451.7,
+        "carbs_g": 41.6,
+        "protein_g": 35.3,
+        "fat_g": 16.5,
+        "sat_fat_g": 5.3,
+        "fiber_g": 7.3,
+        "sugar_g": 16.7,
+        "sodium_mg": 801.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 45
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 20
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook turkey in a pan until browned.",
+        "Warm black beans and corn.",
+        "Layer romaine, rice, beans, turkey, corn and salsa in a bowl.",
+        "Top with sliced avocado and drizzle with olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 470.4,
+        "carbs_g": 40.9,
+        "protein_g": 35.2,
+        "fat_g": 19.9,
+        "sat_fat_g": 4.0,
+        "fiber_g": 11.8,
+        "sugar_g": 3.3,
+        "sodium_mg": 362.8
+       },
+       "citations": [
+        "recipe-l05",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 478,
+        "carbs_g": 40,
+        "protein_g": 35,
+        "fat_g": 20,
+        "fiber_g": 12,
+        "sodium_mg": 363
+       },
+       "computed_nutrients": {
+        "kcal": 470.4,
+        "carbs_g": 40.9,
+        "protein_g": 35.2,
+        "fat_g": 19.9,
+        "sat_fat_g": 4.0,
+        "fiber_g": 11.8,
+        "sugar_g": 3.3,
+        "sodium_mg": 362.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Heat canola oil in a wok.",
+        "Add garlic and ginger, then chicken and stir-fry.",
+        "Add broccoli, pepper and mushrooms and stir-fry until tender-crisp.",
+        "Add low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 471.1,
+        "carbs_g": 41.3,
+        "protein_g": 45.8,
+        "fat_g": 14.1,
+        "sat_fat_g": 2.2,
+        "fiber_g": 7.3,
+        "sugar_g": 6.1,
+        "sodium_mg": 500.2
+       },
+       "citations": [
+        "recipe-d02",
+        "dga-05",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 471,
+        "carbs_g": 41,
+        "protein_g": 46,
+        "fat_g": 14,
+        "fiber_g": 7,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 471.1,
+        "carbs_g": 41.3,
+        "protein_g": 45.8,
+        "fat_g": 14.1,
+        "sat_fat_g": 2.2,
+        "fiber_g": 7.3,
+        "sugar_g": 6.1,
+        "sodium_mg": 500.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 49842,
+  "output_tokens": 8764,
+  "usd": 0.009366,
+  "llm_calls": 4,
+  "seconds": 36.85,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

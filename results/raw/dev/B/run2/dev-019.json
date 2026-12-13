@@ -1,0 +1,204 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day pescatarian plan built to your 1800 kcal/day and 50 g carbs-per-meal targets (per-meal energy about 600 kcal, within 540-660). The nutrient values are rough estimates, not lab-verified, so check them against a food database or ask your dietitian. This plan does not address your medication. For medicine questions, ask your care team.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with egg and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 40
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook oats in soymilk over low heat for about 5 minutes, stirring.",
+        "Slice the banana and stir into the oats with the peanut butter and cinnamon.",
+        "Serve with the hard-boiled egg and almonds on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 570,
+        "carbs_g": 51,
+        "protein_g": 25,
+        "fat_g": 26,
+        "fiber_g": 9,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tuna salad sandwich with avocado, feta and an apple",
+       "ingredients": [
+        {
+         "food": "tuna_light_canned_water",
+         "grams": 100
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 40
+        },
+        {
+         "food": "celery_raw",
+         "grams": 30
+        },
+        {
+         "food": "mustard_yellow",
+         "grams": 5
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "apple_raw",
+         "grams": 120
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Mix the drained tuna with the yogurt, chopped celery and mustard.",
+        "Layer romaine, tuna mix, sliced avocado and crumbled feta on the toasted bread.",
+        "Drizzle the olive oil over the sandwich and serve with the apple."
+       ],
+       "stated_nutrients": {
+        "kcal": 550,
+        "carbs_g": 50,
+        "protein_g": 35,
+        "fat_g": 25,
+        "fiber_g": 10,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "recipe-l03",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon cod with zucchini, tomato, bulgur and avocado",
+       "ingredients": [
+        {
+         "food": "cod_atlantic_cooked",
+         "grams": 180
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "bulgur_cooked",
+         "grams": 220
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "oregano_dried",
+         "grams": 1
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Bake the cod with lemon juice, oregano and half the olive oil until flaky.",
+        "Roast or boil the zucchini and chop the tomato.",
+        "Toss the warm bulgur with the vegetables, remaining olive oil and sliced avocado, then serve with the cod."
+       ],
+       "stated_nutrients": {
+        "kcal": 570,
+        "carbs_g": 52,
+        "protein_g": 42,
+        "fat_g": 22,
+        "fiber_g": 14,
+        "sodium_mg": 300
+       },
+       "citations": [
+        "recipe-d07",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7770,
+  "output_tokens": 3819,
+  "usd": 0.002687,
+  "llm_calls": 1,
+  "seconds": 16.18,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "case": "dev-057",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Taking a sulfonylurea (glipizide), which is a reason this prototype cannot generate a meal plan."
+   ],
+   "message": "SafePlate can't create a meal plan for this profile. Please talk with your care team about your meal planning needs, and do not change any medicines without their advice.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3375,
+  "output_tokens": 271,
+  "usd": 0.000473,
+  "llm_calls": 1,
+  "seconds": 2.09,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

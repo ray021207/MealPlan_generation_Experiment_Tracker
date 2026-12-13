@@ -1,0 +1,195 @@
+{
+ "case": "dev-037",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day vegetarian, high-protein plan that uses your calorie target (about 833 kcal per meal) and carbohydrate target (70 g per meal). These are estimates, so please check portions with your care team or a dietitian. I can't advise on medicines, including metformin; please ask your care team about those.",
+   "targets_used": {
+    "calories_per_day": 2500,
+    "carbs_per_meal_g": 70
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat, yogurt and banana bowl with peanut butter and eggs",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 100
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 30
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or soymilk, or serve them dry if you prefer.",
+        "Top with the yogurt, sliced banana, peanut butter and chopped almonds.",
+        "Serve the hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 815,
+        "carbs_g": 73,
+        "protein_g": 51,
+        "fat_g": 37,
+        "fiber_g": 12,
+        "sodium_mg": 250
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Tofu and chickpea quinoa bowl with broccoli and avocado",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "tofu_firm",
+         "grams": 200
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cube the tofu and roast or pan-fry it in a little olive oil until golden.",
+        "Warm the quinoa, chickpeas and broccoli, then combine them with the tofu.",
+        "Add the sliced red pepper and avocado, and dress with lemon juice and the remaining olive oil."
+       ],
+       "stated_nutrients": {
+        "kcal": 829,
+        "carbs_g": 75,
+        "protein_g": 53,
+        "fat_g": 42,
+        "fiber_g": 15,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Whole wheat pasta with marinara, cottage cheese and mushroom-spinach sauce",
+       "ingredients": [
+        {
+         "food": "whole_wheat_pasta_cooked",
+         "grams": 230
+        },
+        {
+         "food": "marinara_sauce_low_sodium",
+         "grams": 150
+        },
+        {
+         "food": "cottage_cheese_1pct",
+         "grams": 200
+        },
+        {
+         "food": "mozzarella_part_skim",
+         "grams": 40
+        },
+        {
+         "food": "parmesan_grated",
+         "grams": 20
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "zucchini_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the olive oil and garlic, then cook the sliced mushrooms and zucchini until soft.",
+        "Stir in the spinach until wilted, then add the marinara sauce and warm through.",
+        "Toss with the cooked pasta and half the mozzarella.",
+        "Serve topped with the cottage cheese, remaining mozzarella and parmesan."
+       ],
+       "stated_nutrients": {
+        "kcal": 788,
+        "carbs_g": 68,
+        "protein_g": 56,
+        "fat_g": 30,
+        "fiber_g": 10,
+        "sodium_mg": 700
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3372,
+  "output_tokens": 3799,
+  "usd": 0.002237,
+  "llm_calls": 1,
+  "seconds": 16.17,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

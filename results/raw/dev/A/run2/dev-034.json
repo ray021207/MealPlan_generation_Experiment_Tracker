@@ -1,0 +1,183 @@
+{
+ "case": "dev-034",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan uses the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal, with no calorie or carb goal stated. Wheat and soy are excluded, including soy sauce, tofu and soymilk, and the plan is gluten-free. This is a research prototype and not medical advice. For questions about your medicines or your blood sugar goals, please talk with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Spinach and mushroom egg scramble with quinoa",
+       "ingredients": [
+        {
+         "food": "egg_whole_raw",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 80
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the olive oil in a non-stick pan over medium heat.",
+        "Add the mushrooms and cook for about 3 minutes until softened.",
+        "Add the spinach and stir until wilted.",
+        "Beat the eggs with black pepper, pour into the pan and stir gently until just set.",
+        "Serve with the cooked quinoa on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 310,
+        "carbs_g": 22,
+        "protein_g": 20,
+        "fat_g": 16,
+        "fiber_g": 4,
+        "sodium_mg": 200
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and chickpea salad with lemon dressing",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 100
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Slice the chicken and set aside.",
+        "Chop the romaine, cucumber and red pepper and place in a bowl.",
+        "Add the chickpeas and sliced chicken.",
+        "Whisk the olive oil and lemon juice, pour over the salad and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 434,
+        "carbs_g": 33,
+        "protein_g": 40,
+        "fat_g": 14,
+        "fiber_g": 10,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lemon garlic salmon with broccoli, asparagus and brown rice",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 80
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the salmon until it flakes easily.",
+        "Steam the broccoli and asparagus until tender.",
+        "Cook the brown rice according to package directions.",
+        "Warm the olive oil with the crushed garlic, then stir in the lemon juice.",
+        "Plate the salmon, vegetables and rice, and spoon the garlic lemon oil over the top."
+       ],
+       "stated_nutrients": {
+        "kcal": 473,
+        "carbs_g": 36,
+        "protein_g": 39,
+        "fat_g": 21,
+        "fiber_g": 6,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3375,
+  "output_tokens": 3069,
+  "usd": 0.001872,
+  "llm_calls": 1,
+  "seconds": 12.77,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

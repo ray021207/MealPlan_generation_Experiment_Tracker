@@ -1,0 +1,180 @@
+{
+ "case": "dev-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day halal plan that fits your 2000 kcal/day and 55 g carbs-per-meal targets. Calories and carbs are estimates, and this is a research prototype, not medical advice. Please talk with your care team about your overall eating plan.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with Greek yogurt, walnuts, chia and peanut butter",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Cook the oats in water or a little milk-free liquid until soft.",
+        "Stir in the chia seeds and let sit for a few minutes.",
+        "Top with the Greek yogurt, walnuts and peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 669,
+        "carbs_g": 53,
+        "protein_g": 41,
+        "fat_g": 32,
+        "fiber_g": 12,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Quinoa chicken bowl with avocado and greens",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 200
+        },
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the quinoa and let it cool slightly.",
+        "Slice the pepper and cucumber and chop the spinach.",
+        "Roast or grill the chicken breast and slice it.",
+        "Toss the vegetables with olive oil and lemon juice, then add the quinoa, chicken and sliced avocado."
+       ],
+       "stated_nutrients": {
+        "kcal": 701,
+        "carbs_g": 53,
+        "protein_g": 63,
+        "fat_g": 30,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 200
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until tender, then cut it into pieces.",
+        "Steam or boil the broccoli and green beans until tender.",
+        "Season the salmon with garlic, lemon juice and a little olive oil, then bake until cooked through.",
+        "Serve the salmon with the sweet potato and vegetables."
+       ],
+       "stated_nutrients": {
+        "kcal": 637,
+        "carbs_g": 52,
+        "protein_g": 36,
+        "fat_g": 30,
+        "fiber_g": 11,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central (approximate values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3386,
+  "output_tokens": 3462,
+  "usd": 0.00207,
+  "llm_calls": 1,
+  "seconds": 14.9,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

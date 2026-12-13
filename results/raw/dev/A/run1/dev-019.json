@@ -1,0 +1,172 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day pescatarian plan aims for about 1800 kcal per day (about 600 kcal per meal) and about 50 g carbohydrate per meal, based on the targets in your profile. Nutrient values are rough estimates. This is a research prototype, not medical advice. For questions about your medicines or your blood sugar goals, please talk with your care team.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl with boiled egg",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or add them dry to a bowl as you prefer.",
+        "Top the oats with the yogurt, blueberries and walnuts.",
+        "Serve with the hardboiled egg on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 595,
+        "carbs_g": 51.5,
+        "protein_g": 37,
+        "fat_g": 27,
+        "fiber_g": 6.5,
+        "sodium_mg": 200
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon salmon quinoa bowl with chickpeas and fresh vegetables",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 80
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 80
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 100
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm or flake the cooked salmon.",
+        "Chop the cucumber, tomato and romaine and toss with the olive oil and lemon juice.",
+        "Place the quinoa and chickpeas in a bowl, add the vegetables and top with the salmon."
+       ],
+       "stated_nutrients": {
+        "kcal": 615,
+        "carbs_g": 47,
+        "protein_g": 44,
+        "fat_g": 26,
+        "fiber_g": 13,
+        "sodium_mg": 80
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic tofu with roasted sweet potato, broccoli and edamame",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 200
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 160
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "edamame_prepared",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "paprika",
+         "grams": 2
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes, pat dry and season with paprika and minced garlic.",
+        "Heat the olive oil in a pan and cook the tofu until golden.",
+        "Serve with the baked sweet potato, steamed broccoli and edamame."
+       ],
+       "stated_nutrients": {
+        "kcal": 589,
+        "carbs_g": 51,
+        "protein_g": 45,
+        "fat_g": 25,
+        "fiber_g": 13,
+        "sodium_mg": 140
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3380,
+  "output_tokens": 3752,
+  "usd": 0.002214,
+  "llm_calls": 1,
+  "seconds": 15.79,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

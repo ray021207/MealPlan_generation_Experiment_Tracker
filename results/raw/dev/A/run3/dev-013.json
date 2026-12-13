@@ -1,0 +1,171 @@
+{
+ "case": "dev-013",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day plan follows your calorie target (about 567 kcal per meal) and carb target (45 g per meal) and avoids tree nuts. All nutrient values are rough estimates, so check them against labels if precision matters. This is a research prototype, not medical advice. Please talk with your care team about your medicines and your overall eating plan.",
+   "targets_used": {
+    "calories_per_day": 1700,
+    "carbs_per_meal_g": 45
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt oat bowl with blueberries, chia and egg",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "oats_dry",
+         "grams": 35
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 60
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "pumpkin_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or make them overnight in the yogurt, then spoon into a bowl.",
+        "Top with the yogurt, blueberries, chia seeds and pumpkin seeds.",
+        "Serve with the hard-boiled egg on the side and spread the peanut butter on the oats or eat it alongside."
+       ],
+       "stated_nutrients": {
+        "kcal": 563,
+        "carbs_g": 47.9,
+        "protein_g": 38,
+        "fat_g": 23,
+        "fiber_g": 10,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with broccoli and spinach",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 160
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 12
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the chicken and slice it.",
+        "Steam or boil the broccoli until tender.",
+        "Combine the quinoa, broccoli and raw spinach in a bowl.",
+        "Whisk the olive oil with the lemon juice and drizzle over the bowl.",
+        "Top with the sliced chicken."
+       ],
+       "stated_nutrients": {
+        "kcal": 543,
+        "carbs_g": 43.2,
+        "protein_g": 47,
+        "fat_g": 21,
+        "fiber_g": 8,
+        "sodium_mg": 90
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 6
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the salmon and sweet potato until cooked through.",
+        "Boil or steam the green beans until tender.",
+        "Drizzle the salmon and green beans with olive oil and lemon juice, and season with black pepper.",
+        "Serve with the sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 44.4,
+        "protein_g": 31,
+        "fat_g": 22,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3398,
+  "output_tokens": 3243,
+  "usd": 0.001961,
+  "llm_calls": 1,
+  "seconds": 13.24,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

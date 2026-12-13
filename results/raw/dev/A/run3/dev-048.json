@@ -1,0 +1,175 @@
+{
+ "case": "dev-048",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile has no calorie or carbohydrate targets, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and states no calorie or carb goal. The meals are vegetarian and peanut-free. Nutrient values are rough estimates. Please talk with your care team about your overall eating plan and any targets to use.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Berry overnight oats with Greek yogurt and chia",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Stir the oats, chia seeds and yogurt together in a jar.",
+        "Refrigerate overnight.",
+        "Top with blueberries before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 345,
+        "carbs_g": 48,
+        "protein_g": 24,
+        "fat_g": 6.5,
+        "fiber_g": 10,
+        "sodium_mg": 65
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Quinoa and chickpea salad",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 120
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Chop the romaine, cucumber and tomato.",
+        "Combine with the quinoa and chickpeas.",
+        "Dress with olive oil and lemon juice and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 432,
+        "carbs_g": 61,
+        "protein_g": 15,
+        "fat_g": 15,
+        "fiber_g": 12,
+        "sodium_mg": 40
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and broccoli stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 120
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 15
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cut the tofu into cubes and pan-fry in canola oil until golden.",
+        "Add the garlic, ginger, broccoli and pepper and stir-fry for 4 to 5 minutes.",
+        "Add the soy sauce and toss.",
+        "Serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 531,
+        "carbs_g": 55,
+        "protein_g": 32,
+        "fat_g": 22,
+        "fiber_g": 8,
+        "sodium_mg": 600
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3369,
+  "output_tokens": 2877,
+  "usd": 0.001775,
+  "llm_calls": 1,
+  "seconds": 12.36,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

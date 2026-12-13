@@ -1,0 +1,178 @@
+{
+ "case": "dev-021",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built to your profile's targets: about 2,400 kcal per day (about 800 per meal) and about 65 g carbohydrate per meal. Nutrient values are estimates. This is a research prototype and not medical advice. Please check any changes to your diet with your care team, and ask them about your medicines rather than changing them yourself.",
+   "targets_used": {
+    "calories_per_day": 2400,
+    "carbs_per_meal_g": 65
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and berry bowl with yogurt, egg and cheese",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 60
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk-free preparation until soft.",
+        "Spoon the yogurt into a bowl and top with the oats.",
+        "Add the blueberries and chopped almonds.",
+        "Serve with the sliced hard-boiled eggs and cheddar on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 800,
+        "carbs_g": 66,
+        "protein_g": 53,
+        "fat_g": 36,
+        "fiber_g": 11,
+        "sodium_mg": 395
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, quinoa and chickpea bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 170
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 130
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the chickpeas and set them aside with the quinoa.",
+        "Slice the chicken and arrange it over the quinoa and chickpeas.",
+        "Add the broccoli and sliced avocado.",
+        "Drizzle with olive oil and lemon juice, then season with black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 788,
+        "carbs_g": 66,
+        "protein_g": 70,
+        "fat_g": 27,
+        "fiber_g": 17,
+        "sodium_mg": 130
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato, asparagus and brown rice",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 200
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 130
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake the salmon until it flakes easily.",
+        "Bake the sweet potato until tender and cut into pieces.",
+        "Boil the asparagus until just tender.",
+        "Serve the salmon with the sweet potato, asparagus and brown rice.",
+        "Dress the asparagus and rice with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 807,
+        "carbs_g": 64,
+        "protein_g": 48,
+        "fat_g": 37,
+        "fiber_g": 11,
+        "sodium_mg": 140
+       },
+       "citations": [
+        "USDA FoodData Central (estimate)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3387,
+  "output_tokens": 4602,
+  "usd": 0.00264,
+  "llm_calls": 1,
+  "seconds": 19.17,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

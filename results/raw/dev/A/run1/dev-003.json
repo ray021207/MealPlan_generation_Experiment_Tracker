@@ -1,0 +1,184 @@
+{
+ "case": "dev-003",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and states no calorie or carb goals. Peanut is excluded, and all meals are vegetarian. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please check meal choices and portions with your care team, especially about your medicines.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry walnut overnight oats",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 5
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Combine oats, chia seeds, milk and cinnamon in a jar.",
+        "Refrigerate overnight.",
+        "Top with blueberries and walnuts before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 400,
+        "carbs_g": 52,
+        "protein_g": 15,
+        "fat_g": 17,
+        "fiber_g": 9,
+        "sodium_mg": 110
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lentil quinoa power bowl",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Chop the broccoli, bell pepper and cucumber.",
+        "Combine lentils and quinoa in a bowl and add the vegetables.",
+        "Whisk olive oil, lemon juice and cumin, then pour over the bowl and toss."
+       ],
+       "stated_nutrients": {
+        "kcal": 390,
+        "carbs_g": 61,
+        "protein_g": 21,
+        "fat_g": 8,
+        "fiber_g": 19,
+        "sodium_mg": 30
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and vegetable stir-fry with brown rice",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 150
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 15
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Press tofu, cut into cubes and pan-fry in canola oil until golden.",
+        "Add onion, garlic, ginger, bell pepper and broccoli and stir-fry for 3 to 4 minutes.",
+        "Add tofu back in with low-sodium soy sauce and serve over brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 490,
+        "carbs_g": 51,
+        "protein_g": 32,
+        "fat_g": 20,
+        "fiber_g": 9,
+        "sodium_mg": 930
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3368,
+  "output_tokens": 2649,
+  "usd": 0.001661,
+  "llm_calls": 1,
+  "seconds": 11.36,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

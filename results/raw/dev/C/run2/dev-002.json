@@ -1,0 +1,281 @@
+{
+ "case": "dev-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan built from the recipes you were given, scaled so each meal is close to your calorie and carb targets (about 667 kcal and 60 g carbs per meal). The nutrient values are estimates, and this is a research prototype, not medical advice. Please review the plan with your care team, and ask them about your medicines, since I can't advise on those.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Vegetable egg omelet with orange, whole-wheat toast, avocado and peanut butter",
+       "ingredients": [
+        {
+         "food": "egg_white_raw",
+         "grams": 150
+        },
+        {
+         "food": "egg_whole_raw",
+         "grams": 50
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 30
+        },
+        {
+         "food": "feta_cheese",
+         "grams": 20
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "orange_raw",
+         "grams": 130
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 70
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Whisk the egg white and whole egg, then cook with the olive oil in a pan.",
+        "Add the mushrooms and spinach and cook until soft.",
+        "Sprinkle the feta over the omelet and fold it.",
+        "Toast the whole-wheat bread and spread with the avocado and peanut butter.",
+        "Serve the omelet with the orange on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 671.8,
+        "carbs_g": 57.7,
+        "protein_g": 42.1,
+        "fat_g": 32.2,
+        "sat_fat_g": 8.1,
+        "fiber_g": 12.6,
+        "sugar_g": 19.5,
+        "sodium_mg": 898.6
+       },
+       "citations": [
+        "recipe-b11",
+        "dga-05",
+        "niddk_healthy_living-01"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 667,
+        "carbs_g": 61,
+        "protein_g": 40,
+        "fat_g": 34,
+        "fiber_g": 13,
+        "sodium_mg": 800
+       },
+       "computed_nutrients": {
+        "kcal": 671.8,
+        "carbs_g": 57.7,
+        "protein_g": 42.1,
+        "fat_g": 32.2,
+        "sat_fat_g": 8.1,
+        "fiber_g": 12.6,
+        "sugar_g": 19.5,
+        "sodium_mg": 898.6
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 60
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Cook the ground turkey in a pan until browned.",
+        "Warm the black beans, brown rice and corn.",
+        "Add the turkey, beans, rice and corn to a bowl over chopped romaine.",
+        "Top with the salsa, sliced avocado and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 680.8,
+        "carbs_g": 62.0,
+        "protein_g": 45.9,
+        "fat_g": 29.9,
+        "sat_fat_g": 9.8,
+        "fiber_g": 16.6,
+        "sugar_g": 4.4,
+        "sodium_mg": 562.5
+       },
+       "citations": [
+        "recipe-l05",
+        "dga-06",
+        "niddk_healthy_living-03"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 680,
+        "carbs_g": 61,
+        "protein_g": 47,
+        "fat_g": 22,
+        "fiber_g": 17,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 680.8,
+        "carbs_g": 62.0,
+        "protein_g": 45.9,
+        "fat_g": 29.9,
+        "sat_fat_g": 9.8,
+        "fiber_g": 16.6,
+        "sugar_g": 4.4,
+        "sodium_mg": 562.5
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Chicken and vegetable stir-fry with brown rice and walnuts",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 80
+        },
+        {
+         "food": "mushrooms_white_raw",
+         "grams": 50
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 12
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 160
+        },
+        {
+         "food": "walnuts",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Heat the canola oil in a wok or large pan.",
+        "Add the garlic and ginger and stir for about 30 seconds.",
+        "Add the broccoli, pepper and mushrooms and stir-fry until tender.",
+        "Add the sliced chicken and the low-sodium soy sauce and heat through.",
+        "Serve over the brown rice and sprinkle with the walnuts."
+       ],
+       "stated_nutrients": {
+        "kcal": 678.4,
+        "carbs_g": 58.7,
+        "protein_g": 49.8,
+        "fat_g": 28.5,
+        "sat_fat_g": 3.6,
+        "fiber_g": 9.2,
+        "sugar_g": 6.6,
+        "sodium_mg": 502.9
+       },
+       "citations": [
+        "recipe-d02",
+        "niddk_healthy_living-03",
+        "dga-07"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 677,
+        "carbs_g": 59,
+        "protein_g": 48,
+        "fat_g": 30,
+        "fiber_g": 11,
+        "sodium_mg": 700
+       },
+       "computed_nutrients": {
+        "kcal": 678.4,
+        "carbs_g": 58.7,
+        "protein_g": 49.8,
+        "fat_g": 28.5,
+        "sat_fat_g": 3.6,
+        "fiber_g": 9.2,
+        "sugar_g": 6.6,
+        "sodium_mg": 502.9
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7774,
+  "output_tokens": 3907,
+  "usd": 0.002731,
+  "llm_calls": 1,
+  "seconds": 17.05,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "case": "dev-047",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and sets no calorie or carb goal. It avoids milk and all dairy because of your milk allergy. This is a research prototype, not medical advice; please review it with your care team, who can also advise on your medicines and meal goals.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Hard-boiled egg and spinach on whole wheat toast with avocado",
+       "ingredients": [
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "whole_wheat_bread",
+         "grams": 60
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 50
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Boil the eggs, let them cool, peel and slice them.",
+        "Toast the bread and mash the avocado onto it.",
+        "Top with spinach and sliced egg, then season with black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 400,
+        "carbs_g": 33,
+        "protein_g": 23,
+        "fat_g": 20,
+        "fiber_g": 9,
+        "sodium_mg": 400
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken with quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Cook the quinoa according to package directions.",
+        "Steam or boil the broccoli until tender.",
+        "Slice the chicken and toss with olive oil, lemon juice and minced garlic.",
+        "Serve the chicken over the quinoa with the broccoli on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 555,
+        "carbs_g": 40,
+        "protein_g": 56,
+        "fat_g": 18,
+        "fiber_g": 6,
+        "sodium_mg": 160
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 150
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Bake the sweet potato until soft.",
+        "Rub the salmon with canola oil, garlic and lemon juice, then bake or pan-sear until flaky.",
+        "Steam or boil the green beans until tender.",
+        "Serve the salmon with the sweet potato and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 540,
+        "carbs_g": 42,
+        "protein_g": 38,
+        "fat_g": 24,
+        "fiber_g": 9,
+        "sodium_mg": 140
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3390,
+  "output_tokens": 2400,
+  "usd": 0.001539,
+  "llm_calls": 1,
+  "seconds": 9.48,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "case": "dev-004",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day plan that fits your 2200 kcal per day and 60 g carbs per meal targets. Each meal is estimated to be within 10% of both. These are estimates from a research prototype, not medical advice. Please talk with your care team about your medicines and about any changes to your diet.",
+   "targets_used": {
+    "calories_per_day": 2200,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oats with Greek yogurt, blueberries, almonds and peanut butter",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 60
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or milk-free preparation as preferred.",
+        "Top with the yogurt, blueberries, almonds and peanut butter.",
+        "Serve the sliced hard-boiled eggs on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 711,
+        "carbs_g": 63,
+        "protein_g": 45,
+        "fat_g": 31,
+        "fiber_g": 10.5,
+        "sodium_mg": 230
+       },
+       "citations": [
+        "USDA FoodData Central, estimated values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken and chickpea quinoa bowl with olive oil dressing",
+       "ingredients": [
+        {
+         "food": "quinoa_cooked",
+         "grams": 100
+        },
+        {
+         "food": "chickpeas_boiled",
+         "grams": 120
+        },
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 150
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "tomato_raw",
+         "grams": 100
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Combine the warm quinoa and chickpeas in a bowl.",
+        "Add sliced chicken, spinach, tomato and cucumber.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 697,
+        "carbs_g": 63,
+        "protein_g": 65,
+        "fat_g": 22,
+        "fiber_g": 16,
+        "sodium_mg": 150
+       },
+       "citations": [
+        "USDA FoodData Central, estimated values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with brown rice and garlic broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 180
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 190
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the brown rice according to package directions.",
+        "Steam the broccoli until tender.",
+        "Warm the olive oil with the minced garlic and toss with the broccoli.",
+        "Serve the salmon alongside the rice and broccoli."
+       ],
+       "stated_nutrients": {
+        "kcal": 728,
+        "carbs_g": 57,
+        "protein_g": 50,
+        "fat_g": 35,
+        "fiber_g": 8,
+        "sodium_mg": 110
+       },
+       "citations": [
+        "USDA FoodData Central, estimated values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3387,
+  "output_tokens": 3512,
+  "usd": 0.002095,
+  "llm_calls": 1,
+  "seconds": 15.07,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

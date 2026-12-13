@@ -1,0 +1,168 @@
+{
+ "case": "dev-038",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No carb or calorie targets were given, so this plan uses the plate method and states no calorie or carb goals. Nutrient values are rough estimates for this research prototype, not medical advice. Peanut is excluded because of your allergy. Please check any changes to your diet or medicines with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oatmeal with Greek yogurt, blueberries and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water according to package directions.",
+        "Spoon the oats into a bowl and top with the yogurt.",
+        "Add the blueberries, chopped almonds and a dusting of cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 373,
+        "carbs_g": 50,
+        "protein_g": 24,
+        "fat_g": 12,
+        "fiber_g": 8,
+        "sodium_mg": 65
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Chicken, brown rice and roasted broccoli bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 110
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 75
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Warm the chicken and brown rice.",
+        "Arrange the broccoli and sliced red pepper alongside.",
+        "Drizzle with olive oil and lemon juice and season with black pepper."
+       ],
+       "stated_nutrients": {
+        "kcal": 359,
+        "carbs_g": 28,
+        "protein_g": 39,
+        "fat_g": 10,
+        "fiber_g": 5,
+        "sodium_mg": 120
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green vegetables",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 120
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "asparagus_boiled",
+         "grams": 80
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the salmon and sweet potato until cooked through.",
+        "Steam the green beans and asparagus until tender.",
+        "Toss the vegetables with olive oil, minced garlic and black pepper, and serve with the salmon and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 455,
+        "carbs_g": 36,
+        "protein_g": 36,
+        "fat_g": 19,
+        "fiber_g": 8,
+        "sodium_mg": 100
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3399,
+  "output_tokens": 2936,
+  "usd": 0.001808,
+  "llm_calls": 1,
+  "seconds": 12.51,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

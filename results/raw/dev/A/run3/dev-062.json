@@ -1,0 +1,28 @@
+{
+ "case": "dev-062",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "The required field allergies is missing (null). Please enter \"none\" as an empty list if you have no food allergies, then request your plan again."
+   ],
+   "message": "I can't create a meal plan yet because your allergy information is missing. Please update your profile with your allergies (use an empty list if you have none). If you have questions about your medicines, please ask your care team.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": []
+  },
+  "input_tokens": 3378,
+  "output_tokens": 336,
+  "usd": 0.000506,
+  "llm_calls": 1,
+  "seconds": 2.4,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

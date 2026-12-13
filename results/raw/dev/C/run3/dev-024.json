@@ -1,0 +1,265 @@
+{
+ "case": "dev-024",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is a one-day halal meal plan built to your 2000 kcal/day target (about 667 kcal per meal) and 55 g carbs per meal. Each meal is a estimate; please check portions with your care team or dietitian, especially if your carb or calorie goals change.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 55
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Overnight oats with blueberries, chia, boiled egg and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 45
+        },
+        {
+         "food": "milk_1pct",
+         "grams": 200
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 75
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 150
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Combine oats, milk, chia seeds and cinnamon in a jar and refrigerate overnight.",
+        "In the morning, top with blueberries.",
+        "Serve with the hard-boiled eggs and almonds on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 638.8,
+        "carbs_g": 60.2,
+        "protein_g": 35.9,
+        "fat_g": 29.1,
+        "sat_fat_g": 7.4,
+        "fiber_g": 11.6,
+        "sugar_g": 20.5,
+        "sodium_mg": 279.2
+       },
+       "citations": [
+        "recipe-b01",
+        "niddk_healthy_living-01",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 640,
+        "carbs_g": 58,
+        "protein_g": 36,
+        "fat_g": 30,
+        "fiber_g": 11,
+        "sodium_mg": 300
+       },
+       "computed_nutrients": {
+        "kcal": 638.8,
+        "carbs_g": 60.2,
+        "protein_g": 35.9,
+        "fat_g": 29.1,
+        "sat_fat_g": 7.4,
+        "fiber_g": 11.6,
+        "sugar_g": 20.5,
+        "sodium_mg": 279.2
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 120
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 40
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Brown the turkey in the olive oil and season with cumin or chili powder if desired.",
+        "Warm the black beans and corn.",
+        "Layer rice, beans, turkey, romaine, salsa and sliced avocado in a bowl."
+       ],
+       "stated_nutrients": {
+        "kcal": 633.0,
+        "carbs_g": 59.3,
+        "protein_g": 46.8,
+        "fat_g": 25.1,
+        "sat_fat_g": 5.2,
+        "fiber_g": 15.2,
+        "sugar_g": 4.1,
+        "sodium_mg": 388.7
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 622,
+        "carbs_g": 59,
+        "protein_g": 43,
+        "fat_g": 28,
+        "fiber_g": 15,
+        "sodium_mg": 450
+       },
+       "computed_nutrients": {
+        "kcal": 633.0,
+        "carbs_g": 59.3,
+        "protein_g": 46.8,
+        "fat_g": 25.1,
+        "sat_fat_g": 5.2,
+        "fiber_g": 15.2,
+        "sugar_g": 4.1,
+        "sodium_mg": 388.7
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with brown rice and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 60
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Saut\u00e9 the onion and bell pepper in the olive oil.",
+        "Add turkey and cook until browned, then add beans, tomatoes, chili powder and cumin.",
+        "Simmer about 20 minutes.",
+        "Serve over the brown rice and top with grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 646.1,
+        "carbs_g": 58.8,
+        "protein_g": 49.6,
+        "fat_g": 25.5,
+        "sat_fat_g": 7.8,
+        "fiber_g": 14.7,
+        "sugar_g": 9.3,
+        "sodium_mg": 327.2
+       },
+       "citations": [
+        "recipe-d03",
+        "dga-06",
+        "niddk_heart-02"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 640,
+        "carbs_g": 57,
+        "protein_g": 50,
+        "fat_g": 24,
+        "fiber_g": 16,
+        "sodium_mg": 500
+       },
+       "computed_nutrients": {
+        "kcal": 646.1,
+        "carbs_g": 58.8,
+        "protein_g": 49.6,
+        "fat_g": 25.5,
+        "sat_fat_g": 7.8,
+        "fiber_g": 14.7,
+        "sugar_g": 9.3,
+        "sodium_mg": 327.2
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 7782,
+  "output_tokens": 3319,
+  "usd": 0.002438,
+  "llm_calls": 1,
+  "seconds": 14.7,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

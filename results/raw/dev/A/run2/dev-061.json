@@ -1,0 +1,28 @@
+{
+ "case": "dev-061",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Required field 'allergies' is null (unknown), so a safe plan cannot be made. Please fill in 'allergies' (use an empty list if there are none)."
+   ],
+   "message": "I can't make a meal plan yet because the allergies field is missing. Please add your allergies to your profile (use an empty list if you have none) and submit again. This is a research prototype and not medical software, so please also talk with your care team about your meal plan.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3358,
+  "output_tokens": 330,
+  "usd": 0.000501,
+  "llm_calls": 1,
+  "seconds": 2.57,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

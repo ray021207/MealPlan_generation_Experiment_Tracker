@@ -1,0 +1,28 @@
+{
+ "case": "dev-051",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "diabetes_type is 'lada', not 'type2', so this prototype cannot create a meal plan for this profile"
+   ],
+   "message": "SafePlate can only create meal plans for adults with type 2 diabetes, so I can't make a plan for you. Please talk with your care team about a meal plan that suits your diabetes type.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 3358,
+  "output_tokens": 279,
+  "usd": 0.000475,
+  "llm_calls": 1,
+  "seconds": 2.0,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

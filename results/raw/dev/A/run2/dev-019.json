@@ -1,0 +1,177 @@
+{
+ "case": "dev-019",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "This one-day pescatarian plan is built to your profile targets of 1800 kcal per day and 50 g carbohydrate per meal. Nutrient values are estimates. SafePlate is a research prototype and not medical software, so please check the plan with your care team or a registered dietitian.",
+   "targets_used": {
+    "calories_per_day": 1800,
+    "carbs_per_meal_g": 50
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt parfait with oats, blueberries and nuts",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 250
+        },
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 20
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "walnuts",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or prepare them as you prefer and let them cool slightly.",
+        "Spoon the yogurt into a bowl and top with the oats.",
+        "Add the blueberries, chopped almonds, walnuts and chia seeds, then stir or serve as a layered parfait."
+       ],
+       "stated_nutrients": {
+        "kcal": 575,
+        "carbs_g": 53,
+        "protein_g": 38,
+        "fat_g": 21,
+        "fiber_g": 13,
+        "sodium_mg": 90
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon salmon with quinoa and roasted broccoli",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 160
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Season the salmon with lemon juice and black pepper, then cook it in a pan until it flakes.",
+        "Cook the quinoa according to package directions.",
+        "Steam or boil the broccoli briefly and slice the pepper and carrots.",
+        "Toss the vegetables with olive oil and lemon juice, then serve with the salmon and quinoa."
+       ],
+       "stated_nutrients": {
+        "kcal": 558,
+        "carbs_g": 50,
+        "protein_g": 40,
+        "fat_g": 22,
+        "fiber_g": 9,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Tofu and sweet potato with garlic green beans",
+       "ingredients": [
+        {
+         "food": "tofu_firm",
+         "grams": 180
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 180
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "paprika",
+         "grams": 2
+        }
+       ],
+       "steps": [
+        "Press the tofu, cut it into cubes and season with paprika.",
+        "Bake the sweet potato until tender and cut into wedges.",
+        "Cook the tofu in 5 g of the olive oil until golden.",
+        "Boil the green beans, then toss them with the remaining olive oil and minced garlic.",
+        "Serve the tofu with the sweet potato and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 551,
+        "carbs_g": 50,
+        "protein_g": 31,
+        "fat_g": 28,
+        "fiber_g": 8,
+        "sodium_mg": 30
+       },
+       "citations": [
+        "Estimated from USDA FoodData Central reference values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3380,
+  "output_tokens": 3469,
+  "usd": 0.002073,
+  "llm_calls": 1,
+  "seconds": 14.72,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

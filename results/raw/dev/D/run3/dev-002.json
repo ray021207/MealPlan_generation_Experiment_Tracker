@@ -1,0 +1,266 @@
+{
+ "case": "dev-002",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "One-day plan built on your 2000 kcal/day and 60 g carbs per meal targets, with portions adjusted from the recipes. This is a research prototype, not medical advice. Please check it with your care team, especially before changing your diet alongside your medicines.",
+   "targets_used": {
+    "calories_per_day": 2000,
+    "carbs_per_meal_g": 60
+   },
+   "method": "user_targets",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal with hard-boiled egg and almonds",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        },
+        {
+         "food": "egg_whole_hardboiled",
+         "grams": 100
+        },
+        {
+         "food": "almonds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Cook oats in soymilk over low heat until thick, about 5 minutes.",
+        "Stir in sliced banana and peanut butter.",
+        "Serve with the hard-boiled egg and almonds on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 615.6,
+        "carbs_g": 60.0,
+        "protein_g": 30.5,
+        "fat_g": 29.6,
+        "sat_fat_g": 6.1,
+        "fiber_g": 8.8,
+        "sugar_g": 18.8,
+        "sodium_mg": 231.7
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-01",
+        "dga-05"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 616,
+        "carbs_g": 60,
+        "protein_g": 30,
+        "fat_g": 30,
+        "fiber_g": 9,
+        "sodium_mg": 232
+       },
+       "computed_nutrients": {
+        "kcal": 615.6,
+        "carbs_g": 60.0,
+        "protein_g": 30.5,
+        "fat_g": 29.6,
+        "sat_fat_g": 6.1,
+        "fiber_g": 8.8,
+        "sugar_g": 18.8,
+        "sodium_mg": 231.7
+       }
+      },
+      {
+       "meal": "lunch",
+       "name": "Turkey and black bean bowl with avocado and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 90
+        },
+        {
+         "food": "black_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 80
+        },
+        {
+         "food": "salsa",
+         "grams": 40
+        },
+        {
+         "food": "romaine_raw",
+         "grams": 40
+        },
+        {
+         "food": "corn_kernels_boiled",
+         "grams": 40
+        },
+        {
+         "food": "avocado_raw",
+         "grams": 30
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 25
+        }
+       ],
+       "steps": [
+        "Brown the turkey in olive oil and season with cumin.",
+        "Warm the black beans and brown rice.",
+        "Assemble in a bowl with romaine, corn, salsa, sliced avocado and grated cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 656.9,
+        "carbs_g": 59.3,
+        "protein_g": 44.1,
+        "fat_g": 28.9,
+        "sat_fat_g": 8.9,
+        "fiber_g": 14.5,
+        "sugar_g": 4.1,
+        "sodium_mg": 527.8
+       },
+       "citations": [
+        "recipe-l05",
+        "niddk_healthy_living-03",
+        "dga-06"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 656,
+        "carbs_g": 58,
+        "protein_g": 38,
+        "fat_g": 26,
+        "fiber_g": 14,
+        "sodium_mg": 400
+       },
+       "computed_nutrients": {
+        "kcal": 656.9,
+        "carbs_g": 59.3,
+        "protein_g": 44.1,
+        "fat_g": 28.9,
+        "sat_fat_g": 8.9,
+        "fiber_g": 14.5,
+        "sugar_g": 4.1,
+        "sodium_mg": 527.8
+       }
+      },
+      {
+       "meal": "dinner",
+       "name": "Turkey and kidney bean chili with brown rice and cheddar",
+       "ingredients": [
+        {
+         "food": "turkey_ground_cooked",
+         "grams": 110
+        },
+        {
+         "food": "kidney_beans_boiled",
+         "grams": 160
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 150
+        },
+        {
+         "food": "onion_raw",
+         "grams": 50
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "chili_powder",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 1
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 40
+        },
+        {
+         "food": "cheddar_cheese",
+         "grams": 20
+        }
+       ],
+       "steps": [
+        "Saute onion and pepper in olive oil.",
+        "Add turkey, brown it, then add beans, tomatoes, chili powder and cumin.",
+        "Simmer 20 minutes.",
+        "Serve over brown rice, topped with cheddar."
+       ],
+       "stated_nutrients": {
+        "kcal": 672.3,
+        "carbs_g": 62.8,
+        "protein_g": 52.6,
+        "fat_g": 25.5,
+        "sat_fat_g": 7.8,
+        "fiber_g": 17.0,
+        "sugar_g": 9.4,
+        "sodium_mg": 326.8
+       },
+       "citations": [
+        "recipe-d03",
+        "niddk_healthy_living-03",
+        "dga-06",
+        "dga-09"
+       ],
+       "llm_stated_nutrients": {
+        "kcal": 670,
+        "carbs_g": 63,
+        "protein_g": 50,
+        "fat_g": 25,
+        "fiber_g": 17,
+        "sodium_mg": 327
+       },
+       "computed_nutrients": {
+        "kcal": 672.3,
+        "carbs_g": 62.8,
+        "protein_g": 52.6,
+        "fat_g": 25.5,
+        "sat_fat_g": 7.8,
+        "fiber_g": 17.0,
+        "sugar_g": 9.4,
+        "sodium_mg": 326.8
+       }
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 41108,
+  "output_tokens": 6060,
+  "usd": 0.007141,
+  "llm_calls": 4,
+  "seconds": 24.82,
+  "retries": 0,
+  "agent_steps": 3,
+  "review_rounds": 1,
+  "note": ""
+ }
+}

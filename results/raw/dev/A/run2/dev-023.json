@@ -1,0 +1,158 @@
+{
+ "case": "dev-023",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and sets no calorie or carb goal. Nutrient values are rough estimates. Peanut and tree nuts are excluded. This is a research prototype, not medical advice; please talk with your care team about your meal goals and any medicine questions.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Yogurt, berry and chia bowl with oats",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 100
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "oats_dry",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Stir the chia seeds into the yogurt and let it sit for a few minutes.",
+        "Top with blueberries.",
+        "Serve the dry oats on the side or stir them in."
+       ],
+       "stated_nutrients": {
+        "kcal": 341,
+        "carbs_g": 45,
+        "protein_g": 27,
+        "fat_g": 6,
+        "fiber_g": 9,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with broccoli and spinach",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken and warm it gently.",
+        "Combine the quinoa, chopped broccoli and spinach in a bowl.",
+        "Dress with olive oil and lemon juice, then add the chicken."
+       ],
+       "stated_nutrients": {
+        "kcal": 517,
+        "carbs_g": 42,
+        "protein_g": 47,
+        "fat_g": 17,
+        "fiber_g": 5,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Bake or reheat the salmon and sweet potato until hot.",
+        "Boil or steam the green beans until tender.",
+        "Drizzle the salmon and green beans with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 480,
+        "carbs_g": 38,
+        "protein_g": 34,
+        "fat_g": 22,
+        "fiber_g": 7,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "Estimated from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3377,
+  "output_tokens": 2354,
+  "usd": 0.001515,
+  "llm_calls": 1,
+  "seconds": 9.58,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

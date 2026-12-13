@@ -1,0 +1,166 @@
+{
+ "case": "dev-025",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carb targets were provided, so this plan uses the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal, with no calorie or carb goal stated. It follows kosher rules: no pork or shellfish, and no meat or poultry served with dairy in the same meal. Nutrient values are rough estimates. This is a research prototype, not medical advice. Please talk with your care team about your medicines and about targets for your meals.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry chia yogurt oats",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Put the oats and chia seeds in a bowl.",
+        "Stir in the yogurt and let it sit for at least 15 minutes, or overnight in the fridge.",
+        "Top with blueberries before eating."
+       ],
+       "stated_nutrients": {
+        "kcal": 344,
+        "carbs_g": 48,
+        "protein_g": 24,
+        "fat_g": 7,
+        "fiber_g": 9.5,
+        "sodium_mg": 60
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken and quinoa salad",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 60
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 60
+        },
+        {
+         "food": "cucumber_raw",
+         "grams": 60
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the chicken and chop the pepper and cucumber.",
+        "Toss the spinach, pepper, cucumber and quinoa in a bowl.",
+        "Add the chicken on top.",
+        "Dress with olive oil and lemon juice and serve."
+       ],
+       "stated_nutrients": {
+        "kcal": 470,
+        "carbs_g": 34,
+        "protein_g": 45,
+        "fat_g": 17,
+        "fiber_g": 6,
+        "sodium_mg": 100
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Garlic salmon with brown rice and green vegetables",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 120
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the brown rice according to package directions.",
+        "Steam the broccoli and green beans until tender.",
+        "Warm the olive oil with minced garlic and spoon it over the salmon.",
+        "Serve the salmon with the rice and vegetables, finishing with a squeeze of lemon."
+       ],
+       "stated_nutrients": {
+        "kcal": 520,
+        "carbs_g": 47,
+        "protein_g": 34,
+        "fat_g": 22,
+        "fiber_g": 9,
+        "sodium_mg": 110
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3374,
+  "output_tokens": 2542,
+  "usd": 0.001608,
+  "llm_calls": 1,
+  "seconds": 10.19,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

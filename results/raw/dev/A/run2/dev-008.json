@@ -1,0 +1,156 @@
+{
+ "case": "dev-008",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile has no calorie or carb targets, so this plan follows the plate method (about half non-starchy vegetables, a quarter protein, a quarter high-fiber carbohydrate) and sets no calorie or carb goal. It follows your kosher diet: no pork or shellfish, and no meat or poultry served with dairy. Nutrition values are rough estimates. This is a research prototype, not medical advice, so please review the plan with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Blueberry almond oatmeal with Greek yogurt",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        }
+       ],
+       "steps": [
+        "Cook the oats in water according to package directions.",
+        "Spoon the oats into a bowl and top with the Greek yogurt.",
+        "Add the blueberries and chopped almonds."
+       ],
+       "stated_nutrients": {
+        "kcal": 428,
+        "carbs_g": 53.5,
+        "protein_g": 29,
+        "fat_g": 11.8,
+        "fiber_g": 8.8,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "Estimate from standard food composition values"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken with brown rice and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Slice the roasted chicken breast and warm it gently.",
+        "Serve over the brown rice.",
+        "Steam the broccoli, then toss with olive oil and lemon juice.",
+        "Plate the chicken and rice beside the broccoli. No dairy is used in this meal."
+       ],
+       "stated_nutrients": {
+        "kcal": 443,
+        "carbs_g": 41.7,
+        "protein_g": 43.3,
+        "fat_g": 11,
+        "fiber_g": 5.1,
+        "sodium_mg": 123
+       },
+       "citations": [
+        "Estimate from standard food composition values"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with quinoa and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        }
+       ],
+       "steps": [
+        "Bake or pan-cook the salmon until it flakes easily.",
+        "Warm the quinoa and serve it alongside.",
+        "Boil the green beans, then toss with olive oil and minced garlic.",
+        "Plate the salmon with the quinoa and green beans. No dairy or meat is used in this meal."
+       ],
+       "stated_nutrients": {
+        "kcal": 529,
+        "carbs_g": 39,
+        "protein_g": 38.5,
+        "fat_g": 24,
+        "fiber_g": 6.5,
+        "sodium_mg": 96
+       },
+       "citations": [
+        "Estimate from standard food composition values"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3357,
+  "output_tokens": 2439,
+  "usd": 0.001555,
+  "llm_calls": 1,
+  "seconds": 10.0,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "case": "dev-023",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate per meal. It avoids peanut and tree nuts because of your allergies. Nutrient values are rough estimates. This is a research prototype, not medical advice, so please check the plan with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Yogurt bowl with blueberries, chia and oats",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 170
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        },
+        {
+         "food": "oats_dry",
+         "grams": 30
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Stir in the chia seeds and oats, then let it sit a few minutes to soften.",
+        "Top with the blueberries."
+       ],
+       "stated_nutrients": {
+        "kcal": 309,
+        "carbs_g": 41,
+        "protein_g": 23,
+        "fat_g": 6,
+        "fiber_g": 9,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl with broccoli and pepper",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "red_bell_pepper_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the quinoa and chicken breast.",
+        "Steam or reheat the broccoli and slice the red pepper.",
+        "Arrange everything in a bowl and dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 475,
+        "carbs_g": 40,
+        "protein_g": 46,
+        "fat_g": 12,
+        "fiber_g": 6,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and garlic green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 120
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the salmon and sweet potato.",
+        "Boil or steam the green beans.",
+        "Toss the green beans with minced garlic, olive oil and lemon juice, then serve with the salmon and sweet potato."
+       ],
+       "stated_nutrients": {
+        "kcal": 475,
+        "carbs_g": 41,
+        "protein_g": 32,
+        "fat_g": 20,
+        "fiber_g": 8,
+        "sodium_mg": 100
+       },
+       "citations": [
+        "SafePlate allowed food list"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3377,
+  "output_tokens": 2279,
+  "usd": 0.001477,
+  "llm_calls": 1,
+  "seconds": 9.43,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

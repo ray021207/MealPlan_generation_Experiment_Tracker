@@ -1,0 +1,146 @@
+{
+ "case": "dev-039",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Your profile has no calorie or carbohydrate targets, so this plan follows the plate method: about half non-starchy vegetables, a quarter protein and a quarter high-fiber carbohydrate in each meal. It states no calorie or carb goals. The plan contains no pork and is halal-compatible. Nutrient values are rough estimates. Please talk with your care team about your personal targets and how this plan fits your medicines and care.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Greek yogurt bowl with blueberries, almonds and chia",
+       "ingredients": [
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 200
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "chia_seeds",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Spoon the yogurt into a bowl.",
+        "Top with the blueberries, almonds and chia seeds.",
+        "Eat right away."
+       ],
+       "stated_nutrients": {
+        "kcal": 300,
+        "carbs_g": 26,
+        "protein_g": 45,
+        "fat_g": 11,
+        "fiber_g": 7,
+        "sodium_mg": 75
+       },
+       "citations": []
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken, quinoa and broccoli",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 10
+        }
+       ],
+       "steps": [
+        "Warm the chicken breast.",
+        "Warm the quinoa and broccoli.",
+        "Toss the broccoli with olive oil and lemon juice.",
+        "Serve the chicken over the quinoa with the broccoli on the side."
+       ],
+       "stated_nutrients": {
+        "kcal": 460,
+        "carbs_g": 40,
+        "protein_g": 46,
+        "fat_g": 13,
+        "fiber_g": 6,
+        "sodium_mg": 150
+       },
+       "citations": []
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 120
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Warm the salmon.",
+        "Warm the sweet potato and green beans.",
+        "Drizzle the green beans with olive oil.",
+        "Serve the salmon with the sweet potato and green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 460,
+        "carbs_g": 38,
+        "protein_g": 35,
+        "fat_g": 19,
+        "fiber_g": 7,
+        "sodium_mg": 150
+       },
+       "citations": []
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3380,
+  "output_tokens": 2302,
+  "usd": 0.001489,
+  "llm_calls": 1,
+  "seconds": 9.84,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

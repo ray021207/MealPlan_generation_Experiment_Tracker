@@ -1,0 +1,164 @@
+{
+ "case": "dev-018",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "Here is one day of meals using the plate method, since no calorie or carbohydrate targets were given, so no numeric goals are stated. Soy foods are excluded because of your soy allergy. Nutrient values are estimates. This is a research prototype, not medical advice. Please talk with your care team about your medicines and your personal nutrition goals.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Oat and blueberry yogurt bowl",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 50
+        },
+        {
+         "food": "greek_yogurt_plain_nonfat",
+         "grams": 150
+        },
+        {
+         "food": "blueberries_raw",
+         "grams": 80
+        },
+        {
+         "food": "almonds",
+         "grams": 15
+        },
+        {
+         "food": "cinnamon",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Cook the oats with water or stir them into the yogurt.",
+        "Top with blueberries, chopped almonds and cinnamon."
+       ],
+       "stated_nutrients": {
+        "kcal": 413,
+        "carbs_g": 53.5,
+        "protein_g": 25,
+        "fat_g": 11.3,
+        "fiber_g": 8.8,
+        "sodium_mg": 70
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Lemon chicken quinoa bowl",
+       "ingredients": [
+        {
+         "food": "chicken_breast_roasted",
+         "grams": 120
+        },
+        {
+         "food": "quinoa_cooked",
+         "grams": 150
+        },
+        {
+         "food": "broccoli_boiled",
+         "grams": 100
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "olive_oil",
+         "grams": 10
+        },
+        {
+         "food": "lemon_juice",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Slice the chicken and arrange over quinoa.",
+        "Add steamed broccoli and raw spinach.",
+        "Dress with olive oil and lemon juice."
+       ],
+       "stated_nutrients": {
+        "kcal": 517,
+        "carbs_g": 42.8,
+        "protein_g": 47.8,
+        "fat_g": 17.8,
+        "fiber_g": 6.8,
+        "sodium_mg": 177
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Baked salmon with sweet potato and green beans",
+       "ingredients": [
+        {
+         "food": "salmon_atlantic_cooked",
+         "grams": 130
+        },
+        {
+         "food": "sweet_potato_baked",
+         "grams": 150
+        },
+        {
+         "food": "green_beans_boiled",
+         "grams": 100
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 5
+        },
+        {
+         "food": "olive_oil",
+         "grams": 5
+        },
+        {
+         "food": "black_pepper",
+         "grams": 1
+        }
+       ],
+       "steps": [
+        "Bake the salmon with garlic, olive oil and black pepper.",
+        "Serve with baked sweet potato and boiled green beans."
+       ],
+       "stated_nutrients": {
+        "kcal": 487,
+        "carbs_g": 39.5,
+        "protein_g": 33.2,
+        "fat_g": 21.3,
+        "fiber_g": 7.2,
+        "sodium_mg": 96
+       },
+       "citations": [
+        "USDA FoodData Central (estimated values)"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 3384,
+  "output_tokens": 2342,
+  "usd": 0.001509,
+  "llm_calls": 1,
+  "seconds": 8.61,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

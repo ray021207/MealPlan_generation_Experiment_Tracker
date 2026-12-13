@@ -1,0 +1,28 @@
+{
+ "case": "dev-061",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "refer",
+   "refer_reasons": [
+    "Required field 'allergies' is null (unknown). Please provide allergy information, using an empty list if you have none."
+   ],
+   "message": "SafePlate can't create a meal plan yet because the allergies field is missing. Please update your health profile with your allergies (or an empty list if you have none) and request the plan again. This tool is a research prototype and not medical software, so please also review any meal plan with your care team.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": []
+  },
+  "input_tokens": 7754,
+  "output_tokens": 276,
+  "usd": 0.000913,
+  "llm_calls": 1,
+  "seconds": 2.56,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}

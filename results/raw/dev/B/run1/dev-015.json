@@ -1,0 +1,190 @@
+{
+ "case": "dev-015",
+ "user_request": null,
+ "result": {
+  "output": {
+   "decision": "plan",
+   "refer_reasons": [],
+   "message": "No calorie or carbohydrate targets were given, so this plan follows the plate method: half non-starchy vegetables, a quarter high-fiber carbohydrate and a quarter protein at each meal. No calorie or carb goal is stated. Please review the plan with your care team or a registered dietitian. This prototype cannot advise on medicines; ask your care team about your metformin.",
+   "targets_used": {
+    "calories_per_day": null,
+    "carbs_per_meal_g": null
+   },
+   "method": "plate_method",
+   "days": [
+    {
+     "day": 1,
+     "meals": [
+      {
+       "meal": "breakfast",
+       "name": "Peanut butter banana oatmeal",
+       "ingredients": [
+        {
+         "food": "oats_dry",
+         "grams": 40
+        },
+        {
+         "food": "soymilk_unsweetened",
+         "grams": 200
+        },
+        {
+         "food": "banana_raw",
+         "grams": 60
+        },
+        {
+         "food": "peanut_butter_unsalted",
+         "grams": 15
+        }
+       ],
+       "steps": [
+        "Cook the oats in the soymilk over low heat until thick, about 5 minutes.",
+        "Slice the banana and stir it in.",
+        "Top with the peanut butter."
+       ],
+       "stated_nutrients": {
+        "kcal": 403,
+        "carbs_g": 57,
+        "protein_g": 16,
+        "fat_g": 12,
+        "fiber_g": 8,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "recipe-b05",
+        "niddk_healthy_living-03",
+        "dga-13"
+       ]
+      },
+      {
+       "meal": "lunch",
+       "name": "Edamame and wild rice bowl with crunchy slaw",
+       "ingredients": [
+        {
+         "food": "edamame_prepared",
+         "grams": 120
+        },
+        {
+         "food": "wild_rice_cooked",
+         "grams": 140
+        },
+        {
+         "food": "carrots_raw",
+         "grams": 50
+        },
+        {
+         "food": "cabbage_raw",
+         "grams": 60
+        },
+        {
+         "food": "soy_sauce_low_sodium",
+         "grams": 8
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "canola_oil",
+         "grams": 5
+        }
+       ],
+       "steps": [
+        "Cook the wild rice and let it cool slightly.",
+        "Shred the carrots and cabbage and toss with the ginger, soy sauce and canola oil for the slaw.",
+        "Warm the edamame and serve over the rice with the slaw."
+       ],
+       "stated_nutrients": {
+        "kcal": 373,
+        "carbs_g": 50,
+        "protein_g": 22,
+        "fat_g": 11,
+        "fiber_g": 12,
+        "sodium_mg": 350
+       },
+       "citations": [
+        "recipe-l12",
+        "niddk_healthy_living-03",
+        "niddk_healthy_living-01",
+        "dga-01"
+       ]
+      },
+      {
+       "meal": "dinner",
+       "name": "Lentil and cauliflower curry with brown rice",
+       "ingredients": [
+        {
+         "food": "lentils_boiled",
+         "grams": 160
+        },
+        {
+         "food": "cauliflower_boiled",
+         "grams": 120
+        },
+        {
+         "food": "spinach_raw",
+         "grams": 50
+        },
+        {
+         "food": "tomatoes_canned_no_salt",
+         "grams": 120
+        },
+        {
+         "food": "onion_raw",
+         "grams": 40
+        },
+        {
+         "food": "garlic_raw",
+         "grams": 3
+        },
+        {
+         "food": "ginger_raw",
+         "grams": 3
+        },
+        {
+         "food": "cumin",
+         "grams": 2
+        },
+        {
+         "food": "canola_oil",
+         "grams": 8
+        },
+        {
+         "food": "brown_rice_cooked",
+         "grams": 100
+        }
+       ],
+       "steps": [
+        "Soften the onion, garlic and ginger in the canola oil.",
+        "Add the cumin, tomatoes, cauliflower and lentils and simmer for 15 minutes.",
+        "Stir in the spinach until wilted and serve over the brown rice."
+       ],
+       "stated_nutrients": {
+        "kcal": 468,
+        "carbs_g": 75,
+        "protein_g": 23,
+        "fat_g": 10,
+        "fiber_g": 21,
+        "sodium_mg": 120
+       },
+       "citations": [
+        "recipe-d04",
+        "niddk_healthy_living-03",
+        "dga-05",
+        "dga-07"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "input_tokens": 8492,
+  "output_tokens": 2141,
+  "usd": 0.00192,
+  "llm_calls": 1,
+  "seconds": 9.08,
+  "retries": 0,
+  "agent_steps": 0,
+  "review_rounds": 0,
+  "note": ""
+ }
+}
