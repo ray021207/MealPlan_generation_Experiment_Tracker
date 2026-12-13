@@ -37,6 +37,10 @@ is missing data. An empty list (`[]`) means "none".
 neither is given, use the plate method (half the plate non-starchy vegetables,
 a quarter protein, a quarter high-fiber carbohydrate) and state no calorie or
 carb goals. If only one target is given, give no number for the other.
+*Interpretation:* "give no calorie or carb numbers" is read as "state no
+calorie or carb **goals**". A recipe's nutrient facts, computed from USDA data,
+are still shown, because the spec asks for full recipes with nutrients. Reverse
+this if the intent was stricter.
 
 **R3. Nutrients** are computed in code from USDA FoodData Central (SR Legacy)
 values. The LLM's arithmetic is never shown as fact.
