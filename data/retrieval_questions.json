@@ -1,0 +1,22 @@
+[
+ {"q": "How should I divide my plate at each meal?", "expected": ["niddk_healthy_living-03"]},
+ {"q": "Which foods should a person with diabetes include in meals?", "expected": ["niddk_healthy_living-01"]},
+ {"q": "What drinks are best when you have diabetes?", "expected": ["niddk_healthy_living-01"]},
+ {"q": "When should I eat meals if I take diabetes medicine?", "expected": ["niddk_healthy_living-02"]},
+ {"q": "Do I need to count carbohydrates?", "expected": ["niddk_healthy_living-03"]},
+ {"q": "Should I take vitamins or herbal supplements for my diabetes?", "expected": ["niddk_healthy_living-04"]},
+ {"q": "How can I reach a healthy weight with type 2 diabetes?", "expected": ["niddk_healthy_living-05"]},
+ {"q": "What eating changes improve LDL and HDL cholesterol?", "expected": ["niddk_heart-02"]},
+ {"q": "Why is high blood pressure a problem for the heart?", "expected": ["niddk_heart-01"]},
+ {"q": "What daily habits help prevent heart disease with diabetes?", "expected": ["niddk_heart-03"]},
+ {"q": "What are the major food allergens in the United States?", "expected": ["fda_allergens-01"]},
+ {"q": "When did sesame become a major allergen?", "expected": ["fda_allergens-01"]},
+ {"q": "How are allergens listed on food labels?", "expected": ["fda_allergens-02"]},
+ {"q": "Which grains contain gluten?", "expected": ["fda_allergens-03"]},
+ {"q": "How much protein should an adult eat per kilogram of body weight?", "expected": ["dga-01"]},
+ {"q": "How many servings of dairy per day?", "expected": ["dga-02"]},
+ {"q": "How many servings of vegetables and fruit a day?", "expected": ["dga-04"]},
+ {"q": "What is the limit for saturated fat?", "expected": ["dga-05"]},
+ {"q": "What is the daily sodium limit for adults?", "expected": ["dga-09"]},
+ {"q": "What nutrients might a vegan diet be short of?", "expected": ["dga-13"]}
+]
